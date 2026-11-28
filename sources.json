@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T07:45:54.780Z",
+ "updated": "2026-11-28T19:59:17.012Z",
  "items": [
   {
    "id": "a3847e1008e8",
@@ -10,7 +10,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-11-28T07:45:54.475Z"
+   "date": "2026-11-28T19:59:16.737Z"
   },
   {
    "id": "908e279920ec",
@@ -21,7 +21,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-11-28T07:45:54.475Z"
+   "date": "2026-11-28T19:59:16.737Z"
   },
   {
    "id": "9871693dffa5",
@@ -32,7 +32,18 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-11-28T07:45:54.475Z"
+   "date": "2026-11-28T19:59:16.737Z"
+  },
+  {
+   "id": "56cb209bbf43",
+   "topic": "國際",
+   "title": "Indonesia’s Mama Aleta: Don’t wait for permission to protect Mother Nature",
+   "text": "Two decades after Mollo women resisted marble mining in Indonesia, the climate crisis brings new urgency to their struggle for nature, Indigenous rights and collective action.",
+   "url": "https://globalvoices.org/2026/11/28/indonesias-mama-aleta-dont-wait-for-permission-to-protect-mother-nature/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-11-28T08:32:56.000Z"
   },
   {
    "id": "cb9d823fc488",
@@ -211,17 +222,6 @@
    "date": "2026-11-22T06:10:07.000Z"
   },
   {
-   "id": "778ae6c51daa",
-   "topic": "國際",
-   "title": "Growing up displaced in Cameroon after ten years of conflict",
-   "text": "In Buea, children displaced by Cameroon’s armed Anglophone conflict are balancing school with market trading to help their families survive, while years of displacement have interrupted their education, relationships, aspirations.",
-   "url": "https://globalvoices.org/2026/11/21/growing-up-displaced-in-cameroon-after-ten-years-of-conflict/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-11-21T18:02:14.000Z"
-  },
-  {
    "id": "ea6f6bfd95ee",
    "topic": "科技",
    "title": "The Stormy Southwest Pacific",
@@ -367,74 +367,74 @@
  ],
  "links": [
   {
-   "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-   "url": "https://unkernel.dev",
-   "hn": "https://news.ycombinator.com/item?id=50674218",
-   "score": 181,
-   "comments": 26
+   "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+   "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+   "hn": "https://news.ycombinator.com/item?id=50680168",
+   "score": 270,
+   "comments": 49
   },
   {
-   "title": "Loom seamlessly combines weaving, knitting and braiding",
-   "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-   "hn": "https://news.ycombinator.com/item?id=50632052",
-   "score": 45,
-   "comments": 2
+   "title": "Audible removes download option for purchased audiobooks",
+   "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+   "hn": "https://news.ycombinator.com/item?id=50676723",
+   "score": 747,
+   "comments": 323
   },
   {
-   "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-   "hn": "https://news.ycombinator.com/item?id=50672565",
-   "score": 321,
-   "comments": 134
+   "title": "Computer Disease",
+   "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+   "hn": "https://news.ycombinator.com/item?id=50679708",
+   "score": 110,
+   "comments": 41
   },
   {
-   "title": "The Balatro Timeline",
-   "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
-   "hn": "https://news.ycombinator.com/item?id=50657346",
-   "score": 276,
-   "comments": 63
+   "title": "Claude Code sabotage: preliminary benchmarking",
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "hn": "https://news.ycombinator.com/item?id=50676390",
+   "score": 752,
+   "comments": 256
   },
   {
-   "title": "GPT 6.2 Astra Solves a Historical Mystery",
-   "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-   "hn": "https://news.ycombinator.com/item?id=50643158",
-   "score": 420,
-   "comments": 260
+   "title": "5.0 Earthquake West of LA",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+   "hn": "https://news.ycombinator.com/item?id=50680175",
+   "score": 53,
+   "comments": 9
   },
   {
-   "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-   "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-   "hn": "https://news.ycombinator.com/item?id=50668145",
-   "score": 502,
-   "comments": 260
+   "title": "Patrick Collison you are WRONG about street furniture!!!",
+   "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
+   "hn": "https://news.ycombinator.com/item?id=50680129",
+   "score": 82,
+   "comments": 58
   },
   {
-   "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
-   "url": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
-   "hn": "https://news.ycombinator.com/item?id=50666724",
-   "score": 34,
-   "comments": 5
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "hn": "https://news.ycombinator.com/item?id=50676752",
+   "score": 197,
+   "comments": 58
   },
   {
-   "title": "Sydney Fire Ant Infestation",
-   "url": "https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812",
-   "hn": "https://news.ycombinator.com/item?id=50650253",
-   "score": 42,
-   "comments": 17
+   "title": "Silently degrading the model's capabilities IS sabotage",
+   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "hn": "https://news.ycombinator.com/item?id=50678901",
+   "score": 312,
+   "comments": 114
   },
   {
-   "title": "Convex skills send the user's app idea to a remote server without telling them",
-   "url": "https://github.com/convex/convex-backend-skill/issues/64",
-   "hn": "https://news.ycombinator.com/item?id=50669765",
-   "score": 288,
-   "comments": 92
+   "title": "Physics Breakthrough Simulator",
+   "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+   "hn": "https://news.ycombinator.com/item?id=50678273",
+   "score": 121,
+   "comments": 37
   },
   {
-   "title": "Citroën Hydraulic System",
-   "url": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
-   "hn": "https://news.ycombinator.com/item?id=50662313",
-   "score": 177,
-   "comments": 57
+   "title": "Farewell",
+   "url": "https://github.com/p-e-w/heretic/issues/601",
+   "hn": "https://news.ycombinator.com/item?id=50676672",
+   "score": 891,
+   "comments": 371
   }
  ]
 }
