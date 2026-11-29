@@ -1,6 +1,17 @@
 {
- "updated": "2026-11-29T07:23:36.685Z",
+ "updated": "2026-11-29T20:29:12.435Z",
  "items": [
+  {
+   "id": "10a6e7d72bb7",
+   "topic": "國際",
+   "title": "The National Party wins a plurality of seats but the incumbent coalition government falls short of a majority in the New",
+   "text": "The National Party wins a plurality of seats but the incumbent coalition government falls short of a majority in the New Zealand general election . This article summarises results of the 7 November 2026 New Zealand general election, including both party vote and electorate vote outcomes. The New Zealand National Party, often shortened to National, or the Nats, is a centre-right political party in New Zealand that is the current senior governing party. It is one of two major parties that dominate contemporary New Zealand politics, alongside its traditional rival, the Labour Party.",
+   "url": "https://en.wikipedia.org/wiki/Results_of_the_2026_New_Zealand_general_election",
+   "source": "Wikipedia In the news",
+   "lic": "CC BY-SA 4.0",
+   "ok": true,
+   "date": "2026-11-29T20:29:12.105Z"
+  },
   {
    "id": "a3847e1008e8",
    "topic": "國際",
@@ -10,7 +21,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-11-29T07:23:36.312Z"
+   "date": "2026-11-29T20:29:12.105Z"
   },
   {
    "id": "908e279920ec",
@@ -21,29 +32,18 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-11-29T07:23:36.312Z"
+   "date": "2026-11-29T20:29:12.105Z"
   },
   {
-   "id": "9871693dffa5",
+   "id": "ab6e17a521f4",
    "topic": "國際",
-   "title": "Mathematician Levent Alpöge , working with the AI model Claude , announces a formal proof of the Riemann hypothesis .",
-   "text": "Mathematician Levent Alpöge , working with the AI model Claude , announces a formal proof of the Riemann hypothesis . In mathematics, the Riemann hypothesis is the theorem that the Riemann zeta function has its zeros only at the negative even integers and at complex numbers with real part. First posed in 1859 by Bernhard Riemann, pure mathematicians consider the hypothesis to be one of the most important problems in the field. It is important in number theory because it implies bounds on the distribution of prime numbers. The name is also used for some closely related analogues such as the Riemann hypothesis for curves over finite fields, which was proved by André Weil around 1940. Levent Hasan Ali Alpöge is an American and Turkish mathematician and computer scientist. He is known for using artificial intelligence to resolve major unsolved problems in mathematics. Since 2024, he has been a member of the technical staff at Anthropic, an American AI company.",
-   "url": "https://en.wikipedia.org/wiki/Riemann_hypothesis",
-   "source": "Wikipedia In the news",
-   "lic": "CC BY-SA 4.0",
+   "title": "Justice reforms advance in courts, but stall at the top in Senegal",
+   "text": "Two and a half years after Bassirou Diomaye Faye took power in Senegal, judicial reforms have come to a standstill at the highest levels of government.",
+   "url": "https://globalvoices.org/2026/11/29/justice-reforms-advance-in-courts-but-stall-at-the-top-in-senegal/",
+   "source": "Global Voices",
+   "lic": "CC BY",
    "ok": true,
-   "date": "2026-11-29T07:23:36.312Z"
-  },
-  {
-   "id": "0acca2852ce4",
-   "topic": "科技",
-   "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
-   "text": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Barnard 68: Dark",
-   "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-11-29T05:05:00.000Z"
+   "date": "2026-11-29T08:44:02.000Z"
   },
   {
    "id": "56cb209bbf43",
@@ -57,17 +57,6 @@
    "date": "2026-11-28T08:32:56.000Z"
   },
   {
-   "id": "cb9d823fc488",
-   "topic": "科技",
-   "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
-   "text": "APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Apollo 17 VIP",
-   "url": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-11-28T05:05:00.000Z"
-  },
-  {
    "id": "00b059ede5e4",
    "topic": "國際",
    "title": "International Court of Justice rules Myanmar committed genocide against the Rohingya people",
@@ -77,28 +66,6 @@
    "lic": "CC BY",
    "ok": true,
    "date": "2026-11-27T20:07:43.000Z"
-  },
-  {
-   "id": "b19d92564b49",
-   "topic": "科技",
-   "title": "Artemis III Astronaut Andre Douglas Visits VAB",
-   "text": "NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026. During Artemis III, four RS-25 engines will power the SLS (Space Launch System) rocket core stage to send the Orion",
-   "url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-11-27T15:01:00.000Z"
-  },
-  {
-   "id": "6121335bd5a3",
-   "topic": "科技",
-   "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-   "text": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency. Investigations from NASA’s Biological and Physical Sciences Division will advance research that benefits life on Earth and future exploration, expanding knowledge of space crops and human health. Groundbreaking",
-   "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-11-27T14:22:00.000Z"
   },
   {
    "id": "afbd9be7e62c",
@@ -112,28 +79,6 @@
    "date": "2026-11-27T07:54:18.000Z"
   },
   {
-   "id": "284a39e2dc64",
-   "topic": "科技",
-   "title": "APOD: 2026 November 27 – The Moon Watchers",
-   "text": "APOD Science APOD APOD: 2026 November 27 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Moon Watchers",
-   "url": "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-11-27T05:05:00.000Z"
-  },
-  {
-   "id": "0ec96d1f0c9d",
-   "topic": "科技",
-   "title": "Shivelyuch Socked In",
-   "text": "A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view.",
-   "url": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-11-27T05:01:00.000Z"
-  },
-  {
    "id": "da0a3f9a9dd6",
    "topic": "國際",
    "title": "Support Global Voices&#8217; January Spotlight: Independent journalism",
@@ -143,28 +88,6 @@
    "lic": "CC BY",
    "ok": true,
    "date": "2026-11-26T08:16:21.000Z"
-  },
-  {
-   "id": "1ebb5952d094",
-   "topic": "科技",
-   "title": "APOD: 2026 November 26 – Eye in the Sky: The Milky Way over Lençóis",
-   "text": "APOD Science APOD APOD: 2026 November 26 – Eye… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Eye in",
-   "url": "https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-11-26T05:05:00.000Z"
-  },
-  {
-   "id": "cfea6ef40c3a",
-   "topic": "科技",
-   "title": "Seeking Refuge on Resolution Island",
-   "text": "New Zealanders have long envisioned the island as a predator-free zone for native birds, but swimming stoats have shown a resolve of their own.",
-   "url": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-11-26T05:01:00.000Z"
   },
   {
    "id": "eb55b1ab7fee",
@@ -209,17 +132,6 @@
    "lic": "CC BY",
    "ok": true,
    "date": "2026-11-23T06:45:21.000Z"
-  },
-  {
-   "id": "c713f75b5707",
-   "topic": "國際",
-   "title": "Breaking the silence: Pratishta’s journey from childhood abuse to advocacy",
-   "text": "Across South Asia, including Nepal, survivors of rape and child sexual abuse face not only violence but also victim-blaming social norms that perpetuate stigma, silence and impunity.",
-   "url": "https://globalvoices.org/2026/11/22/breaking-the-silence-pratishtas-journey-from-childhood-abuse-to-advocacy/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-11-22T06:10:07.000Z"
   },
   {
    "id": "ea6f6bfd95ee",
@@ -313,7 +225,7 @@
    "id": "f5b3ff01ae76",
    "topic": "科技人物",
    "title": "Jensen Huang - profile",
-   "text": "Jen-Hsun \"Jensen\" Huang (born February 17, 1963) is a Taiwanese and American electrical engineer and business executive who is the co-founder, president, and chief executive officer (CEO) of Nvidia, one of the world's most valuable companies. As of November 2026, Forbes estimates his net worth at US$143.4 billion, making him the 13th-wealthiest person in the world. Born in Taipei, Huang spent his childhood in Taiwan and Thailand before immigrating to the United States. After earning a master's degree from Stanford University, he launched Nvidia alongside Chris Malachowsky and Curtis Priem from a Denny's restaurant in San Jose, California, in 1993. Huang led the company out of near-bankruptcy during the 1990s and oversaw its expansion from graphics processing unit (GPU) development into high-performance computing and artificial intelligence (AI). Under Huang's leadership, Nvidia experienced massive growth during the AI boom, becoming the first company to reach a market capitalization of more than $5 trillion in 2025. He briefly resigned from Nvidia in 2026 after reports of extramarital affairs, including one with a woman suspected of Chinese espionage, but was later reinstated. U.S. intelligence officials later said that there was no evidence that the affair was directed by the Chinese government. In 2021 and 2024, Time magazine included Huang in its list of the most influential people, and later named him as one of the \"Architects of AI\" for its 2025 Person of the Year. He wa",
+   "text": "Jen-Hsun \"Jensen\" Huang (born February 17, 1963) is a Taiwanese and American electrical engineer and business executive who is the co-founder, president, and chief executive officer (CEO) of Nvidia, one of the world's most valuable companies. As of November 2026, Forbes estimates his net worth at US$143.4 billion, making him the 13th-wealthiest person in the world. Born in Taipei, Huang spent his childhood in Taiwan and Thailand before immigrating to the United States. After earning a master's degree from Stanford University, he launched Nvidia alongside Chris Malachowsky and Curtis Priem from a Denny's restaurant in San Jose, California, in 1993. Huang led the company out of near-bankruptcy during the 1990s and oversaw its expansion from graphics processing unit (GPU) development into high-performance computing and artificial intelligence (AI). Under Huang's leadership, Nvidia experienced massive growth during the AI boom, becoming the first company to reach a market capitalization of more than $5 trillion in 2025. He briefly resigned from Nvidia in 2026 after reports of extramarital affairs, including one with a woman suspected of Chinese espionage, but was quickly reinstated. U.S. intelligence officials later said that there was no evidence that the affair was directed by the Chinese government. In 2021 and 2024, Time magazine included Huang in its list of the most influential people, and later named him as one of the \"Architects of AI\" for its 2025 Person of the Year. He ",
    "url": "https://en.wikipedia.org/wiki/Jensen_Huang",
    "source": "Wikipedia",
    "lic": "CC BY-SA 4.0",
@@ -324,7 +236,7 @@
    "id": "4a7ac65635eb",
    "topic": "科技人物",
    "title": "Nvidia - profile",
-   "text": "Nvidia Corporation ( en-VID-ee-ə) is an American multinational technology company headquartered in Santa Clara, California. The company develops graphics processing units (GPUs), systems on chips (SoCs), and application programming interfaces (APIs) for gaming, data science, high-performance computing, artificial intelligence (AI) hardware, and mobile and automotive applications. Founded in 1993 by Jensen Huang, Chris Malachowsky, and Curtis Priem, Nvidia is among the largest companies by market capitalization. Originally Nvidia focused on GPUs for gaming, Nvidia broadened their usage into other markets, including AI, professional visualization, and supercomputing. The company's product lines include GeForce GPUs for gaming and creative workloads, and professional GPUs for edge computing, scientific research, and industrial applications. In 2025, Nvidia became the first company to surpass US$4 trillion and US$5 trillion in market capitalization, largely driven by the AI boom and soaring demand for its AI data center hardware.",
+   "text": "Nvidia Corporation ( en-VID-ee-ə) is an American multinational technology company headquartered in Santa Clara, California. The company develops graphics processing units (GPUs), systems on chips (SoCs), and application programming interfaces (APIs) for gaming, data science, high-performance computing, artificial intelligence (AI) hardware, and mobile and automotive applications. Founded in 1993 by Jensen Huang, Chris Malachowsky, and Curtis Priem, Nvidia is among the largest companies by market capitalization. Originally focused on GPUs for gaming, Nvidia broadened their usage into other markets, including AI, professional visualization, and supercomputing. The company's product lines include GeForce GPUs for gaming and creative workloads, and professional GPUs for edge computing, scientific research, and industrial applications. In 2025, Nvidia became the first company to surpass US$4 trillion and US$5 trillion in market capitalization, largely driven by the AI boom and soaring demand for its AI data center hardware.",
    "url": "https://en.wikipedia.org/wiki/Nvidia",
    "source": "Wikipedia",
    "lic": "CC BY-SA 4.0",
@@ -335,7 +247,7 @@
    "id": "14b025acf5d7",
    "topic": "科技人物",
    "title": "Elon Musk - profile",
-   "text": "Elon Reeve Musk ( ; born June 28, 1971) is an industrialist. He is the chief executive officer (CEO) and largest shareholder of Tesla and SpaceX and has been the wealthiest person in the world since 2025, becoming the only trillionaire in history (in terms of US dollars) in 2026; as of November 2026, Forbes estimates his net worth to be $849.7 billion. Born into the wealthy Musk family in Pretoria, South Africa, Musk emigrated to Canada in 1989; he has Canadian citizenship as his mother Maye was born there. He received bachelor's degrees in 1997 from the University of Pennsylvania before moving to California, United States, to pursue business ventures. In 1995, he co-founded Zip2, a web software company. Following its sale in 1999, he co-founded X.com, an e-commerce payment system that merged with Confinity in March 2000 to form PayPal. Musk also became an American citizen in 2002. In 2002, Musk founded and became CEO and chief engineer of SpaceX, a space technology company. Musk joined Tesla as an angel investor in 2004 and became its CEO and product architect in 2008. In 2015, Musk co-founded OpenAI to advance artificial intelligence (AI) research, but later left; his growing discontent with the organization's direction and leadership in the 2020s AI boom led him to establish xAI, which became a subsidiary of SpaceX in 2026. In 2022, he acquired Twitter, a social networking service, and made significant changes, including rebranding it as X in 2023. His other businesses inc",
+   "text": "Elon Reeve Musk ( EE-lon; born June 28, 1971) is an industrialist. He is the chief executive officer (CEO) and largest shareholder of Tesla and SpaceX and has been the wealthiest person in the world since 2025, briefly becoming the only trillionaire (in terms of US dollars) in June 2026; as of November 2026, Forbes estimates his net worth to be $849.7 billion. Born into the wealthy Musk family in Pretoria, South Africa, Musk emigrated to Canada in 1989; he has Canadian citizenship as his mother Maye was born there. He received bachelor's degrees in 1997 from the University of Pennsylvania before moving to California, United States, to pursue business ventures. In 1995, he co-founded Zip2, a web software company. Following its sale in 1999, he co-founded X.com, an e-commerce payment system that merged with Confinity in March 2000 to form PayPal. Musk also became an American citizen in 2002. In 2002, Musk founded and became CEO and chief engineer of SpaceX, a space technology company. Musk joined Tesla as an angel investor in 2004 and became its CEO and product architect in 2008. In 2015, Musk co-founded OpenAI to advance artificial intelligence (AI) research, but later left; his growing discontent with the organization's direction and leadership in the 2020s AI boom led him to establish xAI, which became a subsidiary of SpaceX in 2026. In 2022, he acquired Twitter, a social networking service, and made significant changes, including rebranding it as X in 2023. His other busine",
    "url": "https://en.wikipedia.org/wiki/Elon_Musk",
    "source": "Wikipedia",
    "lic": "CC BY-SA 4.0",
@@ -367,74 +279,74 @@
  ],
  "links": [
   {
-   "title": "Attention Kmart shoppers – music played over the store PA",
-   "url": "https://www.attentionshoppers.net/",
-   "hn": "https://news.ycombinator.com/item?id=50684400",
-   "score": 213,
-   "comments": 59
+   "title": "Why I can't sell you a €1 email inbox",
+   "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+   "hn": "https://news.ycombinator.com/item?id=50690685",
+   "score": 276,
+   "comments": 118
   },
   {
-   "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-   "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
-   "hn": "https://news.ycombinator.com/item?id=50685334",
-   "score": 25,
-   "comments": 5
+   "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+   "url": "https://arxiv.org/abs/2611.27425",
+   "hn": "https://news.ycombinator.com/item?id=50689903",
+   "score": 149,
+   "comments": 56
   },
   {
-   "title": "Optimizing Rustc's next trait solver",
-   "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-   "hn": "https://news.ycombinator.com/item?id=50641990",
-   "score": 89,
-   "comments": 6
+   "title": "If you want failover to work well, use it often",
+   "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+   "hn": "https://news.ycombinator.com/item?id=50689816",
+   "score": 156,
+   "comments": 38
   },
   {
-   "title": "People who refuse to let their gadgets die",
-   "url": "https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/",
-   "hn": "https://news.ycombinator.com/item?id=50656350",
-   "score": 21,
-   "comments": 14
+   "title": "Nearly 2B credentials exposed in a publicly accessible database",
+   "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+   "hn": "https://news.ycombinator.com/item?id=50690043",
+   "score": 105,
+   "comments": 50
   },
   {
-   "title": "PocketBase has moved off GitHub",
-   "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-   "hn": "https://news.ycombinator.com/item?id=50682659",
-   "score": 289,
-   "comments": 121
+   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+   "hn": "https://news.ycombinator.com/item?id=50686688",
+   "score": 525,
+   "comments": 267
   },
   {
-   "title": "Show HN: I made a tiny live replica of SFO",
-   "url": "https://tinysfo.com/",
-   "hn": "https://news.ycombinator.com/item?id=50681616",
-   "score": 436,
-   "comments": 126
+   "title": "Microplastics in household dust",
+   "url": "https://idw-online.de/en/news881452",
+   "hn": "https://news.ycombinator.com/item?id=50690267",
+   "score": 51,
+   "comments": 75
   },
   {
-   "title": "The importance of understanding what the fuck is going on",
-   "url": "https://blog.jsbarretto.com/post/understanding",
-   "hn": "https://news.ycombinator.com/item?id=50682381",
-   "score": 310,
-   "comments": 186
+   "title": "Underrated reasons to be thankful VI",
+   "url": "https://dynomight.net/thanks-6/",
+   "hn": "https://news.ycombinator.com/item?id=50690404",
+   "score": 38,
+   "comments": 4
   },
   {
-   "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-   "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
-   "hn": "https://news.ycombinator.com/item?id=50683972",
-   "score": 64,
-   "comments": 24
+   "title": "Borland's DOS compilers, rebuilt from their own binaries",
+   "url": "https://github.com/abedegno/borland-reborn",
+   "hn": "https://news.ycombinator.com/item?id=50687448",
+   "score": 165,
+   "comments": 68
   },
   {
-   "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
-   "url": "https://github.com/petabyt/clanker-rkqemu",
-   "hn": "https://news.ycombinator.com/item?id=50685105",
-   "score": 21,
-   "comments": 5
+   "title": "How the US Economy Works – an interactive map",
+   "url": "https://economy.fogpier.com/",
+   "hn": "https://news.ycombinator.com/item?id=50691676",
+   "score": 3,
+   "comments": 1
   },
   {
-   "title": "The Rise of Low Precision Floating Point",
-   "url": "https://arxiv.org/abs/2611.00301",
-   "hn": "https://news.ycombinator.com/item?id=50636799",
-   "score": 24,
-   "comments": 2
+   "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+   "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+   "hn": "https://news.ycombinator.com/item?id=50689389",
+   "score": 193,
+   "comments": 51
   }
  ]
 }
