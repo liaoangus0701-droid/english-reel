@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:29:12.435Z",
+ "updated": "2026-11-30T08:17:05.957Z",
  "items": [
   {
    "id": "10a6e7d72bb7",
@@ -10,7 +10,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-11-29T20:29:12.105Z"
+   "date": "2026-11-30T08:17:05.633Z"
   },
   {
    "id": "a3847e1008e8",
@@ -21,7 +21,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-11-29T20:29:12.105Z"
+   "date": "2026-11-30T08:17:05.633Z"
   },
   {
    "id": "908e279920ec",
@@ -32,7 +32,51 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-11-29T20:29:12.105Z"
+   "date": "2026-11-30T08:17:05.633Z"
+  },
+  {
+   "id": "664605664522",
+   "topic": "國際",
+   "title": "Netflix to debut first Pakistani original series amid a silent ban in India",
+   "text": "Netflix’s first Urdu-language series faces an uncertain India release amid political pressure, boycott calls and a wider debate over the place of Pakistani artists and culture.",
+   "url": "https://globalvoices.org/2026/11/30/netflix-to-debut-first-pakistani-original-series-amid-a-silent-ban-in-india/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-11-30T07:46:06.000Z"
+  },
+  {
+   "id": "c1f15f451495",
+   "topic": "科技",
+   "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
+   "text": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Supermoon Before Star",
+   "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-11-30T05:05:00.000Z"
+  },
+  {
+   "id": "ab6a375bb974",
+   "topic": "科技",
+   "title": "Alpenglow Bathes Himalayas in Gold",
+   "text": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-11-30T05:01:00.000Z"
+  },
+  {
+   "id": "42d7d1f9da4b",
+   "topic": "科技",
+   "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+   "text": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency&#8217;s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company&#8217;s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday",
+   "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-11-29T20:17:39.000Z"
   },
   {
    "id": "ab6e17a521f4",
@@ -46,6 +90,17 @@
    "date": "2026-11-29T08:44:02.000Z"
   },
   {
+   "id": "0acca2852ce4",
+   "topic": "科技",
+   "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+   "text": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Barnard 68: Dark",
+   "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-11-29T05:05:00.000Z"
+  },
+  {
    "id": "56cb209bbf43",
    "topic": "國際",
    "title": "Indonesia’s Mama Aleta: Don’t wait for permission to protect Mother Nature",
@@ -55,6 +110,17 @@
    "lic": "CC BY",
    "ok": true,
    "date": "2026-11-28T08:32:56.000Z"
+  },
+  {
+   "id": "cb9d823fc488",
+   "topic": "科技",
+   "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
+   "text": "APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Apollo 17 VIP",
+   "url": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-11-28T05:05:00.000Z"
   },
   {
    "id": "00b059ede5e4",
@@ -68,6 +134,28 @@
    "date": "2026-11-27T20:07:43.000Z"
   },
   {
+   "id": "b19d92564b49",
+   "topic": "科技",
+   "title": "Artemis III Astronaut Andre Douglas Visits VAB",
+   "text": "NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026. During Artemis III, four RS-25 engines will power the SLS (Space Launch System) rocket core stage to send the Orion",
+   "url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-11-27T15:01:00.000Z"
+  },
+  {
+   "id": "6121335bd5a3",
+   "topic": "科技",
+   "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
+   "text": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency. Investigations from NASA’s Biological and Physical Sciences Division will advance research that benefits life on Earth and future exploration, expanding knowledge of space crops and human health. Groundbreaking",
+   "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-11-27T14:22:00.000Z"
+  },
+  {
    "id": "afbd9be7e62c",
    "topic": "國際",
    "title": "Who speaks for the voiceless in Tanzania?",
@@ -77,6 +165,17 @@
    "lic": "CC BY",
    "ok": true,
    "date": "2026-11-27T07:54:18.000Z"
+  },
+  {
+   "id": "284a39e2dc64",
+   "topic": "科技",
+   "title": "APOD: 2026 November 27 – The Moon Watchers",
+   "text": "APOD Science APOD APOD: 2026 November 27 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Moon Watchers",
+   "url": "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-11-27T05:05:00.000Z"
   },
   {
    "id": "da0a3f9a9dd6",
@@ -121,17 +220,6 @@
    "lic": "NASA（多數內容無版權）",
    "ok": true,
    "date": "2026-11-23T17:23:50.000Z"
-  },
-  {
-   "id": "422fd606fcca",
-   "topic": "國際",
-   "title": "Nigerien women lose their rights before ever reaching a courtroom",
-   "text": "Long before reaching any courtroom, women face barriers not only within their families and communities, but also in the resolution of disputes, often over land, inheritance, and child custody.",
-   "url": "https://globalvoices.org/2026/11/23/nigerien-women-lose-their-rights-before-ever-reaching-a-courtroom/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-11-23T06:45:21.000Z"
   },
   {
    "id": "ea6f6bfd95ee",
@@ -225,7 +313,7 @@
    "id": "f5b3ff01ae76",
    "topic": "科技人物",
    "title": "Jensen Huang - profile",
-   "text": "Jen-Hsun \"Jensen\" Huang (born February 17, 1963) is a Taiwanese and American electrical engineer and business executive who is the co-founder, president, and chief executive officer (CEO) of Nvidia, one of the world's most valuable companies. As of November 2026, Forbes estimates his net worth at US$143.4 billion, making him the 13th-wealthiest person in the world. Born in Taipei, Huang spent his childhood in Taiwan and Thailand before immigrating to the United States. After earning a master's degree from Stanford University, he launched Nvidia alongside Chris Malachowsky and Curtis Priem from a Denny's restaurant in San Jose, California, in 1993. Huang led the company out of near-bankruptcy during the 1990s and oversaw its expansion from graphics processing unit (GPU) development into high-performance computing and artificial intelligence (AI). Under Huang's leadership, Nvidia experienced massive growth during the AI boom, becoming the first company to reach a market capitalization of more than $5 trillion in 2025. He briefly resigned from Nvidia in 2026 after reports of extramarital affairs, including one with a woman suspected of Chinese espionage, but was quickly reinstated. U.S. intelligence officials later said that there was no evidence that the affair was directed by the Chinese government. In 2021 and 2024, Time magazine included Huang in its list of the most influential people, and later named him as one of the \"Architects of AI\" for its 2025 Person of the Year. He ",
+   "text": "Jen-Hsun \"Jensen\" Huang (born February 17, 1963) is a Taiwanese and American electrical engineer and business executive who is the co-founder, president, and chief executive officer (CEO) of Nvidia, one of the world's most valuable companies. As of November 2026, Forbes estimates his net worth at US$143.4 billion, making him the 13th-wealthiest person in the world. Born in Taipei, Huang spent his childhood in Taiwan and Thailand before emigrating to the United States. After earning a master's degree from Stanford University, he launched Nvidia alongside Chris Malachowsky and Curtis Priem from a Denny's restaurant in San Jose, California, in 1993. Huang led the company out of near-bankruptcy during the 1990s and oversaw its expansion from graphics processing unit (GPU) development into high-performance computing and artificial intelligence (AI). Under Huang's leadership, Nvidia experienced massive growth during the AI boom, becoming the first company to reach a market capitalization of more than $5 trillion in 2025. He briefly resigned from Nvidia in 2026 after reports of extramarital affairs, including one with a woman suspected of Chinese espionage, but was quickly reinstated. U.S. intelligence officials later said that there was no evidence that the affair was directed by the Chinese government. In 2021 and 2024, Time magazine included Huang in its list of the most influential people, and later named him as one of the \"Architects of AI\" for its 2025 Person of the Year. He w",
    "url": "https://en.wikipedia.org/wiki/Jensen_Huang",
    "source": "Wikipedia",
    "lic": "CC BY-SA 4.0",
@@ -279,74 +367,74 @@
  ],
  "links": [
   {
-   "title": "Why I can't sell you a €1 email inbox",
-   "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-   "hn": "https://news.ycombinator.com/item?id=50690685",
-   "score": 276,
-   "comments": 118
+   "title": "Sudoku's Hidden Rule",
+   "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+   "hn": "https://news.ycombinator.com/item?id=50695539",
+   "score": 161,
+   "comments": 70
   },
   {
-   "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-   "url": "https://arxiv.org/abs/2611.27425",
-   "hn": "https://news.ycombinator.com/item?id=50689903",
-   "score": 149,
-   "comments": 56
+   "title": "The state of Rust allocators in 2026: stabilised",
+   "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+   "hn": "https://news.ycombinator.com/item?id=50676130",
+   "score": 62,
+   "comments": 11
+  },
+  {
+   "title": "Claude and I found a dwarf planet candidate",
+   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+   "hn": "https://news.ycombinator.com/item?id=50693649",
+   "score": 324,
+   "comments": 136
+  },
+  {
+   "title": "Post-quantum encryption adoption",
+   "url": "https://radar.cloudflare.com/post-quantum",
+   "hn": "https://news.ycombinator.com/item?id=50693569",
+   "score": 235,
+   "comments": 109
   },
   {
    "title": "If you want failover to work well, use it often",
    "url": "https://bencane.com/posts/2026-11-25-failover-often/",
    "hn": "https://news.ycombinator.com/item?id=50689816",
-   "score": 156,
-   "comments": 38
+   "score": 388,
+   "comments": 89
   },
   {
-   "title": "Nearly 2B credentials exposed in a publicly accessible database",
-   "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-   "hn": "https://news.ycombinator.com/item?id=50690043",
-   "score": 105,
-   "comments": 50
+   "title": "Self-hosted software development factory",
+   "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+   "hn": "https://news.ycombinator.com/item?id=50693617",
+   "score": 158,
+   "comments": 63
   },
   {
-   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-   "hn": "https://news.ycombinator.com/item?id=50686688",
-   "score": 525,
-   "comments": 267
+   "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+   "url": "https://health.clevelandclinic.org/ozempic-babies",
+   "hn": "https://news.ycombinator.com/item?id=50693701",
+   "score": 176,
+   "comments": 133
   },
   {
-   "title": "Microplastics in household dust",
-   "url": "https://idw-online.de/en/news881452",
-   "hn": "https://news.ycombinator.com/item?id=50690267",
-   "score": 51,
+   "title": "New York Ban AI Chatbot Toys for 5 Years",
+   "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+   "hn": "https://news.ycombinator.com/item?id=50635246",
+   "score": 128,
    "comments": 75
   },
   {
-   "title": "Underrated reasons to be thankful VI",
-   "url": "https://dynomight.net/thanks-6/",
-   "hn": "https://news.ycombinator.com/item?id=50690404",
-   "score": 38,
-   "comments": 4
+   "title": "Historic Great Lakes Bulker Departs for Boneyard",
+   "url": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
+   "hn": "https://news.ycombinator.com/item?id=50673375",
+   "score": 18,
+   "comments": 5
   },
   {
-   "title": "Borland's DOS compilers, rebuilt from their own binaries",
-   "url": "https://github.com/abedegno/borland-reborn",
-   "hn": "https://news.ycombinator.com/item?id=50687448",
-   "score": 165,
-   "comments": 68
-  },
-  {
-   "title": "How the US Economy Works – an interactive map",
-   "url": "https://economy.fogpier.com/",
-   "hn": "https://news.ycombinator.com/item?id=50691676",
-   "score": 3,
-   "comments": 1
-  },
-  {
-   "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-   "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-   "hn": "https://news.ycombinator.com/item?id=50689389",
-   "score": 193,
-   "comments": 51
+   "title": "Cyanobacterium can adapt to simulated Martian conditions",
+   "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+   "hn": "https://news.ycombinator.com/item?id=50693623",
+   "score": 88,
+   "comments": 25
   }
  ]
 }
