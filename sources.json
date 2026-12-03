@@ -1,38 +1,27 @@
 {
- "updated": "2026-12-02T02:22:03.823Z",
+ "updated": "2026-12-03T07:13:20.088Z",
  "items": [
   {
    "id": "a54987095674",
    "topic": "國際",
    "title": "British actor Michael Caine dies at the age of 93 .",
-   "text": "British actor Michael Caine dies at the age of 93 . Sir Michael Maurice Caine was an English actor. Known for his distinctive Cockney accent, he appeared in more than 130 films over a career that spanned nine decades and is considered a major figure in modern British culture. He received numerous awards including two Academy Awards, a BAFTA Award, three Golden Globe Awards, and a Screen Actors Guild Award. As of 2017, the films in which Caine appeared have grossed over US$7.8 billion worldwide. Caine was one of only five male actors to have been nominated for an Academy Award for acting in five different decades. In 2000, he received a BAFTA Fellowship and was knighted by Queen Elizabeth II.",
+   "text": "British actor Michael Caine dies at the age of 93 . Sir Michael Caine was an English actor. Known for his distinctive Cockney accent, he appeared in more than 130 films over a career that spanned nine decades and was a major figure in British culture. He received numerous awards, including two Academy Awards, two BAFTA Awards, three Golden Globe Awards, a People's Choice Award, a Satellite Award and a Screen Actors Guild Award. As of 2017, the films in which Caine appeared have grossed over US$7.8 billion worldwide. Caine was one of only five male actors to have been nominated for an Academy Award for acting in five different decades. In 2000, he received a BAFTA Fellowship and was knighted by Queen Elizabeth II.",
    "url": "https://en.wikipedia.org/wiki/Michael_Caine",
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-02T02:22:03.448Z"
-  },
-  {
-   "id": "4bb2bb6dcecd",
-   "topic": "國際",
-   "title": "American investor and philanthropist Warren Buffett dies at the age of 96 .",
-   "text": "American investor and philanthropist Warren Buffett dies at the age of 96 . Warren Edward Buffett was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. As a result of his success, Buffett was dubbed \"the greatest investor of all time\". According to Forbes, Buffett's estimated net worth in 2026 stood at US$157.5 billion, making him the seventh-richest person in the world at the time of his death.",
-   "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
-   "source": "Wikipedia In the news",
-   "lic": "CC BY-SA 4.0",
-   "ok": true,
-   "date": "2026-12-02T02:22:03.448Z"
+   "date": "2026-12-03T07:13:19.900Z"
   },
   {
    "id": "10004ed71d6a",
    "topic": "國際",
-   "title": "The People's Party , led by Alberto Núñez Feijóo , wins a plurality of seats in the Cortes Generales in the Spanish gene",
-   "text": "The People's Party , led by Alberto Núñez Feijóo , wins a plurality of seats in the Cortes Generales in the Spanish general election . A general election was held in Spain on 29 November 2026 to elect the members of the 16th Cortes Generales under the Spanish Constitution of 1978. All 350 seats in the Congress of Deputies were up for election, as well as 209 of 267 seats in the Senate. The People's Party, known mostly by its acronym, PP, is a conservative and Christian democratic political party in Spain.",
+   "title": "The People's Party , led by Alberto Núñez Feijóo , wins the most seats in the Cortes Generales in the Spanish general el",
+   "text": "The People's Party , led by Alberto Núñez Feijóo , wins the most seats in the Cortes Generales in the Spanish general election . A general election was held in Spain on 29 November 2026 to elect the members of the 16th Cortes Generales under the Spanish Constitution of 1978. All 350 seats in the Congress of Deputies were up for election, as well as 209 of 267 seats in the Senate. The People's Party, known mostly by its acronym, PP, is a conservative and Christian democratic political party in Spain.",
    "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-02T02:22:03.448Z"
+   "date": "2026-12-03T07:13:19.900Z"
   },
   {
    "id": "f4adb709f039",
@@ -43,51 +32,139 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-02T02:22:03.448Z"
+   "date": "2026-12-03T07:13:19.900Z"
   },
   {
-   "id": "10a6e7d72bb7",
+   "id": "4bb2bb6dcecd",
    "topic": "國際",
-   "title": "The National Party wins a plurality of seats but the incumbent coalition government falls short of a majority in the New",
-   "text": "The National Party wins a plurality of seats but the incumbent coalition government falls short of a majority in the New Zealand general election . This article summarises results of the 7 November 2026 New Zealand general election, including both party vote and electorate vote outcomes. The New Zealand National Party, often shortened to National, or the Nats, is a centre-right political party in New Zealand that is the current senior governing party. It is one of two major parties that dominate contemporary New Zealand politics, alongside its traditional rival, the Labour Party.",
-   "url": "https://en.wikipedia.org/wiki/Results_of_the_2026_New_Zealand_general_election",
+   "title": "American investor and philanthropist Warren Buffett dies at the age of 96 .",
+   "text": "American investor and philanthropist Warren Buffett dies at the age of 96 . Warren Edward Buffett was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. As a result of his success, Buffett was dubbed \"the greatest investor of all time\". According to Forbes, Buffett's estimated net worth made him the richest person in the world for a year and the seventh-richest person in the world at the time of his death.",
+   "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-02T02:22:03.448Z"
+   "date": "2026-12-03T07:13:19.899Z"
   },
   {
-   "id": "bf2ab80619ba",
+   "id": "5f65ed99c2c1",
    "topic": "科技",
-   "title": "NASA Launches Foundation Model to Support Medical Research",
-   "text": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
-   "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+   "title": "APOD: 2026 December 3 – The Dragon’s Egg",
+   "text": "APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Dragon&#8217;s",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
    "source": "NASA News Releases",
    "lic": "NASA（多數內容無版權）",
    "ok": true,
-   "date": "2026-12-01T20:00:48.000Z"
+   "date": "2026-12-03T05:05:00.000Z"
   },
   {
-   "id": "fa3a24daeba3",
+   "id": "9581608352ba",
    "topic": "科技",
-   "title": "What’s Up: December 2026 Skywatching Tips from NASA",
-   "text": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound for Jupiter swings by Earth, one of the year’s best meteor showers lights up the night, and a supermoon closes",
-   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+   "title": "America’s First Homestead Claim",
+   "text": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
    "source": "NASA News Releases",
    "lic": "NASA（多數內容無版權）",
    "ok": true,
-   "date": "2026-12-01T17:00:05.000Z"
+   "date": "2026-12-03T05:01:00.000Z"
   },
   {
-   "id": "e538e338de57",
+   "id": "28ea9afdc53a",
+   "topic": "國際",
+   "title": "Ugandan fishing communities wait for accountability over a conservation project that led to violence and killings",
+   "text": "The LEAF II project had failed to protect the very people it was supposed to benefit. Three years on, affected communities are still waiting for justice.",
+   "url": "https://globalvoices.org/2026/12/02/ugandan-fishing-communities-wait-for-accountability-over-a-conservation-project-that-led-to-violence-and-killings/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-02T23:18:24.000Z"
+  },
+  {
+   "id": "a01c0f71b64f",
    "topic": "科技",
-   "title": "Hubble Spots Sea of Stars",
-   "text": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA&#8217;s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations",
-   "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
+   "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+   "text": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and successful mission.&#160;&#160; The evening began with remarks from",
+   "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
    "source": "NASA News Releases",
    "lic": "NASA（多數內容無版權）",
    "ok": true,
-   "date": "2026-12-01T16:13:32.000Z"
+   "date": "2026-12-02T20:22:56.000Z"
+  },
+  {
+   "id": "559df74fdcbc",
+   "topic": "科技",
+   "title": "Approach Above Africa",
+   "text": "In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock hills of Algeria&#8217;s Saoura Valley. The spacecraft docked autonomously at 7:08 a.m. EST Thursday. Get updates on space station activity, including",
+   "url": "https://www.nasa.gov/image-article/approach-above-africa/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-02T18:18:09.000Z"
+  },
+  {
+   "id": "bc81036029cf",
+   "topic": "科技",
+   "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+   "text": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likelihood of high-tide flooding. That Kelvin wave can be seen crawling up the coastline in",
+   "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-02T17:55:37.000Z"
+  },
+  {
+   "id": "358f590de1b9",
+   "topic": "科技",
+   "title": "NASA Town Hall Schedule at AGU Fall Meeting",
+   "text": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science &#038; Roman Telescope First Look ObservationsNASA Administrator Jared Issacman 158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial Transition InitiativeNina Pahlevan Christopher Neigh 2007 – West MC6:00 PMNASA Space Weather",
+   "url": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-02T17:04:56.000Z"
+  },
+  {
+   "id": "2fe376aefd52",
+   "topic": "國際",
+   "title": "Is Latin America ready to grow old?",
+   "text": "In Latin America, the population is aging faster than its safety nets and institutions can adapt.",
+   "url": "https://globalvoices.org/2026/12/02/is-latin-america-ready-to-grow-old/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-02T16:30:05.000Z"
+  },
+  {
+   "id": "b829a23a3c8e",
+   "topic": "國際",
+   "title": "A veteran labour rights activist discusses Hong Kong’s high construction industry fatality rate",
+   "text": "Global Voices interviewed Fay Siu, director of the Association for the Rights of Industrial Accident Victims, to get the labour rights activist's opinion on Hong Kong’s poor construction safety track record.",
+   "url": "https://globalvoices.org/2026/12/02/a-veteran-labour-rights-activist-discusses-hong-kongs-high-construction-industry-fatality-rate/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-02T08:18:15.000Z"
+  },
+  {
+   "id": "cca5fbe0636d",
+   "topic": "科技",
+   "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
+   "text": "APOD Science APOD APOD: 2026 December 2 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Curious",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-02T05:05:00.000Z"
+  },
+  {
+   "id": "175ece8ca31f",
+   "topic": "科技",
+   "title": "Shades of Autumn and Winter in Japan",
+   "text": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-02T05:01:00.000Z"
   },
   {
    "id": "688cea189bcf",
@@ -112,28 +189,6 @@
    "date": "2026-12-01T05:30:51.000Z"
   },
   {
-   "id": "2eab30c895e3",
-   "topic": "科技",
-   "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
-   "text": "APOD Science APOD APOD: 2026 December 1 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Asteroids Didymos",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-01T05:05:00.000Z"
-  },
-  {
-   "id": "a0c2b34bd64d",
-   "topic": "科技",
-   "title": "Nor’easter Churns Atlantic Waters",
-   "text": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
-   "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-01T05:00:00.000Z"
-  },
-  {
    "id": "e11b94479507",
    "topic": "國際",
    "title": "Venezuela’s transition journey: A narrative on the crucial role of the judiciary",
@@ -143,17 +198,6 @@
    "lic": "CC BY",
    "ok": true,
    "date": "2026-11-30T18:57:15.000Z"
-  },
-  {
-   "id": "131208538a85",
-   "topic": "科技",
-   "title": "Hubble Studies Galaxy Similar to Milky Way",
-   "text": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able",
-   "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-11-30T16:16:57.000Z"
   },
   {
    "id": "664605664522",
@@ -167,28 +211,6 @@
    "date": "2026-11-30T07:46:06.000Z"
   },
   {
-   "id": "c1f15f451495",
-   "topic": "科技",
-   "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
-   "text": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Supermoon Before Star",
-   "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-11-30T05:05:00.000Z"
-  },
-  {
-   "id": "ab6a375bb974",
-   "topic": "科技",
-   "title": "Alpenglow Bathes Himalayas in Gold",
-   "text": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
-   "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-11-30T05:01:00.000Z"
-  },
-  {
    "id": "ab6e17a521f4",
    "topic": "國際",
    "title": "Justice reforms advance in courts, but stall at the top in Senegal",
@@ -198,39 +220,6 @@
    "lic": "CC BY",
    "ok": true,
    "date": "2026-11-29T08:44:02.000Z"
-  },
-  {
-   "id": "56cb209bbf43",
-   "topic": "國際",
-   "title": "Indonesia’s Mama Aleta: Don’t wait for permission to protect Mother Nature",
-   "text": "Two decades after Mollo women resisted marble mining in Indonesia, the climate crisis brings new urgency to their struggle for nature, Indigenous rights and collective action.",
-   "url": "https://globalvoices.org/2026/11/28/indonesias-mama-aleta-dont-wait-for-permission-to-protect-mother-nature/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-11-28T08:32:56.000Z"
-  },
-  {
-   "id": "00b059ede5e4",
-   "topic": "國際",
-   "title": "International Court of Justice rules Myanmar committed genocide against the Rohingya people",
-   "text": "\"This verdict brings a sense of healing for me, too. It feels as though one of the chronic diseases Myanmar suffer has finally been named.\"",
-   "url": "https://globalvoices.org/2026/11/27/international-court-of-justice-rules-myanmar-committed-genocide-against-the-rohingya-people/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-11-27T20:07:43.000Z"
-  },
-  {
-   "id": "afbd9be7e62c",
-   "topic": "國際",
-   "title": "Who speaks for the voiceless in Tanzania?",
-   "text": "\"The law guarantees freedom of expression, but people who criticize the government face arrest, intimidation, and, in some cases, alleged abduction.\"",
-   "url": "https://globalvoices.org/2026/11/27/who-speaks-for-the-voiceless-in-tanzania/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-11-27T07:54:18.000Z"
   },
   {
    "id": "d7229f632137",
@@ -253,17 +242,6 @@
    "lic": "NASA（多數內容無版權）",
    "ok": true,
    "date": "2026-11-20T05:01:00.000Z"
-  },
-  {
-   "id": "bb697c970496",
-   "topic": "科技",
-   "title": "Sierra Snow Season Spins Up",
-   "text": "A widespread, early-season snowstorm blanketed California’s mountains in white in mid-November 2026.",
-   "url": "https://science.nasa.gov/earth/earth-observatory/sierra-snow-season-spins-up/",
-   "source": "NASA Technology",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-11-18T05:01:00.000Z"
   },
   {
    "id": "a340db0717e6",
@@ -324,7 +302,7 @@
    "id": "f5b3ff01ae76",
    "topic": "科技人物",
    "title": "Jensen Huang - profile",
-   "text": "Jen-Hsun \"Jensen\" Huang (born February 17, 1963) is a Taiwanese and American electrical engineer and business executive who is the co-founder, president, and chief executive officer (CEO) of Nvidia, one of the world's most valuable companies. As of December 2026, Forbes estimates his net worth at US$136 billion, making him the 12th-wealthiest person in the world. Born in Taipei, Huang spent his childhood in Taiwan and Thailand before immigrating to the United States. After earning a master's degree from Stanford University, he launched Nvidia alongside Chris Malachowsky and Curtis Priem from a Denny's restaurant in San Jose, California, in 1993. Huang led the company out of near-bankruptcy during the 1990s and oversaw its expansion from graphics processing unit (GPU) development into high-performance computing and artificial intelligence (AI). Under Huang's leadership, Nvidia experienced massive growth during the AI boom, becoming the first company to reach a market capitalization of more than $5 trillion in 2025. He briefly resigned from Nvidia in 2026 after reports of extramarital affairs. U.S. intelligence officials later said that there was no evidence that the affair was directed by the Chinese government. In 2021 and 2024, Time magazine included Huang in its list of the most influential people, and later named him as one of the \"Architects of AI\" for its 2025 Person of the Year. He was awarded the Queen Elizabeth Prize for Engineering in 2025 and the IEEE Medal of Honor",
+   "text": "Jen-Hsun \"Jensen\" Huang (born February 17, 1963) is a Taiwanese and American electrical engineer and business executive who is the co-founder, president, and current chief executive officer (CEO) of Nvidia, one of the world's most valuable companies. As of December 2026, Forbes estimates his net worth at US$132.4 billion, making him the 13th-wealthiest person in the world. Born in Taipei, Huang spent his childhood in Taiwan and Thailand before immigrating to the United States. After earning a master's degree from Stanford University, he launched Nvidia alongside Chris Malachowsky and Curtis Priem from a Denny's restaurant in San Jose, California, in 1993. Huang led the company out of near-bankruptcy during the 1990s and oversaw its expansion from graphics processing unit (GPU) development into high-performance computing and artificial intelligence (AI). Under Huang's leadership, Nvidia experienced massive growth during the AI boom, becoming the first company to reach a market capitalization of more than $5 trillion in 2025. In November 2026, he resigned from Nvidia after reports of extramarital affairs, including one with Alice Huang, a Chinese business executive whom the U.S. government suspected of being a spy for China; he was reinstated less than two weeks later. U.S. intelligence officials later said that there was no evidence that the affair was directed by the Chinese government. In 2021 and 2024, Time magazine included Huang in its list of the most influential people,",
    "url": "https://en.wikipedia.org/wiki/Jensen_Huang",
    "source": "Wikipedia",
    "lic": "CC BY-SA 4.0",
@@ -378,74 +356,74 @@
  ],
  "links": [
   {
-   "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-   "url": "https://www.aboutamazon.com/amazon-ergo",
-   "hn": "https://news.ycombinator.com/item?id=50718402",
-   "score": 1008,
-   "comments": 426
+   "title": "NSA advises immediate transition to post-quantum cryptography",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "hn": "https://news.ycombinator.com/item?id=50730738",
+   "score": 2010,
+   "comments": 979
   },
   {
-   "title": "Advent of Code 2026",
-   "url": "https://adventofcode.com/",
-   "hn": "https://news.ycombinator.com/item?id=50698717",
-   "score": 378,
-   "comments": 520
+   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "hn": "https://news.ycombinator.com/item?id=50736464",
+   "score": 674,
+   "comments": 147
   },
   {
-   "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-   "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-   "hn": "https://news.ycombinator.com/item?id=50720734",
-   "score": 145,
-   "comments": 38
+   "title": "What to Make of the NSA Advisory",
+   "url": "https://words.filippo.io/nsa-advisory/",
+   "hn": "https://news.ycombinator.com/item?id=50734452",
+   "score": 781,
+   "comments": 226
   },
   {
-   "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-   "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-   "hn": "https://news.ycombinator.com/item?id=50718594",
-   "score": 92,
-   "comments": 39
+   "title": "Agent harnesses need their eBPF",
+   "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+   "hn": "https://news.ycombinator.com/item?id=50740535",
+   "score": 89,
+   "comments": 18
   },
   {
-   "title": "Ty 1.0: Fast Python type checker and language server",
-   "url": "https://astral.sh/blog/ty-1.0",
-   "hn": "https://news.ycombinator.com/item?id=50717444",
-   "score": 452,
-   "comments": 114
+   "title": "HTML esoterica – en-GB vs. en_GB",
+   "url": "https://www.htmhell.dev/adventcalendar/2026/1/",
+   "hn": "https://news.ycombinator.com/item?id=50711763",
+   "score": 27,
+   "comments": 2
   },
   {
-   "title": "ATProto's private data protocol is now in beta",
-   "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-   "hn": "https://news.ycombinator.com/item?id=50719485",
-   "score": 237,
-   "comments": 107
+   "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
+   "url": "https://jiga.io/about-us/",
+   "hn": "https://news.ycombinator.com/item?id=50741799",
+   "score": 1,
+   "comments": 0
   },
   {
-   "title": "Warren Buffett has died",
-   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-   "hn": "https://news.ycombinator.com/item?id=50722317",
-   "score": 1117,
-   "comments": 428
+   "title": "The E-ink Computing Challenge",
+   "url": "https://riddle.press/the-e-ink-computing-challenge/",
+   "hn": "https://news.ycombinator.com/item?id=50705804",
+   "score": 121,
+   "comments": 47
   },
   {
-   "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
-   "url": "https://caveman.so/news/introducing-caveling-2-mini",
-   "hn": "https://news.ycombinator.com/item?id=50721160",
-   "score": 76,
-   "comments": 11
+   "title": "The end of freelance web development",
+   "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+   "hn": "https://news.ycombinator.com/item?id=50732864",
+   "score": 460,
+   "comments": 396
   },
   {
-   "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
-   "url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
-   "hn": "https://news.ycombinator.com/item?id=50694060",
-   "score": 48,
-   "comments": 21
+   "title": "Nvidia partners with SpaceX to launch datacenters into space",
+   "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+   "hn": "https://news.ycombinator.com/item?id=50730556",
+   "score": 418,
+   "comments": 1170
   },
   {
-   "title": "Cryptopocalypse",
-   "url": "https://www.argmin.net/p/cryptopocalypse",
-   "hn": "https://news.ycombinator.com/item?id=50716305",
-   "score": 485,
-   "comments": 279
+   "title": "Only 22% of new sites run WordPress",
+   "url": "https://joost.blog/share-of-new/",
+   "hn": "https://news.ycombinator.com/item?id=50741302",
+   "score": 9,
+   "comments": 2
   }
  ]
 }
