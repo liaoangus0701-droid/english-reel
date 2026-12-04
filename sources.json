@@ -1,38 +1,16 @@
 {
- "updated": "2026-12-03T07:13:20.088Z",
+ "updated": "2026-12-04T07:54:18.340Z",
  "items": [
   {
    "id": "a54987095674",
    "topic": "國際",
    "title": "British actor Michael Caine dies at the age of 93 .",
-   "text": "British actor Michael Caine dies at the age of 93 . Sir Michael Caine was an English actor. Known for his distinctive Cockney accent, he appeared in more than 130 films over a career that spanned nine decades and was a major figure in British culture. He received numerous awards, including two Academy Awards, two BAFTA Awards, three Golden Globe Awards, a People's Choice Award, a Satellite Award and a Screen Actors Guild Award. As of 2017, the films in which Caine appeared have grossed over US$7.8 billion worldwide. Caine was one of only five male actors to have been nominated for an Academy Award for acting in five different decades. In 2000, he received a BAFTA Fellowship and was knighted by Queen Elizabeth II.",
+   "text": "British actor Michael Caine dies at the age of 93 . Sir Michael Caine was an English actor. Known for his distinctive leading man roles, he acted in more than 130 films over a career that spanned nine decades and was a major figure in British culture. His accolades include two Academy Awards, an Actor Award, two BAFTA Awards and three Golden Globe Awards as well as nominations for three Emmy Awards. Caine was honored the BFI Fellowship in 1996 and the BAFTA Fellowship and was knighted by Queen Elizabeth II in 2000.",
    "url": "https://en.wikipedia.org/wiki/Michael_Caine",
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-03T07:13:19.900Z"
-  },
-  {
-   "id": "10004ed71d6a",
-   "topic": "國際",
-   "title": "The People's Party , led by Alberto Núñez Feijóo , wins the most seats in the Cortes Generales in the Spanish general el",
-   "text": "The People's Party , led by Alberto Núñez Feijóo , wins the most seats in the Cortes Generales in the Spanish general election . A general election was held in Spain on 29 November 2026 to elect the members of the 16th Cortes Generales under the Spanish Constitution of 1978. All 350 seats in the Congress of Deputies were up for election, as well as 209 of 267 seats in the Senate. The People's Party, known mostly by its acronym, PP, is a conservative and Christian democratic political party in Spain.",
-   "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
-   "source": "Wikipedia In the news",
-   "lic": "CC BY-SA 4.0",
-   "ok": true,
-   "date": "2026-12-03T07:13:19.900Z"
-  },
-  {
-   "id": "f4adb709f039",
-   "topic": "國際",
-   "title": "In association football, the Copa Libertadores concludes with Palmeiras defeating Estudiantes de La Plata in the final .",
-   "text": "In association football, the Copa Libertadores concludes with Palmeiras defeating Estudiantes de La Plata in the final . The final match of the 2026 Copa Libertadores, the 67th edition of South America's premier club association football tournament organized by CONMEBOL, was played by Brazilian club Palmeiras and Argentine team Estudiantes de La Plata on 28 November 2026 at Estadio Centenario in Montevideo, Uruguay. The 2026 Copa CONMEBOL Libertadores was the 67th edition of the CONMEBOL Libertadores, South America's premier club football tournament organized by CONMEBOL. The competition began on 3 February and ended on 28 November 2026, with the final played at Estadio Centenario in Montevideo, Uruguay.",
-   "url": "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_final",
-   "source": "Wikipedia In the news",
-   "lic": "CC BY-SA 4.0",
-   "ok": true,
-   "date": "2026-12-03T07:13:19.900Z"
+   "date": "2026-12-04T07:54:18.012Z"
   },
   {
    "id": "4bb2bb6dcecd",
@@ -43,29 +21,150 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-03T07:13:19.899Z"
+   "date": "2026-12-04T07:54:18.012Z"
   },
   {
-   "id": "5f65ed99c2c1",
+   "id": "ec53f687de17",
+   "topic": "國際",
+   "title": "The centre-right wing ( M + C + KD + L ) coalition forms a minority government led by incumbent PM Ulf Kristersson follo",
+   "text": "The centre-right wing ( M + C + KD + L ) coalition forms a minority government led by incumbent PM Ulf Kristersson following the Swedish general election . The 2026 Swedish general election, held on 13 September 2026, resulted in no clear alternative for a government. The Tidö parties – the Moderates (M), Christian Democrats (KD), Liberals (L) and Sweden Democrats (SD) – captured 173 seats, while the opposition – the Social Democrats (S), Left Party (V), Green Party (MP) and Centre Party (C) – captured 176 seats. The Moderate Party, commonly referred to as the Moderates, is a liberal-conservative political party in Sweden. The party generally supports tax cuts, the free market, civil liberties and economic liberalism. Globally, it is a full member of the International Democracy Union and the European People's Party.",
+   "url": "https://en.wikipedia.org/wiki/2026_Swedish_government_formation",
+   "source": "Wikipedia In the news",
+   "lic": "CC BY-SA 4.0",
+   "ok": true,
+   "date": "2026-12-04T07:54:18.012Z"
+  },
+  {
+   "id": "10004ed71d6a",
+   "topic": "國際",
+   "title": "The People's Party , led by Alberto Núñez Feijóo , wins the most seats in the Cortes Generales in the Spanish general el",
+   "text": "The People's Party , led by Alberto Núñez Feijóo , wins the most seats in the Cortes Generales in the Spanish general election . A general election was held in Spain on 29 November 2026 to elect the members of the 16th Cortes Generales under the Spanish Constitution of 1978. All 350 seats in the Congress of Deputies were up for election, as well as 209 of 267 seats in the Senate. The People's Party, known mostly by its acronym, PP, is a conservative and Christian democratic political party in Spain.",
+   "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
+   "source": "Wikipedia In the news",
+   "lic": "CC BY-SA 4.0",
+   "ok": true,
+   "date": "2026-12-04T07:54:18.012Z"
+  },
+  {
+   "id": "f4adb709f039",
+   "topic": "國際",
+   "title": "In association football, the Copa Libertadores concludes with Palmeiras defeating Estudiantes de La Plata in the final .",
+   "text": "In association football, the Copa Libertadores concludes with Palmeiras defeating Estudiantes de La Plata in the final . The final match of the 2026 Copa Libertadores, the 67th edition of South America's premier club association football tournament organized by CONMEBOL, was played by Brazilian club Palmeiras and Argentine team Estudiantes de La Plata on 28 November 2026 at Estadio Centenario in Montevideo, Uruguay. The 2026 Copa CONMEBOL Libertadores was the 67th edition of the CONMEBOL Libertadores, South America's premier club football tournament organized by CONMEBOL. The competition began on 3 February and ended on 28 November 2026, with the final played at Estadio Centenario in Montevideo, Uruguay.",
+   "url": "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_final",
+   "source": "Wikipedia In the news",
+   "lic": "CC BY-SA 4.0",
+   "ok": true,
+   "date": "2026-12-04T07:54:18.012Z"
+  },
+  {
+   "id": "0657bb1c4d5c",
    "topic": "科技",
-   "title": "APOD: 2026 December 3 – The Dragon’s Egg",
-   "text": "APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Dragon&#8217;s",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
+   "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+   "text": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Northern Mercury from",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
    "source": "NASA News Releases",
    "lic": "NASA（多數內容無版權）",
    "ok": true,
-   "date": "2026-12-03T05:05:00.000Z"
+   "date": "2026-12-04T05:05:00.000Z"
   },
   {
-   "id": "9581608352ba",
+   "id": "b672e0bf11e7",
    "topic": "科技",
-   "title": "America’s First Homestead Claim",
-   "text": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
-   "url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
+   "title": "Major Storm Soaks Southern California",
+   "text": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
    "source": "NASA News Releases",
    "lic": "NASA（多數內容無版權）",
    "ok": true,
-   "date": "2026-12-03T05:01:00.000Z"
+   "date": "2026-12-04T05:01:00.000Z"
+  },
+  {
+   "id": "4654a5f3d71b",
+   "topic": "科技",
+   "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+   "text": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment",
+   "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-03T21:14:28.000Z"
+  },
+  {
+   "id": "b8f7d1b14c83",
+   "topic": "科技",
+   "title": "Pixels &#038; Parcels – Managing New Mexico’s Water with Landsat",
+   "text": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
+   "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-03T19:27:00.000Z"
+  },
+  {
+   "id": "a8b7409fcd59",
+   "topic": "科技",
+   "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+   "text": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five years",
+   "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-03T18:00:00.000Z"
+  },
+  {
+   "id": "9819b3bfc1aa",
+   "topic": "國際",
+   "title": "Albania’s recent protests sparked misleading claims cross borders and screens",
+   "text": "As youth-led protests sparked street clashes in Albania, a parallel battle unfolded online. Recycled foreign footage, AI-generated images, and unverified claims attempted to distort the perceptions of the demonstrations.",
+   "url": "https://globalvoices.org/2026/12/03/albanias-recent-protests-sparked-misleading-claims-cross-borders-and-screens/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-03T17:00:23.000Z"
+  },
+  {
+   "id": "c07f41861398",
+   "topic": "科技",
+   "title": "I Am Artemis: Patricia Ortiz",
+   "text": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions. Ortiz is acting chief of Space Projects and Partnerships at NASA’s Armstrong Flight",
+   "url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-03T17:00:00.000Z"
+  },
+  {
+   "id": "020c00ccc471",
+   "topic": "科技",
+   "title": "Astronaut Installs IROSA",
+   "text": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, increases the orbital lab&#8217;s available power for research and operations by more than 160kW. Image credit: CSA/Joshua Kutryk",
+   "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-03T15:40:36.000Z"
+  },
+  {
+   "id": "a59a4c663403",
+   "topic": "國際",
+   "title": "From techno dance parties to podcasting: Multitalented Cúán de Búrca’s efforts to revitalize the Irish language",
+   "text": "“If you live outside a city or the Gaeltacht, it can be difficult to find opportunities to use your Irish in person, so it’s good to have that online community.”",
+   "url": "https://globalvoices.org/2026/12/03/from-techno-dance-parties-to-podcasting-multitalented-cuan-de-burcas-efforts-to-revitalize-the-irish-language/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-03T08:55:13.000Z"
+  },
+  {
+   "id": "7f2a2cb29f30",
+   "topic": "科技",
+   "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
+   "text": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate Thanksgiving, a chance to stop, relax with friends and family, and to give thanks for the year so far. The MSL team certainly",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-03T07:56:43.000Z"
   },
   {
    "id": "28ea9afdc53a",
@@ -77,50 +176,6 @@
    "lic": "CC BY",
    "ok": true,
    "date": "2026-12-02T23:18:24.000Z"
-  },
-  {
-   "id": "a01c0f71b64f",
-   "topic": "科技",
-   "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
-   "text": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and successful mission.&#160;&#160; The evening began with remarks from",
-   "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-02T20:22:56.000Z"
-  },
-  {
-   "id": "559df74fdcbc",
-   "topic": "科技",
-   "title": "Approach Above Africa",
-   "text": "In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock hills of Algeria&#8217;s Saoura Valley. The spacecraft docked autonomously at 7:08 a.m. EST Thursday. Get updates on space station activity, including",
-   "url": "https://www.nasa.gov/image-article/approach-above-africa/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-02T18:18:09.000Z"
-  },
-  {
-   "id": "bc81036029cf",
-   "topic": "科技",
-   "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
-   "text": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likelihood of high-tide flooding. That Kelvin wave can be seen crawling up the coastline in",
-   "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-02T17:55:37.000Z"
-  },
-  {
-   "id": "358f590de1b9",
-   "topic": "科技",
-   "title": "NASA Town Hall Schedule at AGU Fall Meeting",
-   "text": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science &#038; Roman Telescope First Look ObservationsNASA Administrator Jared Issacman 158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial Transition InitiativeNina Pahlevan Christopher Neigh 2007 – West MC6:00 PMNASA Space Weather",
-   "url": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-02T17:04:56.000Z"
   },
   {
    "id": "2fe376aefd52",
@@ -143,28 +198,6 @@
    "lic": "CC BY",
    "ok": true,
    "date": "2026-12-02T08:18:15.000Z"
-  },
-  {
-   "id": "cca5fbe0636d",
-   "topic": "科技",
-   "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
-   "text": "APOD Science APOD APOD: 2026 December 2 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Curious",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-02T05:05:00.000Z"
-  },
-  {
-   "id": "175ece8ca31f",
-   "topic": "科技",
-   "title": "Shades of Autumn and Winter in Japan",
-   "text": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.",
-   "url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-02T05:01:00.000Z"
   },
   {
    "id": "688cea189bcf",
@@ -200,28 +233,6 @@
    "date": "2026-11-30T18:57:15.000Z"
   },
   {
-   "id": "664605664522",
-   "topic": "國際",
-   "title": "Netflix to debut first Pakistani original series amid a silent ban in India",
-   "text": "Netflix’s first Urdu-language series faces an uncertain India release amid political pressure, boycott calls and a wider debate over the place of Pakistani artists and culture.",
-   "url": "https://globalvoices.org/2026/11/30/netflix-to-debut-first-pakistani-original-series-amid-a-silent-ban-in-india/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-11-30T07:46:06.000Z"
-  },
-  {
-   "id": "ab6e17a521f4",
-   "topic": "國際",
-   "title": "Justice reforms advance in courts, but stall at the top in Senegal",
-   "text": "Two and a half years after Bassirou Diomaye Faye took power in Senegal, judicial reforms have come to a standstill at the highest levels of government.",
-   "url": "https://globalvoices.org/2026/11/29/justice-reforms-advance-in-courts-but-stall-at-the-top-in-senegal/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-11-29T08:44:02.000Z"
-  },
-  {
    "id": "d7229f632137",
    "topic": "科技",
    "title": "NASA Seeks Partners to Design First Nuclear Reactor for the Moon",
@@ -231,17 +242,6 @@
    "lic": "NASA（多數內容無版權）",
    "ok": true,
    "date": "2026-11-23T17:23:50.000Z"
-  },
-  {
-   "id": "ea6f6bfd95ee",
-   "topic": "科技",
-   "title": "The Stormy Southwest Pacific",
-   "text": "Tropical Cyclone Xavier launched the basin’s storm season with a bang.",
-   "url": "https://science.nasa.gov/earth/earth-observatory/the-stormy-southwest-pacific/",
-   "source": "NASA Technology",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-11-20T05:01:00.000Z"
   },
   {
    "id": "a340db0717e6",
@@ -302,7 +302,7 @@
    "id": "f5b3ff01ae76",
    "topic": "科技人物",
    "title": "Jensen Huang - profile",
-   "text": "Jen-Hsun \"Jensen\" Huang (born February 17, 1963) is a Taiwanese and American electrical engineer and business executive who is the co-founder, president, and current chief executive officer (CEO) of Nvidia, one of the world's most valuable companies. As of December 2026, Forbes estimates his net worth at US$132.4 billion, making him the 13th-wealthiest person in the world. Born in Taipei, Huang spent his childhood in Taiwan and Thailand before immigrating to the United States. After earning a master's degree from Stanford University, he launched Nvidia alongside Chris Malachowsky and Curtis Priem from a Denny's restaurant in San Jose, California, in 1993. Huang led the company out of near-bankruptcy during the 1990s and oversaw its expansion from graphics processing unit (GPU) development into high-performance computing and artificial intelligence (AI). Under Huang's leadership, Nvidia experienced massive growth during the AI boom, becoming the first company to reach a market capitalization of more than $5 trillion in 2025. In November 2026, he resigned from Nvidia after reports of extramarital affairs, including one with Alice Huang, a Chinese business executive whom the U.S. government suspected of being a spy for China; he was reinstated less than two weeks later. U.S. intelligence officials later said that there was no evidence that the affair was directed by the Chinese government. In 2021 and 2024, Time magazine included Huang in its list of the most influential people,",
+   "text": "Jen-Hsun \"Jensen\" Huang (born February 17, 1963) is a Taiwanese and American electrical engineer and business executive who is the co-founder, president, and chief executive officer (CEO) of Nvidia, one of the world's most valuable companies. As of December 2026, Forbes estimates his net worth at US$132.4 billion, making him the 13th-wealthiest person in the world. Born in Taipei, Huang spent his childhood in Taiwan and Thailand before immigrating to the United States. After earning a master's degree from Stanford University, he launched Nvidia alongside Chris Malachowsky and Curtis Priem from a Denny's restaurant in San Jose, California, in 1993. Huang led the company out of near-bankruptcy during the 1990s and oversaw its expansion from graphics processing unit (GPU) development into high-performance computing and artificial intelligence (AI). Under Huang's leadership, Nvidia experienced massive growth during the AI boom, becoming the first company to reach a market capitalization of more than $5 trillion in 2025. He briefly resigned from Nvidia in 2026 after reports of extramarital affairs, one of which caused U.S. national security concerns over Chinese espionage. In 2021 and 2024, Time magazine included Huang in its list of the most influential people, and later named him as one of the \"Architects of AI\" for its 2025 Person of the Year. He was awarded the Queen Elizabeth Prize for Engineering in 2025 and the IEEE Medal of Honor and the National Medal of Science in 2026 f",
    "url": "https://en.wikipedia.org/wiki/Jensen_Huang",
    "source": "Wikipedia",
    "lic": "CC BY-SA 4.0",
@@ -356,74 +356,74 @@
  ],
  "links": [
   {
-   "title": "NSA advises immediate transition to post-quantum cryptography",
-   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-   "hn": "https://news.ycombinator.com/item?id=50730738",
-   "score": 2010,
-   "comments": 979
+   "title": "Keeping HTTPS Connections Safe in Chrome",
+   "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+   "hn": "https://news.ycombinator.com/item?id=50756729",
+   "score": 128,
+   "comments": 71
   },
   {
-   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-   "hn": "https://news.ycombinator.com/item?id=50736464",
-   "score": 674,
-   "comments": 147
+   "title": "I quit big tech to build with AI",
+   "url": "https://drawsolve.com/blog/building-with-ai",
+   "hn": "https://news.ycombinator.com/item?id=50754860",
+   "score": 483,
+   "comments": 248
   },
   {
-   "title": "What to Make of the NSA Advisory",
-   "url": "https://words.filippo.io/nsa-advisory/",
-   "hn": "https://news.ycombinator.com/item?id=50734452",
-   "score": 781,
-   "comments": 226
+   "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+   "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+   "hn": "https://news.ycombinator.com/item?id=50756380",
+   "score": 72,
+   "comments": 3
   },
   {
-   "title": "Agent harnesses need their eBPF",
-   "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-   "hn": "https://news.ycombinator.com/item?id=50740535",
-   "score": 89,
-   "comments": 18
+   "title": "How far behind are open-weight models?",
+   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "hn": "https://news.ycombinator.com/item?id=50748168",
+   "score": 638,
+   "comments": 503
   },
   {
-   "title": "HTML esoterica – en-GB vs. en_GB",
-   "url": "https://www.htmhell.dev/adventcalendar/2026/1/",
-   "hn": "https://news.ycombinator.com/item?id=50711763",
-   "score": 27,
-   "comments": 2
+   "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+   "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+   "hn": "https://news.ycombinator.com/item?id=50751970",
+   "score": 302,
+   "comments": 61
   },
   {
-   "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
-   "url": "https://jiga.io/about-us/",
-   "hn": "https://news.ycombinator.com/item?id=50741799",
-   "score": 1,
-   "comments": 0
+   "title": "Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "hn": "https://news.ycombinator.com/item?id=50755448",
+   "score": 573,
+   "comments": 129
   },
   {
-   "title": "The E-ink Computing Challenge",
-   "url": "https://riddle.press/the-e-ink-computing-challenge/",
-   "hn": "https://news.ycombinator.com/item?id=50705804",
-   "score": 121,
-   "comments": 47
+   "title": "Rex is now available to everyone",
+   "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+   "hn": "https://news.ycombinator.com/item?id=50749139",
+   "score": 820,
+   "comments": 274
   },
   {
-   "title": "The end of freelance web development",
-   "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-   "hn": "https://news.ycombinator.com/item?id=50732864",
-   "score": 460,
-   "comments": 396
+   "title": "Cloudflare will be fully post-quantum in 2027",
+   "url": "https://blog.cloudflare.com/project-quantum-leap/",
+   "hn": "https://news.ycombinator.com/item?id=50744609",
+   "score": 826,
+   "comments": 421
   },
   {
-   "title": "Nvidia partners with SpaceX to launch datacenters into space",
-   "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-   "hn": "https://news.ycombinator.com/item?id=50730556",
-   "score": 418,
-   "comments": 1170
+   "title": "Post-quantum key exchange in Tailscale v1.106",
+   "url": "https://tailscale.com/blog/pqc-key-exchange",
+   "hn": "https://news.ycombinator.com/item?id=50750276",
+   "score": 405,
+   "comments": 70
   },
   {
-   "title": "Only 22% of new sites run WordPress",
-   "url": "https://joost.blog/share-of-new/",
-   "hn": "https://news.ycombinator.com/item?id=50741302",
-   "score": 9,
-   "comments": 2
+   "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "hn": "https://news.ycombinator.com/item?id=50747624",
+   "score": 481,
+   "comments": 159
   }
  ]
 }
