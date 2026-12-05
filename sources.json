@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-05T07:42:07.660Z",
+ "updated": "2026-12-05T20:28:04.838Z",
  "items": [
+  {
+   "id": "4bb2bb6dcecd",
+   "topic": "國際",
+   "title": "American investor and philanthropist Warren Buffett dies at the age of 96 .",
+   "text": "American investor and philanthropist Warren Buffett dies at the age of 96 . Warren Edward Buffett was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. Buffett was dubbed \"the greatest investor of all time.\" According to Forbes, Buffett's estimated net worth made him the richest person in the world for a year and the seventh-richest person in the world at the time of his death.",
+   "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
+   "source": "Wikipedia In the news",
+   "lic": "CC BY-SA 4.0",
+   "ok": true,
+   "date": "2026-12-05T20:28:04.517Z"
+  },
   {
    "id": "a54987095674",
    "topic": "國際",
@@ -10,18 +21,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-05T07:42:07.411Z"
-  },
-  {
-   "id": "4bb2bb6dcecd",
-   "topic": "國際",
-   "title": "American investor and philanthropist Warren Buffett dies at the age of 96 .",
-   "text": "American investor and philanthropist Warren Buffett dies at the age of 96 . Warren Edward Buffett was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. As a result of his success, Buffett was dubbed \"the greatest investor of all time\". According to Forbes, Buffett's estimated net worth made him the richest person in the world for a year and the seventh-richest person in the world at the time of his death.",
-   "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
-   "source": "Wikipedia In the news",
-   "lic": "CC BY-SA 4.0",
-   "ok": true,
-   "date": "2026-12-05T07:42:07.411Z"
+   "date": "2026-12-05T20:28:04.517Z"
   },
   {
    "id": "2a2981a263fe",
@@ -32,7 +32,29 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-05T07:42:07.411Z"
+   "date": "2026-12-05T20:28:04.517Z"
+  },
+  {
+   "id": "8b7994883f3e",
+   "topic": "國際",
+   "title": "Serbia has changed; now democracy must take root",
+   "text": "“We need an independent judiciary, effective oversight bodies, genuinely free media, a parliament that holds the government accountable, and electoral institutions that guarantee fair competition.”",
+   "url": "https://globalvoices.org/2026/12/05/serbia-has-changed-now-democracy-must-take-root/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-05T08:16:47.000Z"
+  },
+  {
+   "id": "defc688bada3",
+   "topic": "國際",
+   "title": "What China’s state media asks a football tournament to prove",
+   "text": "The Atush Cup draws on the Uyghur region’s deep love of football. Its official coverage tells us whose stories Chinese authorities want the public to see.",
+   "url": "https://globalvoices.org/2026/12/05/what-chinas-state-media-asks-a-football-tournament-to-prove/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-05T08:03:46.000Z"
   },
   {
    "id": "a2f9179f47d4",
@@ -189,28 +211,6 @@
    "date": "2026-12-02T16:30:05.000Z"
   },
   {
-   "id": "b829a23a3c8e",
-   "topic": "國際",
-   "title": "A veteran labour rights activist discusses Hong Kong’s high construction industry fatality rate",
-   "text": "Global Voices interviewed Fay Siu, director of the Association for the Rights of Industrial Accident Victims, to get the labour rights activist's opinion on Hong Kong’s poor construction safety track record.",
-   "url": "https://globalvoices.org/2026/12/02/a-veteran-labour-rights-activist-discusses-hong-kongs-high-construction-industry-fatality-rate/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-12-02T08:18:15.000Z"
-  },
-  {
-   "id": "688cea189bcf",
-   "topic": "國際",
-   "title": "COP 31 was a flop — so where do Small Island Developing States go from here?",
-   "text": "“For CARICOM countries, given their vulnerabilities, this can’t be the end of the process. But it was important to draw red lines.”",
-   "url": "https://globalvoices.org/2026/12/01/cop-31-was-a-flop-so-where-do-small-island-developing-states-go-from-here/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-12-01T13:25:43.000Z"
-  },
-  {
    "id": "d7229f632137",
    "topic": "科技",
    "title": "NASA Seeks Partners to Design First Nuclear Reactor for the Moon",
@@ -334,74 +334,74 @@
  ],
  "links": [
   {
-   "title": "My OpenAI Dot made a discovery without me asking",
-   "url": "https://echo.ls/dots-cwc/",
-   "hn": "https://news.ycombinator.com/item?id=50768834",
-   "score": 491,
-   "comments": 204
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "hn": "https://news.ycombinator.com/item?id=50775641",
+   "score": 489,
+   "comments": 408
   },
   {
-   "title": "What broke when I enabled PQC for Git and SSH",
-   "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-   "hn": "https://news.ycombinator.com/item?id=50770294",
-   "score": 69,
-   "comments": 19
+   "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+   "url": "https://dreamstation.systems/personal/dkimdebian.html",
+   "hn": "https://news.ycombinator.com/item?id=50776787",
+   "score": 68,
+   "comments": 4
   },
   {
-   "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
-   "url": "https://bspicesim.com/",
-   "hn": "https://news.ycombinator.com/item?id=50770393",
-   "score": 58,
-   "comments": 20
+   "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+   "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+   "hn": "https://news.ycombinator.com/item?id=50772977",
+   "score": 444,
+   "comments": 220
   },
   {
-   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-   "hn": "https://news.ycombinator.com/item?id=50769342",
-   "score": 172,
-   "comments": 92
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "url": "https://mistral.ai/products/vibe/",
+   "hn": "https://news.ycombinator.com/item?id=50774578",
+   "score": 202,
+   "comments": 69
   },
   {
-   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-   "url": "https://an.dywa.ng/ecc.html",
-   "hn": "https://news.ycombinator.com/item?id=50762585",
-   "score": 859,
-   "comments": 597
+   "title": "Google Play Integrity locks out alternative operating systems",
+   "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+   "hn": "https://news.ycombinator.com/item?id=50770970",
+   "score": 700,
+   "comments": 337
   },
   {
-   "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-   "hn": "https://news.ycombinator.com/item?id=50767519",
-   "score": 170,
-   "comments": 25
+   "title": "Yes, P-256 is probably cooked",
+   "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+   "hn": "https://news.ycombinator.com/item?id=50775795",
+   "score": 57,
+   "comments": 18
   },
   {
-   "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-   "hn": "https://news.ycombinator.com/item?id=50767789",
-   "score": 228,
-   "comments": 92
+   "title": "Why not rewrite ESLint in Rust?",
+   "url": "https://github.com/eslint/eslint/discussions/21626",
+   "hn": "https://news.ycombinator.com/item?id=50773224",
+   "score": 171,
+   "comments": 170
   },
   {
-   "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-   "url": "https://andonlabs.com/evals/mmm-bench",
-   "hn": "https://news.ycombinator.com/item?id=50769052",
-   "score": 65,
-   "comments": 48
+   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+   "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+   "hn": "https://news.ycombinator.com/item?id=50773867",
+   "score": 76,
+   "comments": 26
   },
   {
-   "title": "Tinybrowser: A browser running directly in the browser",
-   "url": "https://tinybrowser.ericc.ch/",
-   "hn": "https://news.ycombinator.com/item?id=50769304",
-   "score": 97,
-   "comments": 42
+   "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+   "url": "https://rlvrbook.com/",
+   "hn": "https://news.ycombinator.com/item?id=50773827",
+   "score": 79,
+   "comments": 3
   },
   {
-   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-   "url": "https://cleanyour.tv",
-   "hn": "https://news.ycombinator.com/item?id=50762368",
-   "score": 498,
-   "comments": 169
+   "title": "OpenEMR Electronic Health Record Platform Under Siege",
+   "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+   "hn": "https://news.ycombinator.com/item?id=50772881",
+   "score": 103,
+   "comments": 34
   }
  ]
 }
