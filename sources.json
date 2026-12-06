@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-05T20:28:04.838Z",
+ "updated": "2026-12-06T07:28:08.682Z",
  "items": [
+  {
+   "id": "624fc01e882f",
+   "topic": "國際",
+   "title": "Riots in Western New Guinea after a pro-independence protester is killed by a mob in Kendari leave 62 people dead.",
+   "text": "Riots in Western New Guinea after a pro-independence protester is killed by a mob in Kendari leave 62 people dead. The 2026 Papua riots are an ongoing series of demonstrations that escalated into riots in Western New Guinea, Indonesia that began on 1 December 2026. Western New Guinea, also known as Papua, Indonesian New Guinea, and Indonesian Papua, is the western half of the island of New Guinea, formerly Dutch and granted to Indonesia in 1962. Given the island is alternatively named Papua, the region is also called West Papua. It is one of the seven geographical units of Indonesia in ISO 3166-2:ID.",
+   "url": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "source": "Wikipedia In the news",
+   "lic": "CC BY-SA 4.0",
+   "ok": true,
+   "date": "2026-12-06T07:28:08.368Z"
+  },
   {
    "id": "4bb2bb6dcecd",
    "topic": "國際",
@@ -10,7 +21,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-05T20:28:04.517Z"
+   "date": "2026-12-06T07:28:08.368Z"
   },
   {
    "id": "a54987095674",
@@ -21,7 +32,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-05T20:28:04.517Z"
+   "date": "2026-12-06T07:28:08.368Z"
   },
   {
    "id": "2a2981a263fe",
@@ -32,7 +43,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-05T20:28:04.517Z"
+   "date": "2026-12-06T07:28:08.368Z"
   },
   {
    "id": "8b7994883f3e",
@@ -57,28 +68,6 @@
    "date": "2026-12-05T08:03:46.000Z"
   },
   {
-   "id": "a2f9179f47d4",
-   "topic": "科技",
-   "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
-   "text": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. MESSENGER&#8217;s First Day",
-   "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-05T05:05:00.000Z"
-  },
-  {
-   "id": "3ccd39102b17",
-   "topic": "科技",
-   "title": "Sols 5091-5096: The Little Camera That Could",
-   "text": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the",
-   "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-05T00:20:06.000Z"
-  },
-  {
    "id": "475c9d7edbd3",
    "topic": "國際",
    "title": "Online and offline violence are two sides of the same coin for LGBTQ+ people in Egypt",
@@ -90,39 +79,6 @@
    "date": "2026-12-04T20:06:47.000Z"
   },
   {
-   "id": "25eda718e260",
-   "topic": "科技",
-   "title": "Artemis III Crew Inspects Orion",
-   "text": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests",
-   "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-04T17:19:39.000Z"
-  },
-  {
-   "id": "ef122db100d7",
-   "topic": "科技",
-   "title": "NASA, Italy to Provide Update on Moon Base Plans",
-   "text": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all",
-   "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-04T15:22:27.000Z"
-  },
-  {
-   "id": "a1bde53921bd",
-   "topic": "科技",
-   "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-   "text": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond",
-   "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
-   "source": "NASA Technology",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-04T15:01:22.000Z"
-  },
-  {
    "id": "6543c8da46b2",
    "topic": "國際",
    "title": "How AI deepfakes of trusted figures are being used to promote unapproved medicines in Bangladesh",
@@ -132,39 +88,6 @@
    "lic": "CC BY",
    "ok": true,
    "date": "2026-12-04T08:06:13.000Z"
-  },
-  {
-   "id": "0657bb1c4d5c",
-   "topic": "科技",
-   "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
-   "text": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Northern Mercury from",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-04T05:05:00.000Z"
-  },
-  {
-   "id": "b672e0bf11e7",
-   "topic": "科技",
-   "title": "Major Storm Soaks Southern California",
-   "text": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
-   "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-04T05:01:00.000Z"
-  },
-  {
-   "id": "4654a5f3d71b",
-   "topic": "科技",
-   "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-   "text": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment",
-   "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-03T21:14:28.000Z"
   },
   {
    "id": "9819b3bfc1aa",
@@ -209,17 +132,6 @@
    "lic": "CC BY",
    "ok": true,
    "date": "2026-12-02T16:30:05.000Z"
-  },
-  {
-   "id": "d7229f632137",
-   "topic": "科技",
-   "title": "NASA Seeks Partners to Design First Nuclear Reactor for the Moon",
-   "text": "NASA is seeking industry partners to develop and test the first nuclear reactor designed to provide electricity on the Moon, a major step toward establishing a sustained human presence on the lunar surface.&#160; Lunar Reactor-1 (LR-1) will be a small fission power system that will generate 20 kilowatts of electricity, enough to power approximately 16",
-   "url": "https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/",
-   "source": "NASA Technology",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-11-23T17:23:50.000Z"
   },
   {
    "id": "a340db0717e6",
@@ -334,74 +246,74 @@
  ],
  "links": [
   {
+   "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+   "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+   "hn": "https://news.ycombinator.com/item?id=50780836",
+   "score": 163,
+   "comments": 36
+  },
+  {
+   "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+   "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+   "hn": "https://news.ycombinator.com/item?id=50781297",
+   "score": 54,
+   "comments": 11
+  },
+  {
    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
    "hn": "https://news.ycombinator.com/item?id=50775641",
-   "score": 489,
-   "comments": 408
+   "score": 1059,
+   "comments": 719
   },
   {
-   "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-   "url": "https://dreamstation.systems/personal/dkimdebian.html",
-   "hn": "https://news.ycombinator.com/item?id=50776787",
-   "score": 68,
-   "comments": 4
+   "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+   "hn": "https://news.ycombinator.com/item?id=50780204",
+   "score": 103,
+   "comments": 34
   },
   {
-   "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-   "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-   "hn": "https://news.ycombinator.com/item?id=50772977",
-   "score": 444,
-   "comments": 220
+   "title": "The bitter lesson for agent memory",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "hn": "https://news.ycombinator.com/item?id=50779419",
+   "score": 259,
+   "comments": 85
   },
   {
-   "title": "Mistral Vibe: The coding agent for chonky codebases",
-   "url": "https://mistral.ai/products/vibe/",
-   "hn": "https://news.ycombinator.com/item?id=50774578",
-   "score": 202,
-   "comments": 69
+   "title": "I gave Claude a $100 drone and some instructions",
+   "url": "https://oleksgorpynich.com/blog/claude-drone",
+   "hn": "https://news.ycombinator.com/item?id=50778976",
+   "score": 153,
+   "comments": 48
   },
   {
-   "title": "Google Play Integrity locks out alternative operating systems",
-   "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-   "hn": "https://news.ycombinator.com/item?id=50770970",
-   "score": 700,
-   "comments": 337
+   "title": "Open Music Theory",
+   "url": "https://viva.pressbooks.pub/openmusictheory/",
+   "hn": "https://news.ycombinator.com/item?id=50780145",
+   "score": 115,
+   "comments": 22
   },
   {
-   "title": "Yes, P-256 is probably cooked",
-   "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-   "hn": "https://news.ycombinator.com/item?id=50775795",
-   "score": 57,
-   "comments": 18
-  },
-  {
-   "title": "Why not rewrite ESLint in Rust?",
-   "url": "https://github.com/eslint/eslint/discussions/21626",
-   "hn": "https://news.ycombinator.com/item?id=50773224",
-   "score": 171,
-   "comments": 170
-  },
-  {
-   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-   "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-   "hn": "https://news.ycombinator.com/item?id=50773867",
-   "score": 76,
-   "comments": 26
-  },
-  {
-   "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
-   "url": "https://rlvrbook.com/",
-   "hn": "https://news.ycombinator.com/item?id=50773827",
-   "score": 79,
+   "title": "Two-Photon Mesoscope",
+   "url": "https://github.com/benkrasnow/Two_photon_mesoscope",
+   "hn": "https://news.ycombinator.com/item?id=50727227",
+   "score": 40,
    "comments": 3
   },
   {
-   "title": "OpenEMR Electronic Health Record Platform Under Siege",
-   "url": "https://www.vulncheck.com/blog/openemr-under-siege",
-   "hn": "https://news.ycombinator.com/item?id=50772881",
-   "score": 103,
-   "comments": 34
+   "title": "OpenBridge, a modern standard for industrial UIs",
+   "url": "https://www.openbridge.no",
+   "hn": "https://news.ycombinator.com/item?id=50778049",
+   "score": 273,
+   "comments": 52
+  },
+  {
+   "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+   "url": "https://github.com/ActionRetro/nugget-linux",
+   "hn": "https://news.ycombinator.com/item?id=50779630",
+   "score": 111,
+   "comments": 31
   }
  ]
 }
