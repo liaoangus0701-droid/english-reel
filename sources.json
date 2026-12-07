@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-06T20:28:56.024Z",
+ "updated": "2026-12-07T08:04:02.715Z",
  "items": [
   {
    "id": "624fc01e882f",
    "topic": "國際",
-   "title": "Riots in Western New Guinea after a pro-independence protester is killed by a mob in Kendari leave 62 people dead.",
-   "text": "Riots in Western New Guinea after a pro-independence protester is killed by a mob in Kendari leave 62 people dead. The 2026 Papua riots are an ongoing series of demonstrations that escalated into riots in Western New Guinea that began on 2 December 2026. Western New Guinea, also known as Papua, Indonesian New Guinea, and Indonesian Papua, is the western half of the island of New Guinea, formerly Dutch and granted to Indonesia in 1962. Given the island is alternatively named Papua, the region is also called West Papua.",
+   "title": "Riots in Western New Guinea erupt following the killing of a pro-independence protester by a mob in Kendari , leaving 62",
+   "text": "Riots in Western New Guinea erupt following the killing of a pro-independence protester by a mob in Kendari , leaving 62 people dead. The 2026 Papua riots are an ongoing series of demonstrations that escalated into riots in Western New Guinea that began on 2 December 2026. Western New Guinea, also known as Papua, Indonesian New Guinea, and Indonesian Papua, is the western half of the island of New Guinea, formerly Dutch and granted to Indonesia in 1962. Given the island is alternatively named Papua, the region is also called West Papua.",
    "url": "https://en.wikipedia.org/wiki/2026_Papua_riots",
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-06T20:28:55.714Z"
+   "date": "2026-12-07T08:04:02.397Z"
   },
   {
    "id": "abf33dba452d",
@@ -21,7 +21,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-06T20:28:55.714Z"
+   "date": "2026-12-07T08:04:02.397Z"
   },
   {
    "id": "4bb2bb6dcecd",
@@ -32,7 +32,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-06T20:28:55.714Z"
+   "date": "2026-12-07T08:04:02.397Z"
   },
   {
    "id": "a54987095674",
@@ -43,7 +43,29 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-06T20:28:55.714Z"
+   "date": "2026-12-07T08:04:02.397Z"
+  },
+  {
+   "id": "1257a80f25d9",
+   "topic": "科技",
+   "title": "APOD: 2026 December 7 – Deep Andromeda",
+   "text": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Deep Andromeda Explanation: What",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-07T05:05:00.000Z"
+  },
+  {
+   "id": "096c6fe9768b",
+   "topic": "科技",
+   "title": "A Greener Anatahan",
+   "text": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-07T05:00:00.000Z"
   },
   {
    "id": "1bdf2ca89d24",
@@ -178,28 +200,6 @@
    "date": "2026-12-04T08:06:13.000Z"
   },
   {
-   "id": "0657bb1c4d5c",
-   "topic": "科技",
-   "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
-   "text": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Northern Mercury from",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-04T05:05:00.000Z"
-  },
-  {
-   "id": "b672e0bf11e7",
-   "topic": "科技",
-   "title": "Major Storm Soaks Southern California",
-   "text": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
-   "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-04T05:01:00.000Z"
-  },
-  {
    "id": "9819b3bfc1aa",
    "topic": "國際",
    "title": "Albania’s recent protests sparked misleading claims cross borders and screens",
@@ -291,7 +291,7 @@
    "id": "f5b3ff01ae76",
    "topic": "科技人物",
    "title": "Jensen Huang - profile",
-   "text": "Jen-Hsun \"Jensen\" Huang (born 17 February 1963) is a Taiwanese and American electrical engineer and business executive who is the cofounder, president, and chief executive officer (CEO) of Nvidia, one of the world's most valuable companies. As of December 2026, Forbes estimates his net worth at US$132.4 billion, making him the 13th-wealthiest person in the world. Born in Taipei, Huang spent his childhood in Taiwan and Thailand before immigrating to the United States. After earning a master's degree from Stanford University, he launched Nvidia alongside Chris Malachowsky and Curtis Priem after conceiving the idea at a Denny's restaurant in San Jose, California, in 1993. Huang led the company out of near-bankruptcy during the 1990s and oversaw its expansion from graphics processing unit (GPU) development into high-performance computing and artificial intelligence (AI). Under Huang's leadership, Nvidia experienced massive growth during the AI boom, becoming in 2025 the first company to reach a market capitalization of more than $5 trillion. He briefly resigned from Nvidia in 2026 after reports of extramarital affairs, one of which caused U.S. national security concerns over Chinese espionage. In 2021 and 2024, Time magazine included Huang in its list of the most influential people, and later named him one of the \"Architects of AI\" and its 2025 Person of the Year. In 2025 he was awarded the Queen Elizabeth Prize for Engineering, and in 2026 the IEEE Medal of Honor and the Nationa",
+   "text": "Jen-Hsun \"Jensen\" Huang (born 17 February 1963) is a Taiwanese and American electrical engineer and business executive who is the cofounder, president, and chief executive officer (CEO) of Nvidia, one of the world's most valuable companies. As of December 2026, Forbes estimates his net worth at US$121.4 Billion, making him the 13th-wealthiest person in the world. Born in Taipei, Huang spent his childhood in Taiwan and Thailand before immigrating to the United States. After earning a master's degree from Stanford University, he launched Nvidia alongside Chris Malachowsky and Curtis Priem after conceiving the idea at a Denny's restaurant in San Jose, California, in 1993. Huang led the company out of near-bankruptcy during the 1990s and oversaw its expansion from graphics processing unit (GPU) development into high-performance computing and artificial intelligence (AI). Under Huang's leadership, Nvidia experienced massive growth during the AI boom, becoming in 2025 the first company to reach a market capitalization of more than US$5 trillion. He briefly resigned from Nvidia in 2026 after reports of extramarital affairs, one of which caused U.S. national security concerns over Chinese espionage. In 2021 and 2024, Time magazine included Huang in its list of the most influential people, and later named him one of the \"Architects of AI\" and its 2025 Person of the Year. In 2025, he was awarded the Queen Elizabeth Prize for Engineering, and in 2026 the IEEE Medal of Honor and the Nati",
    "url": "https://en.wikipedia.org/wiki/Jensen_Huang",
    "source": "Wikipedia",
    "lic": "CC BY-SA 4.0",
@@ -345,74 +345,74 @@
  ],
  "links": [
   {
-   "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+   "title": "Anonymous Lean proof of resolution of singularities",
+   "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+   "hn": "https://news.ycombinator.com/item?id=50790089",
+   "score": 346,
+   "comments": 195
+  },
+  {
+   "title": "Making open-source models reliable research assistants for mathematicians",
    "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
    "hn": "https://news.ycombinator.com/item?id=50784883",
-   "score": 598,
-   "comments": 225
+   "score": 871,
+   "comments": 308
+  },
+  {
+   "title": "Hardware design rules you should never break",
+   "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+   "hn": "https://news.ycombinator.com/item?id=50753954",
+   "score": 127,
+   "comments": 36
+  },
+  {
+   "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+   "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+   "hn": "https://news.ycombinator.com/item?id=50790598",
+   "score": 122,
+   "comments": 85
+  },
+  {
+   "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+   "url": "https://chetaslua.github.io/pelican-ride/",
+   "hn": "https://news.ycombinator.com/item?id=50790743",
+   "score": 386,
+   "comments": 83
+  },
+  {
+   "title": "FreeCAD 26.3 released, moving to three releases a year",
+   "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+   "hn": "https://news.ycombinator.com/item?id=50790663",
+   "score": 83,
+   "comments": 38
+  },
+  {
+   "title": "The software industry was built on a capability gap that no longer exists",
+   "url": "https://blog.con.rs/2026/12/02/capability-gap.html",
+   "hn": "https://news.ycombinator.com/item?id=50750056",
+   "score": 81,
+   "comments": 72
+  },
+  {
+   "title": "NSA weighing restrictions on AI-powered cryptography work",
+   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+   "hn": "https://news.ycombinator.com/item?id=50787397",
+   "score": 287,
+   "comments": 281
   },
   {
    "title": "Cracking the cryptogram in a Zürich law firm's window",
    "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
    "hn": "https://news.ycombinator.com/item?id=50785014",
-   "score": 256,
-   "comments": 41
+   "score": 506,
+   "comments": 79
   },
   {
-   "title": "How fast can you break an elliptic curve?",
-   "url": "https://ecdlp.live/",
-   "hn": "https://news.ycombinator.com/item?id=50785772",
-   "score": 126,
-   "comments": 30
-  },
-  {
-   "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
-   "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-   "hn": "https://news.ycombinator.com/item?id=50784058",
-   "score": 166,
-   "comments": 91
-  },
-  {
-   "title": "Mid-conversation system instructions in the Gemini API",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-   "hn": "https://news.ycombinator.com/item?id=50785466",
-   "score": 62,
-   "comments": 18
-  },
-  {
-   "title": "I Randomly Started Caring About Coconut Water",
-   "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
-   "hn": "https://news.ycombinator.com/item?id=50716851",
-   "score": 135,
-   "comments": 91
-  },
-  {
-   "title": "LLM UI Smells and How to Avoid Them",
-   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-   "hn": "https://news.ycombinator.com/item?id=50783703",
-   "score": 455,
-   "comments": 207
-  },
-  {
-   "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
-   "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
-   "hn": "https://news.ycombinator.com/item?id=50785178",
-   "score": 51,
-   "comments": 36
-  },
-  {
-   "title": "How Hot Are Mitochondria?",
-   "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
-   "hn": "https://news.ycombinator.com/item?id=50716565",
-   "score": 241,
-   "comments": 89
-  },
-  {
-   "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
-   "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
-   "hn": "https://news.ycombinator.com/item?id=50786310",
-   "score": 16,
-   "comments": 20
+   "title": "Visited Links Are Purple",
+   "url": "https://dbushell.com/2026/11/16/visited-links/",
+   "hn": "https://news.ycombinator.com/item?id=50760568",
+   "score": 44,
+   "comments": 22
   }
  ]
 }
