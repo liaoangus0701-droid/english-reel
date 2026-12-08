@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-08T01:58:22.279Z",
+ "updated": "2026-12-08T18:20:11.936Z",
  "items": [
+  {
+   "id": "a54987095674",
+   "topic": "國際",
+   "title": "British actor Michael Caine dies at the age of 93 .",
+   "text": "British actor Michael Caine dies at the age of 93 . Sir Michael Caine was an English actor. Known for his distinctive leading man roles, he acted in more than 130 films over a career that spanned nine decades and was a major figure in British culture. His accolades include two Academy Awards, an Actor Award, two BAFTA Awards and three Golden Globe Awards. Caine was honoured with the BFI Fellowship in 1996 and the BAFTA Fellowship, and was knighted by Queen Elizabeth II in 2000.",
+   "url": "https://en.wikipedia.org/wiki/Michael_Caine",
+   "source": "Wikipedia In the news",
+   "lic": "CC BY-SA 4.0",
+   "ok": true,
+   "date": "2026-12-08T18:20:11.638Z"
+  },
   {
    "id": "624fc01e882f",
    "topic": "國際",
@@ -10,7 +21,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-08T01:58:22.035Z"
+   "date": "2026-12-08T18:20:11.637Z"
   },
   {
    "id": "abf33dba452d",
@@ -21,7 +32,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-08T01:58:22.035Z"
+   "date": "2026-12-08T18:20:11.637Z"
   },
   {
    "id": "4bb2bb6dcecd",
@@ -32,18 +43,73 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-08T01:58:22.035Z"
+   "date": "2026-12-08T18:20:11.637Z"
   },
   {
-   "id": "a54987095674",
-   "topic": "國際",
-   "title": "British actor Michael Caine dies at the age of 93 .",
-   "text": "British actor Michael Caine dies at the age of 93 . Sir Michael Caine was an English actor. Known for his distinctive leading man roles, he acted in more than 130 films over a career that spanned nine decades and was a major figure in British culture. His accolades include two Academy Awards, an Actor Award, two BAFTA Awards and three Golden Globe Awards as well as nominations for three Emmy Awards. Caine was honoured with the BFI Fellowship in 1996 and the BAFTA Fellowship, and was knighted by Queen Elizabeth II in 2000.",
-   "url": "https://en.wikipedia.org/wiki/Michael_Caine",
-   "source": "Wikipedia In the news",
-   "lic": "CC BY-SA 4.0",
+   "id": "3cc104555e35",
+   "topic": "科技",
+   "title": "Webb&#8217;s Near-infrared View Highlights Heavyweight Stars",
+   "text": "Webb’s near-infrared panorama, released on Dec. 3, 2026, is of a region of the Carina Nebula that spans more than 40 light-years. Within, a huge column of thick gas and dust (shown in orange at far right) is being dissipated by the combined force of the ultraviolet radiation and fierce stellar winds from the large",
+   "url": "https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
    "ok": true,
-   "date": "2026-12-08T01:58:22.035Z"
+   "date": "2026-12-08T17:39:48.000Z"
+  },
+  {
+   "id": "bc9bf12ef960",
+   "topic": "科技",
+   "title": "NASA’s Mars Rovers Close Out Year of Records, New Science",
+   "text": "NASA’s two Mars rovers are closing out a year of records and new science. Perseverance became the farthest-traveled vehicle on another world, while Curiosity surpassed a vertical kilometer in its ascent of Mount Sharp and is set to break a longevity record before the new year. Along the way, Curiosity’s team recently came across shiny",
+   "url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-08T16:58:13.000Z"
+  },
+  {
+   "id": "152b48e245de",
+   "topic": "國際",
+   "title": "Bahrain’s Nabeel Rajab: Milestones in a remarkable human rights career and a transnational legacy",
+   "text": "A colleague traces Nabeel Rajab's three decades of rights work, from founding organisations to prison, house arrest and exile, where he died",
+   "url": "https://globalvoices.org/2026/12/08/bahrains-nabeel-rajab-milestones-in-a-remarkable-human-rights-career-and-a-transnational-legacy/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-08T15:16:13.000Z"
+  },
+  {
+   "id": "fb5b1298561b",
+   "topic": "科技",
+   "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+   "text": "APODScienceAPODAPOD: 2026 December 8 –…Today’s APODArchiveSubmissionsIndexSearchCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Carina Nebula Complex from Roman Space Telescope Explanation: How do stars form and die? To help answer",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-08T08:16:43.000Z"
+  },
+  {
+   "id": "abda9394a0a5",
+   "topic": "科技",
+   "title": "Flooding Along the Saint Johns River",
+   "text": "Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-08T05:00:00.000Z"
+  },
+  {
+   "id": "48503f9eb4a1",
+   "topic": "國際",
+   "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
+   "text": "\"Let them squeal. The algorithm has been deciding what you are angry about for a decade. Now it has to pay for the damage. .\"",
+   "url": "https://globalvoices.org/2026/12/08/australias-digital-duty-of-care-laws-censorship-or-safety/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-08T00:00:00.000Z"
   },
   {
    "id": "fe97bc12234f",
@@ -88,50 +154,6 @@
    "lic": "NASA（多數內容無版權）",
    "ok": true,
    "date": "2026-12-07T20:36:13.000Z"
-  },
-  {
-   "id": "d95b39488b37",
-   "topic": "科技",
-   "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
-   "text": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
-   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-07T20:34:40.000Z"
-  },
-  {
-   "id": "59066b94a3f7",
-   "topic": "科技",
-   "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
-   "text": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
-   "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-07T20:32:40.000Z"
-  },
-  {
-   "id": "fc3ed583d378",
-   "topic": "科技",
-   "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
-   "text": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
-   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-07T20:31:28.000Z"
-  },
-  {
-   "id": "3a153cbea980",
-   "topic": "科技",
-   "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
-   "text": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to reveal its dense “bar” of stars in all its glory.",
-   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-07T20:31:11.000Z"
   },
   {
    "id": "17f62664ae22",
@@ -200,17 +222,6 @@
    "date": "2026-12-05T08:03:46.000Z"
   },
   {
-   "id": "475c9d7edbd3",
-   "topic": "國際",
-   "title": "Online and offline violence are two sides of the same coin for LGBTQ+ people in Egypt",
-   "text": "In Egypt, LGBTQ+ people face escalating abuse where online harassment, state complicity, and social hostility intersect, turning digital attacks into real-world threats with little protection or accountability",
-   "url": "https://globalvoices.org/2026/12/04/online-and-offline-violence-are-two-sides-of-the-same-coin-for-lgbtq-people-in-egypt/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-12-04T20:06:47.000Z"
-  },
-  {
    "id": "a1bde53921bd",
    "topic": "科技",
    "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
@@ -220,17 +231,6 @@
    "lic": "NASA（多數內容無版權）",
    "ok": true,
    "date": "2026-12-04T15:01:22.000Z"
-  },
-  {
-   "id": "6543c8da46b2",
-   "topic": "國際",
-   "title": "How AI deepfakes of trusted figures are being used to promote unapproved medicines in Bangladesh",
-   "text": "AI-generated deepfakes are being used to impersonate doctors and public figures in fake medicine advertisements. Despite arrests, weak platform enforcement and limited digital literacy leave consumers vulnerable.",
-   "url": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-12-04T08:06:13.000Z"
   },
   {
    "id": "a340db0717e6",
@@ -291,7 +291,7 @@
    "id": "f5b3ff01ae76",
    "topic": "科技人物",
    "title": "Jensen Huang - profile",
-   "text": "Jen-Hsun \"Jensen\" Huang (born 17 February 1963) is a Taiwanese and American electrical engineer and business executive who is the co-founder, president, and chief executive officer (CEO) of Nvidia, one of the world's most valuable companies. As of December 2026, Forbes estimates his total net worth at US$121.4 billion, making him the 13th-wealthiest person in the world. Born in Taipei, Huang spent his childhood in Taiwan and Thailand before immigrating to the United States. After earning a master's degree from Stanford University, he launched Nvidia alongside Chris Malachowsky and Curtis Priem in 1993 after conceiving the idea at a Denny's restaurant in San Jose, California. Huang led the company out of near-bankruptcy during the 1990s and oversaw its expansion from graphics processing unit (GPU) development into high-performance computing and artificial intelligence (AI). Under Huang's leadership, Nvidia experienced massive growth during the AI boom, becoming in 2025 the first company to reach a market capitalization of more than US$5 trillion. He briefly resigned from Nvidia in 2026 after reports of extramarital affairs, one of which caused U.S. national security concerns over Chinese espionage. In 2021 and 2024, Time magazine included Huang in its list of the most influential people, and later named him one of the \"Architects of AI\" and its 2025 Person of the Year. In 2025, he was awarded the Queen Elizabeth Prize for Engineering, and in 2026 the IEEE Medal of Honor and th",
+   "text": "Jen-Hsun \"Jensen\" Huang (born 17 February 1963) is a Taiwanese and American electrical engineer and business executive who is the co-founder, president, and chief executive officer (CEO) of Nvidia, one of the world's most valuable companies. As of December 2026, Forbes estimates his net worth at US$121.4 billion, making him the 13th-wealthiest person in the world. Born in Taipei, Huang spent his childhood in Taiwan and Thailand before immigrating to the United States. After earning a master's degree from Stanford University, he launched Nvidia alongside Chris Malachowsky and Curtis Priem in 1993 after conceiving the idea at a Denny's restaurant in San Jose, California. Huang led the company out of near-bankruptcy during the 1990s and oversaw its expansion from graphics processing unit (GPU) development into high-performance computing and artificial intelligence (AI). Under Huang's leadership, Nvidia experienced massive growth during the AI boom, becoming in 2025 the first company to reach a market capitalization of more than US$5 trillion. He briefly resigned from Nvidia in 2026 after reports of extramarital affairs, one of which caused U.S. national security concerns over Chinese espionage. In 2021 and 2024, Time magazine included Huang in its list of the most influential people, and later named him one of the \"Architects of AI\" and its 2025 Person of the Year. In 2025, he was awarded the Queen Elizabeth Prize for Engineering, and in 2026 the IEEE Medal of Honor and the Nati",
    "url": "https://en.wikipedia.org/wiki/Jensen_Huang",
    "source": "Wikipedia",
    "lic": "CC BY-SA 4.0",
@@ -345,74 +345,74 @@
  ],
  "links": [
   {
-   "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-   "hn": "https://news.ycombinator.com/item?id=50800677",
-   "score": 385,
-   "comments": 84
+   "title": "Nano Banana 3",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "hn": "https://news.ycombinator.com/item?id=50810966",
+   "score": 271,
+   "comments": 128
   },
   {
-   "title": "Thank You HN: Six Years of Mathematics",
-   "url": "https://news.ycombinator.com/item?id=50798828",
-   "hn": "https://news.ycombinator.com/item?id=50798828",
-   "score": 659,
-   "comments": 78
+   "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+   "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+   "hn": "https://news.ycombinator.com/item?id=50812001",
+   "score": 49,
+   "comments": 2
   },
   {
-   "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-   "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-   "hn": "https://news.ycombinator.com/item?id=50800830",
-   "score": 155,
-   "comments": 35
+   "title": "Security Update Regarding HashiCorp CI Systems",
+   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+   "hn": "https://news.ycombinator.com/item?id=50807594",
+   "score": 658,
+   "comments": 260
   },
   {
-   "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-   "url": "https://cohere.com/blog/transcribe-2",
-   "hn": "https://news.ycombinator.com/item?id=50799662",
-   "score": 252,
-   "comments": 88
+   "title": "Updates to R2 Pricing in 2027",
+   "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+   "hn": "https://news.ycombinator.com/item?id=50809372",
+   "score": 135,
+   "comments": 64
   },
   {
-   "title": "Beyond the Theorem Economy",
-   "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
-   "hn": "https://news.ycombinator.com/item?id=50802424",
-   "score": 42,
-   "comments": 11
+   "title": "State of AI 2026 by OpenRouter",
+   "url": "https://openrouter.ai/state-of-ai/2026",
+   "hn": "https://news.ycombinator.com/item?id=50810899",
+   "score": 41,
+   "comments": 13
   },
   {
-   "title": "They are vibecoding in the field",
-   "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-   "hn": "https://news.ycombinator.com/item?id=50797510",
-   "score": 448,
-   "comments": 262
+   "title": "Australia Post hacked, data of 5M customers accessed",
+   "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+   "hn": "https://news.ycombinator.com/item?id=50809429",
+   "score": 109,
+   "comments": 51
   },
   {
-   "title": "Ask HN: Is Learning a Waste of Time?",
-   "url": "https://news.ycombinator.com/item?id=50797973",
-   "hn": "https://news.ycombinator.com/item?id=50797973",
-   "score": 337,
-   "comments": 329
+   "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "hn": "https://news.ycombinator.com/item?id=50811663",
+   "score": 16,
+   "comments": 0
   },
   {
-   "title": "First footage of an anglerfish sucking prey into its toothed maw",
-   "url": "https://www.cbc.ca/lite/story/9.7447059",
-   "hn": "https://news.ycombinator.com/item?id=50780079",
-   "score": 40,
-   "comments": 10
+   "title": "Donald Knuth, Near the End",
+   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "hn": "https://news.ycombinator.com/item?id=50809071",
+   "score": 322,
+   "comments": 238
   },
   {
-   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-   "url": "https://news.ycombinator.com/item?id=50796504",
-   "hn": "https://news.ycombinator.com/item?id=50796504",
-   "score": 174,
-   "comments": 161
+   "title": "Plasma physics progress towards fusion energy",
+   "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+   "hn": "https://news.ycombinator.com/item?id=50810109",
+   "score": 45,
+   "comments": 26
   },
   {
-   "title": "Small acts of kindness matter more than you think (2023)",
-   "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-   "hn": "https://news.ycombinator.com/item?id=50797321",
-   "score": 287,
-   "comments": 179
+   "title": "Ask HN: I'm Burned Out",
+   "url": "https://news.ycombinator.com/item?id=50808749",
+   "hn": "https://news.ycombinator.com/item?id=50808749",
+   "score": 215,
+   "comments": 137
   }
  ]
 }
