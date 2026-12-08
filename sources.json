@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-07T08:04:02.715Z",
+ "updated": "2026-12-08T01:58:22.279Z",
  "items": [
   {
    "id": "624fc01e882f",
    "topic": "國際",
    "title": "Riots in Western New Guinea erupt following the killing of a pro-independence protester by a mob in Kendari , leaving 62",
-   "text": "Riots in Western New Guinea erupt following the killing of a pro-independence protester by a mob in Kendari , leaving 62 people dead. The 2026 Papua riots are an ongoing series of demonstrations that escalated into riots in Western New Guinea that began on 2 December 2026. Western New Guinea, also known as Papua, Indonesian New Guinea, and Indonesian Papua, is the western half of the island of New Guinea, formerly Dutch and granted to Indonesia in 1962. Given the island is alternatively named Papua, the region is also called West Papua.",
+   "text": "Riots in Western New Guinea erupt following the killing of a pro-independence protester by a mob in Kendari , leaving 62 people dead. An ongoing series of demonstrations that escalated into riots began in Western New Guinea on 2 December 2026. The riots followed a confrontation between pro-independence Papuan students, a pro-Indonesian mob, and Indonesian security forces on 1 December in Southeast Sulawesi that left one student dead. Following the clash, rumours that 18 Papuan students had been killed spurred further clashes and retaliatory violence. More than 60 people have been killed in the demonstrations, with thousands more displaced or evacuated. Western New Guinea, also known as Papua, Indonesian New Guinea, and Indonesian Papua, is the western half of the island of New Guinea, formerly Dutch and granted to Indonesia in 1962. Given the island is alternatively named Papua, the region is also called West Papua.",
    "url": "https://en.wikipedia.org/wiki/2026_Papua_riots",
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-07T08:04:02.397Z"
+   "date": "2026-12-08T01:58:22.035Z"
   },
   {
    "id": "abf33dba452d",
@@ -21,7 +21,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-07T08:04:02.397Z"
+   "date": "2026-12-08T01:58:22.035Z"
   },
   {
    "id": "4bb2bb6dcecd",
@@ -32,7 +32,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-07T08:04:02.397Z"
+   "date": "2026-12-08T01:58:22.035Z"
   },
   {
    "id": "a54987095674",
@@ -43,29 +43,117 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-07T08:04:02.397Z"
+   "date": "2026-12-08T01:58:22.035Z"
   },
   {
-   "id": "1257a80f25d9",
+   "id": "fe97bc12234f",
    "topic": "科技",
-   "title": "APOD: 2026 December 7 – Deep Andromeda",
-   "text": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Deep Andromeda Explanation: What",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+   "title": "NASA&#8217;s Roman Space Telescope First Images Revealed",
+   "text": "NASA administrator Jared Isaacman presents one of the first images from NASA&#8217;s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in",
+   "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
    "source": "NASA News Releases",
    "lic": "NASA（多數內容無版權）",
    "ok": true,
-   "date": "2026-12-07T05:05:00.000Z"
+   "date": "2026-12-07T23:12:16.000Z"
   },
   {
-   "id": "096c6fe9768b",
+   "id": "db9b358c5144",
    "topic": "科技",
-   "title": "A Greener Anatahan",
-   "text": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
-   "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+   "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+   "text": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco. “The",
+   "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
    "source": "NASA News Releases",
    "lic": "NASA（多數內容無版權）",
    "ok": true,
-   "date": "2026-12-07T05:00:00.000Z"
+   "date": "2026-12-07T20:37:09.000Z"
+  },
+  {
+   "id": "d0da4563dcab",
+   "topic": "科技",
+   "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+   "text": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-07T20:36:30.000Z"
+  },
+  {
+   "id": "cfb36465f7e3",
+   "topic": "科技",
+   "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+   "text": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-07T20:36:13.000Z"
+  },
+  {
+   "id": "d95b39488b37",
+   "topic": "科技",
+   "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+   "text": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-07T20:34:40.000Z"
+  },
+  {
+   "id": "59066b94a3f7",
+   "topic": "科技",
+   "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
+   "text": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-07T20:32:40.000Z"
+  },
+  {
+   "id": "fc3ed583d378",
+   "topic": "科技",
+   "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
+   "text": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-07T20:31:28.000Z"
+  },
+  {
+   "id": "3a153cbea980",
+   "topic": "科技",
+   "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
+   "text": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to reveal its dense “bar” of stars in all its glory.",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-07T20:31:11.000Z"
+  },
+  {
+   "id": "17f62664ae22",
+   "topic": "國際",
+   "title": "‘Memory splits to make the world of ancestors’: A look at Haiti’s Gede celebrations",
+   "text": "On practically every date that a Catholic saint’s feast day is celebrated, Vodou practitioners also mark the occasion in some way, connecting each saint with a lwa in Vodou culture.",
+   "url": "https://globalvoices.org/2026/12/07/memory-splits-to-make-the-world-of-ancestors-a-look-at-haitis-gede-celebrations/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-07T20:11:51.000Z"
+  },
+  {
+   "id": "62d09072d475",
+   "topic": "國際",
+   "title": "Capital flows while people are sidelined in China–Africa cooperation",
+   "text": "On December 1, 2026, China announced the extension of its unilateral visa exemption policy through December 31, 2028, for 49 countries, including 35 European countries and not a single African nation included.",
+   "url": "https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-07T08:46:17.000Z"
   },
   {
    "id": "1bdf2ca89d24",
@@ -90,17 +178,6 @@
    "date": "2026-12-06T08:42:41.000Z"
   },
   {
-   "id": "3308a36f5525",
-   "topic": "科技",
-   "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
-   "text": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-06T05:05:00.000Z"
-  },
-  {
    "id": "8b7994883f3e",
    "topic": "國際",
    "title": "Serbia has changed; now democracy must take root",
@@ -123,28 +200,6 @@
    "date": "2026-12-05T08:03:46.000Z"
   },
   {
-   "id": "a2f9179f47d4",
-   "topic": "科技",
-   "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
-   "text": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. MESSENGER&#8217;s First Day",
-   "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-05T05:05:00.000Z"
-  },
-  {
-   "id": "3ccd39102b17",
-   "topic": "科技",
-   "title": "Sols 5091-5096: The Little Camera That Could",
-   "text": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the",
-   "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-05T00:20:06.000Z"
-  },
-  {
    "id": "475c9d7edbd3",
    "topic": "國際",
    "title": "Online and offline violence are two sides of the same coin for LGBTQ+ people in Egypt",
@@ -154,28 +209,6 @@
    "lic": "CC BY",
    "ok": true,
    "date": "2026-12-04T20:06:47.000Z"
-  },
-  {
-   "id": "25eda718e260",
-   "topic": "科技",
-   "title": "Artemis III Crew Inspects Orion",
-   "text": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests",
-   "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-04T17:19:39.000Z"
-  },
-  {
-   "id": "ef122db100d7",
-   "topic": "科技",
-   "title": "NASA, Italy to Provide Update on Moon Base Plans",
-   "text": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all",
-   "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-04T15:22:27.000Z"
   },
   {
    "id": "a1bde53921bd",
@@ -198,39 +231,6 @@
    "lic": "CC BY",
    "ok": true,
    "date": "2026-12-04T08:06:13.000Z"
-  },
-  {
-   "id": "9819b3bfc1aa",
-   "topic": "國際",
-   "title": "Albania’s recent protests sparked misleading claims cross borders and screens",
-   "text": "As youth-led protests sparked street clashes in Albania, a parallel battle unfolded online. Recycled foreign footage, AI-generated images, and unverified claims attempted to distort the perceptions of the demonstrations.",
-   "url": "https://globalvoices.org/2026/12/03/albanias-recent-protests-sparked-misleading-claims-cross-borders-and-screens/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-12-03T17:00:23.000Z"
-  },
-  {
-   "id": "a59a4c663403",
-   "topic": "國際",
-   "title": "From techno dance parties to podcasting: Multitalented Cúán de Búrca’s efforts to revitalize the Irish language",
-   "text": "“If you live outside a city or the Gaeltacht, it can be difficult to find opportunities to use your Irish in person, so it’s good to have that online community.”",
-   "url": "https://globalvoices.org/2026/12/03/from-techno-dance-parties-to-podcasting-multitalented-cuan-de-burcas-efforts-to-revitalize-the-irish-language/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-12-03T08:55:13.000Z"
-  },
-  {
-   "id": "d7229f632137",
-   "topic": "科技",
-   "title": "NASA Seeks Partners to Design First Nuclear Reactor for the Moon",
-   "text": "NASA is seeking industry partners to develop and test the first nuclear reactor designed to provide electricity on the Moon, a major step toward establishing a sustained human presence on the lunar surface.&#160; Lunar Reactor-1 (LR-1) will be a small fission power system that will generate 20 kilowatts of electricity, enough to power approximately 16",
-   "url": "https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/",
-   "source": "NASA Technology",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-11-23T17:23:50.000Z"
   },
   {
    "id": "a340db0717e6",
@@ -291,7 +291,7 @@
    "id": "f5b3ff01ae76",
    "topic": "科技人物",
    "title": "Jensen Huang - profile",
-   "text": "Jen-Hsun \"Jensen\" Huang (born 17 February 1963) is a Taiwanese and American electrical engineer and business executive who is the cofounder, president, and chief executive officer (CEO) of Nvidia, one of the world's most valuable companies. As of December 2026, Forbes estimates his net worth at US$121.4 Billion, making him the 13th-wealthiest person in the world. Born in Taipei, Huang spent his childhood in Taiwan and Thailand before immigrating to the United States. After earning a master's degree from Stanford University, he launched Nvidia alongside Chris Malachowsky and Curtis Priem after conceiving the idea at a Denny's restaurant in San Jose, California, in 1993. Huang led the company out of near-bankruptcy during the 1990s and oversaw its expansion from graphics processing unit (GPU) development into high-performance computing and artificial intelligence (AI). Under Huang's leadership, Nvidia experienced massive growth during the AI boom, becoming in 2025 the first company to reach a market capitalization of more than US$5 trillion. He briefly resigned from Nvidia in 2026 after reports of extramarital affairs, one of which caused U.S. national security concerns over Chinese espionage. In 2021 and 2024, Time magazine included Huang in its list of the most influential people, and later named him one of the \"Architects of AI\" and its 2025 Person of the Year. In 2025, he was awarded the Queen Elizabeth Prize for Engineering, and in 2026 the IEEE Medal of Honor and the Nati",
+   "text": "Jen-Hsun \"Jensen\" Huang (born 17 February 1963) is a Taiwanese and American electrical engineer and business executive who is the co-founder, president, and chief executive officer (CEO) of Nvidia, one of the world's most valuable companies. As of December 2026, Forbes estimates his total net worth at US$121.4 billion, making him the 13th-wealthiest person in the world. Born in Taipei, Huang spent his childhood in Taiwan and Thailand before immigrating to the United States. After earning a master's degree from Stanford University, he launched Nvidia alongside Chris Malachowsky and Curtis Priem in 1993 after conceiving the idea at a Denny's restaurant in San Jose, California. Huang led the company out of near-bankruptcy during the 1990s and oversaw its expansion from graphics processing unit (GPU) development into high-performance computing and artificial intelligence (AI). Under Huang's leadership, Nvidia experienced massive growth during the AI boom, becoming in 2025 the first company to reach a market capitalization of more than US$5 trillion. He briefly resigned from Nvidia in 2026 after reports of extramarital affairs, one of which caused U.S. national security concerns over Chinese espionage. In 2021 and 2024, Time magazine included Huang in its list of the most influential people, and later named him one of the \"Architects of AI\" and its 2025 Person of the Year. In 2025, he was awarded the Queen Elizabeth Prize for Engineering, and in 2026 the IEEE Medal of Honor and th",
    "url": "https://en.wikipedia.org/wiki/Jensen_Huang",
    "source": "Wikipedia",
    "lic": "CC BY-SA 4.0",
@@ -345,74 +345,74 @@
  ],
  "links": [
   {
-   "title": "Anonymous Lean proof of resolution of singularities",
-   "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-   "hn": "https://news.ycombinator.com/item?id=50790089",
-   "score": 346,
-   "comments": 195
+   "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+   "hn": "https://news.ycombinator.com/item?id=50800677",
+   "score": 385,
+   "comments": 84
   },
   {
-   "title": "Making open-source models reliable research assistants for mathematicians",
-   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-   "hn": "https://news.ycombinator.com/item?id=50784883",
-   "score": 871,
-   "comments": 308
+   "title": "Thank You HN: Six Years of Mathematics",
+   "url": "https://news.ycombinator.com/item?id=50798828",
+   "hn": "https://news.ycombinator.com/item?id=50798828",
+   "score": 659,
+   "comments": 78
   },
   {
-   "title": "Hardware design rules you should never break",
-   "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
-   "hn": "https://news.ycombinator.com/item?id=50753954",
-   "score": 127,
-   "comments": 36
+   "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+   "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+   "hn": "https://news.ycombinator.com/item?id=50800830",
+   "score": 155,
+   "comments": 35
   },
   {
-   "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-   "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-   "hn": "https://news.ycombinator.com/item?id=50790598",
-   "score": 122,
-   "comments": 85
+   "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+   "url": "https://cohere.com/blog/transcribe-2",
+   "hn": "https://news.ycombinator.com/item?id=50799662",
+   "score": 252,
+   "comments": 88
   },
   {
-   "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-   "url": "https://chetaslua.github.io/pelican-ride/",
-   "hn": "https://news.ycombinator.com/item?id=50790743",
-   "score": 386,
-   "comments": 83
+   "title": "Beyond the Theorem Economy",
+   "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+   "hn": "https://news.ycombinator.com/item?id=50802424",
+   "score": 42,
+   "comments": 11
   },
   {
-   "title": "FreeCAD 26.3 released, moving to three releases a year",
-   "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
-   "hn": "https://news.ycombinator.com/item?id=50790663",
-   "score": 83,
-   "comments": 38
+   "title": "They are vibecoding in the field",
+   "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+   "hn": "https://news.ycombinator.com/item?id=50797510",
+   "score": 448,
+   "comments": 262
   },
   {
-   "title": "The software industry was built on a capability gap that no longer exists",
-   "url": "https://blog.con.rs/2026/12/02/capability-gap.html",
-   "hn": "https://news.ycombinator.com/item?id=50750056",
-   "score": 81,
-   "comments": 72
+   "title": "Ask HN: Is Learning a Waste of Time?",
+   "url": "https://news.ycombinator.com/item?id=50797973",
+   "hn": "https://news.ycombinator.com/item?id=50797973",
+   "score": 337,
+   "comments": 329
   },
   {
-   "title": "NSA weighing restrictions on AI-powered cryptography work",
-   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-   "hn": "https://news.ycombinator.com/item?id=50787397",
+   "title": "First footage of an anglerfish sucking prey into its toothed maw",
+   "url": "https://www.cbc.ca/lite/story/9.7447059",
+   "hn": "https://news.ycombinator.com/item?id=50780079",
+   "score": 40,
+   "comments": 10
+  },
+  {
+   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "url": "https://news.ycombinator.com/item?id=50796504",
+   "hn": "https://news.ycombinator.com/item?id=50796504",
+   "score": 174,
+   "comments": 161
+  },
+  {
+   "title": "Small acts of kindness matter more than you think (2023)",
+   "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+   "hn": "https://news.ycombinator.com/item?id=50797321",
    "score": 287,
-   "comments": 281
-  },
-  {
-   "title": "Cracking the cryptogram in a Zürich law firm's window",
-   "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-   "hn": "https://news.ycombinator.com/item?id=50785014",
-   "score": 506,
-   "comments": 79
-  },
-  {
-   "title": "Visited Links Are Purple",
-   "url": "https://dbushell.com/2026/11/16/visited-links/",
-   "hn": "https://news.ycombinator.com/item?id=50760568",
-   "score": 44,
-   "comments": 22
+   "comments": 179
   }
  ]
 }
