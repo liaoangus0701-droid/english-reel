@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-08T18:20:11.936Z",
+ "updated": "2026-12-09T11:16:37.906Z",
  "items": [
   {
-   "id": "a54987095674",
+   "id": "c2a081088fef",
    "topic": "國際",
-   "title": "British actor Michael Caine dies at the age of 93 .",
-   "text": "British actor Michael Caine dies at the age of 93 . Sir Michael Caine was an English actor. Known for his distinctive leading man roles, he acted in more than 130 films over a career that spanned nine decades and was a major figure in British culture. His accolades include two Academy Awards, an Actor Award, two BAFTA Awards and three Golden Globe Awards. Caine was honoured with the BFI Fellowship in 1996 and the BAFTA Fellowship, and was knighted by Queen Elizabeth II in 2000.",
-   "url": "https://en.wikipedia.org/wiki/Michael_Caine",
+   "title": "Adama Barrow wins re-election to a third consecutive term in the Gambian presidential election .",
+   "text": "Adama Barrow wins re-election to a third consecutive term in the Gambian presidential election . Presidential elections were held in The Gambia on 5 December 2026. Incumbent president Adama Barrow of the National People's Party was re-elected to a third term, receiving 39.25% of the vote and narrowly defeating United Democratic Party candidate Ousainou Darboe and five other candidates. Adama Barrow is a Gambian politician and real estate developer who has served as the third president of the Gambia since 2017. A member of the National People's Party (NPP), he has served as the party's president since its creation in 2019.",
+   "url": "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election",
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-08T18:20:11.638Z"
+   "date": "2026-12-09T11:16:37.571Z"
   },
   {
    "id": "624fc01e882f",
@@ -21,7 +21,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-08T18:20:11.637Z"
+   "date": "2026-12-09T11:16:37.571Z"
   },
   {
    "id": "abf33dba452d",
@@ -32,7 +32,18 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-08T18:20:11.637Z"
+   "date": "2026-12-09T11:16:37.571Z"
+  },
+  {
+   "id": "a54987095674",
+   "topic": "國際",
+   "title": "British actor Michael Caine dies at the age of 93 .",
+   "text": "British actor Michael Caine dies at the age of 93 . Sir Michael Caine was an English actor. Known for his distinctive leading man roles and Cockney accent, he acted in more than 130 films over a career that spanned nine decades and was a major figure in British culture. His accolades include two Academy Awards, an Actor Award, two BAFTA Awards and three Golden Globe Awards. Caine was honoured with the BFI Fellowship in 1996 and the BAFTA Fellowship, and was knighted by Queen Elizabeth II in 2000.",
+   "url": "https://en.wikipedia.org/wiki/Michael_Caine",
+   "source": "Wikipedia In the news",
+   "lic": "CC BY-SA 4.0",
+   "ok": true,
+   "date": "2026-12-09T11:16:37.571Z"
   },
   {
    "id": "4bb2bb6dcecd",
@@ -43,29 +54,106 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-08T18:20:11.637Z"
+   "date": "2026-12-09T11:16:37.571Z"
   },
   {
-   "id": "3cc104555e35",
+   "id": "468260a55f9b",
+   "topic": "國際",
+   "title": "Despite progress, recognition for survivors of wartime sexual violence in Bosnia remains uneven",
+   "text": "In Bosnia and Herzegovina, the enduring need for full recognition of wartime sexual violence survivors remains, including legal rights for children born of wartime sexual violence and inclusive, permanent memorials.",
+   "url": "https://globalvoices.org/2026/12/09/despite-progress-recognition-for-survivors-of-wartime-sexual-violence-in-bosnia-remains-uneven/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-09T06:11:18.000Z"
+  },
+  {
+   "id": "dec938f2e22d",
    "topic": "科技",
-   "title": "Webb&#8217;s Near-infrared View Highlights Heavyweight Stars",
-   "text": "Webb’s near-infrared panorama, released on Dec. 3, 2026, is of a region of the Carina Nebula that spans more than 40 light-years. Within, a huge column of thick gas and dust (shown in orange at far right) is being dissipated by the combined force of the ultraviolet radiation and fierce stellar winds from the large",
-   "url": "https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/",
+   "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+   "text": "APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
    "source": "NASA News Releases",
    "lic": "NASA（多數內容無版權）",
    "ok": true,
-   "date": "2026-12-08T17:39:48.000Z"
+   "date": "2026-12-09T05:05:00.000Z"
   },
   {
-   "id": "bc9bf12ef960",
+   "id": "594b60ff63c2",
    "topic": "科技",
-   "title": "NASA’s Mars Rovers Close Out Year of Records, New Science",
-   "text": "NASA’s two Mars rovers are closing out a year of records and new science. Perseverance became the farthest-traveled vehicle on another world, while Curiosity surpassed a vertical kilometer in its ascent of Mount Sharp and is set to break a longevity record before the new year. Along the way, Curiosity’s team recently came across shiny",
-   "url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/",
+   "title": "Hunting for Hidden Fires in the Amazon",
+   "text": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
    "source": "NASA News Releases",
    "lic": "NASA（多數內容無版權）",
    "ok": true,
-   "date": "2026-12-08T16:58:13.000Z"
+   "date": "2026-12-09T05:01:00.000Z"
+  },
+  {
+   "id": "809c20e3f6ea",
+   "topic": "科技",
+   "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+   "text": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was investigating Arathusa as a part of its exploration of the wider “Lac de Charmes” region. Using its Remote Micro-Imager,",
+   "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-09T02:03:37.000Z"
+  },
+  {
+   "id": "4d1623d07404",
+   "topic": "科技",
+   "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+   "text": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito signed the agreement during Italian Space Day",
+   "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-08T22:09:10.000Z"
+  },
+  {
+   "id": "370416f07cf0",
+   "topic": "科技",
+   "title": "December 2026 Satellite Puzzler",
+   "text": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-08T22:08:54.000Z"
+  },
+  {
+   "id": "b3544c88f6f3",
+   "topic": "科技",
+   "title": "NASA Selects First Vendors for Space Weather Constellation",
+   "text": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission operators better protect our society from its harmful",
+   "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-08T21:00:31.000Z"
+  },
+  {
+   "id": "9e5253bccfa8",
+   "topic": "科技",
+   "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+   "text": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks is visible at lower left. The panorama is composed of",
+   "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-08T18:04:11.000Z"
+  },
+  {
+   "id": "6df8c2adbdca",
+   "topic": "科技",
+   "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+   "text": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos. “The IMAP mission is giving",
+   "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-08T18:00:51.000Z"
   },
   {
    "id": "152b48e245de",
@@ -79,28 +167,6 @@
    "date": "2026-12-08T15:16:13.000Z"
   },
   {
-   "id": "fb5b1298561b",
-   "topic": "科技",
-   "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
-   "text": "APODScienceAPODAPOD: 2026 December 8 –…Today’s APODArchiveSubmissionsIndexSearchCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Carina Nebula Complex from Roman Space Telescope Explanation: How do stars form and die? To help answer",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-08T08:16:43.000Z"
-  },
-  {
-   "id": "abda9394a0a5",
-   "topic": "科技",
-   "title": "Flooding Along the Saint Johns River",
-   "text": "Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights.",
-   "url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-08T05:00:00.000Z"
-  },
-  {
    "id": "48503f9eb4a1",
    "topic": "國際",
    "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -110,50 +176,6 @@
    "lic": "CC BY",
    "ok": true,
    "date": "2026-12-08T00:00:00.000Z"
-  },
-  {
-   "id": "fe97bc12234f",
-   "topic": "科技",
-   "title": "NASA&#8217;s Roman Space Telescope First Images Revealed",
-   "text": "NASA administrator Jared Isaacman presents one of the first images from NASA&#8217;s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in",
-   "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-07T23:12:16.000Z"
-  },
-  {
-   "id": "db9b358c5144",
-   "topic": "科技",
-   "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-   "text": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco. “The",
-   "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-07T20:37:09.000Z"
-  },
-  {
-   "id": "d0da4563dcab",
-   "topic": "科技",
-   "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-   "text": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
-   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-07T20:36:30.000Z"
-  },
-  {
-   "id": "cfb36465f7e3",
-   "topic": "科技",
-   "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
-   "text": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
-   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-07T20:36:13.000Z"
   },
   {
    "id": "17f62664ae22",
@@ -209,17 +231,6 @@
    "lic": "CC BY",
    "ok": true,
    "date": "2026-12-05T08:16:47.000Z"
-  },
-  {
-   "id": "defc688bada3",
-   "topic": "國際",
-   "title": "What China’s state media asks a football tournament to prove",
-   "text": "The Atush Cup draws on the Uyghur region’s deep love of football. Its official coverage tells us whose stories Chinese authorities want the public to see.",
-   "url": "https://globalvoices.org/2026/12/05/what-chinas-state-media-asks-a-football-tournament-to-prove/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-12-05T08:03:46.000Z"
   },
   {
    "id": "a1bde53921bd",
@@ -291,7 +302,7 @@
    "id": "f5b3ff01ae76",
    "topic": "科技人物",
    "title": "Jensen Huang - profile",
-   "text": "Jen-Hsun \"Jensen\" Huang (born 17 February 1963) is a Taiwanese and American electrical engineer and business executive who is the co-founder, president, and chief executive officer (CEO) of Nvidia, one of the world's most valuable companies. As of December 2026, Forbes estimates his net worth at US$121.4 billion, making him the 13th-wealthiest person in the world. Born in Taipei, Huang spent his childhood in Taiwan and Thailand before immigrating to the United States. After earning a master's degree from Stanford University, he launched Nvidia alongside Chris Malachowsky and Curtis Priem in 1993 after conceiving the idea at a Denny's restaurant in San Jose, California. Huang led the company out of near-bankruptcy during the 1990s and oversaw its expansion from graphics processing unit (GPU) development into high-performance computing and artificial intelligence (AI). Under Huang's leadership, Nvidia experienced massive growth during the AI boom, becoming in 2025 the first company to reach a market capitalization of more than US$5 trillion. He briefly resigned from Nvidia in 2026 after reports of extramarital affairs, one of which caused U.S. national security concerns over Chinese espionage. In 2021 and 2024, Time magazine included Huang in its list of the most influential people, and later named him one of the \"Architects of AI\" and its 2025 Person of the Year. In 2025, he was awarded the Queen Elizabeth Prize for Engineering, and in 2026 the IEEE Medal of Honor and the Nati",
+   "text": "Jen-Hsun \"Jensen\" Huang (born 17 February 1963) is a Taiwanese and American electrical engineer and business executive who is the co-founder, president, and chief executive officer (CEO) of Nvidia, one of the world's most valuable companies. As of 8 December 2026, Forbes estimates his net worth at US$113.8 billion, making him the 17th-wealthiest person in the world. Born in Taipei, Huang spent his childhood in Taiwan and Thailand before immigrating to the United States. After earning a master's degree from Stanford University, he launched Nvidia alongside Chris Malachowsky and Curtis Priem in 1993 after conceiving the idea at a Denny's restaurant in San Jose, California. Huang led the company out of near-bankruptcy during the 1990s and oversaw its expansion from graphics processing unit (GPU) development into high-performance computing and artificial intelligence (AI). Under Huang's leadership, Nvidia experienced massive growth during the AI boom, becoming in 2025 the first company to reach a market capitalization of more than US$5 trillion. He briefly resigned from Nvidia in 2026 after reports of extramarital affairs, one of which caused U.S. national security concerns over Chinese espionage, but was reinstated 11 days later. In 2021 and 2024, Time magazine included Huang in its list of the most influential people, and later named him one of the \"Architects of AI\" and its 2025 Person of the Year. In 2025, he was awarded the Queen Elizabeth Prize for Engineering, and in 2026 ",
    "url": "https://en.wikipedia.org/wiki/Jensen_Huang",
    "source": "Wikipedia",
    "lic": "CC BY-SA 4.0",
@@ -345,74 +356,74 @@
  ],
  "links": [
   {
+   "title": "Anneal – Formal verification for Rust programs in Lean 4",
+   "url": "https://github.com/google/anneal",
+   "hn": "https://news.ycombinator.com/item?id=50818064",
+   "score": 373,
+   "comments": 114
+  },
+  {
+   "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+   "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+   "hn": "https://news.ycombinator.com/item?id=50818663",
+   "score": 149,
+   "comments": 71
+  },
+  {
    "title": "Nano Banana 3",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
    "hn": "https://news.ycombinator.com/item?id=50810966",
-   "score": 271,
-   "comments": 128
+   "score": 1099,
+   "comments": 513
   },
   {
-   "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-   "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
-   "hn": "https://news.ycombinator.com/item?id=50812001",
-   "score": 49,
-   "comments": 2
+   "title": "The 10 Levels of Shader Math",
+   "url": "https://fragcoord.xyz/t/tf1bv2g5",
+   "hn": "https://news.ycombinator.com/item?id=50780575",
+   "score": 88,
+   "comments": 12
   },
   {
-   "title": "Security Update Regarding HashiCorp CI Systems",
-   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-   "hn": "https://news.ycombinator.com/item?id=50807594",
-   "score": 658,
-   "comments": 260
-  },
-  {
-   "title": "Updates to R2 Pricing in 2027",
-   "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
-   "hn": "https://news.ycombinator.com/item?id=50809372",
-   "score": 135,
-   "comments": 64
-  },
-  {
-   "title": "State of AI 2026 by OpenRouter",
-   "url": "https://openrouter.ai/state-of-ai/2026",
-   "hn": "https://news.ycombinator.com/item?id=50810899",
-   "score": 41,
+   "title": "The Intel 8087 chip: logarithm algorithms",
+   "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+   "hn": "https://news.ycombinator.com/item?id=50819142",
+   "score": 70,
    "comments": 13
   },
   {
-   "title": "Australia Post hacked, data of 5M customers accessed",
-   "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
-   "hn": "https://news.ycombinator.com/item?id=50809429",
-   "score": 109,
-   "comments": 51
-  },
-  {
-   "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-   "hn": "https://news.ycombinator.com/item?id=50811663",
-   "score": 16,
-   "comments": 0
-  },
-  {
-   "title": "Donald Knuth, Near the End",
+   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
    "hn": "https://news.ycombinator.com/item?id=50809071",
-   "score": 322,
-   "comments": 238
+   "score": 898,
+   "comments": 585
   },
   {
-   "title": "Plasma physics progress towards fusion energy",
-   "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
-   "hn": "https://news.ycombinator.com/item?id=50810109",
-   "score": 45,
-   "comments": 26
+   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+   "hn": "https://news.ycombinator.com/item?id=50813672",
+   "score": 362,
+   "comments": 145
   },
   {
-   "title": "Ask HN: I'm Burned Out",
-   "url": "https://news.ycombinator.com/item?id=50808749",
-   "hn": "https://news.ycombinator.com/item?id=50808749",
-   "score": 215,
-   "comments": 137
+   "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+   "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+   "hn": "https://news.ycombinator.com/item?id=50771154",
+   "score": 152,
+   "comments": 29
+  },
+  {
+   "title": "Confessions of a Good Samaritan Coder",
+   "url": "https://www.dgt.is/blog/2026-12-06-good-samaritan-coder/",
+   "hn": "https://news.ycombinator.com/item?id=50784426",
+   "score": 8,
+   "comments": 3
+  },
+  {
+   "title": "Vega",
+   "url": "https://www.nianticspatial.com/blog/vega",
+   "hn": "https://news.ycombinator.com/item?id=50813095",
+   "score": 427,
+   "comments": 97
   }
  ]
 }
