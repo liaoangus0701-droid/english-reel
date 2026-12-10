@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:16:37.906Z",
+ "updated": "2026-12-10T02:58:58.005Z",
  "items": [
   {
    "id": "c2a081088fef",
@@ -10,7 +10,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-09T11:16:37.571Z"
+   "date": "2026-12-10T02:58:57.648Z"
   },
   {
    "id": "624fc01e882f",
@@ -21,7 +21,18 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-09T11:16:37.571Z"
+   "date": "2026-12-10T02:58:57.648Z"
+  },
+  {
+   "id": "f8b042c21a36",
+   "topic": "國際",
+   "title": "The World Meteorological Organization declares the current El Niño as the strongest El Niño since modern records began i",
+   "text": "The World Meteorological Organization declares the current El Niño as the strongest El Niño since modern records began in 1950. The 2026–2027 El Niño is an ongoing El Niño event, with its onset declared on 2 June 2026 by the World Meteorological Organization (WMO). It is the strongest El Niño on record, with it being classified as a \"very strong El Niño\", also known as a Super El Niño, and rarely called a \"behemoth\" El Niño. The 2026–2027 El Niño is expected to peak in December 2026 or January 2027 and will likely continue past March 2027. The World Meteorological Organization (WMO) is a specialized agency of the United Nations responsible for promoting international cooperation on atmospheric science, climatology, hydrology and geophysics.",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event",
+   "source": "Wikipedia In the news",
+   "lic": "CC BY-SA 4.0",
+   "ok": true,
+   "date": "2026-12-10T02:58:57.648Z"
   },
   {
    "id": "abf33dba452d",
@@ -32,29 +43,106 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-09T11:16:37.571Z"
+   "date": "2026-12-10T02:58:57.648Z"
   },
   {
-   "id": "a54987095674",
-   "topic": "國際",
-   "title": "British actor Michael Caine dies at the age of 93 .",
-   "text": "British actor Michael Caine dies at the age of 93 . Sir Michael Caine was an English actor. Known for his distinctive leading man roles and Cockney accent, he acted in more than 130 films over a career that spanned nine decades and was a major figure in British culture. His accolades include two Academy Awards, an Actor Award, two BAFTA Awards and three Golden Globe Awards. Caine was honoured with the BFI Fellowship in 1996 and the BAFTA Fellowship, and was knighted by Queen Elizabeth II in 2000.",
-   "url": "https://en.wikipedia.org/wiki/Michael_Caine",
-   "source": "Wikipedia In the news",
-   "lic": "CC BY-SA 4.0",
+   "id": "1deff04533ae",
+   "topic": "科技",
+   "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+   "text": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based learning, contributing to this study – which was part",
+   "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
    "ok": true,
-   "date": "2026-12-09T11:16:37.571Z"
+   "date": "2026-12-09T23:16:19.000Z"
   },
   {
-   "id": "4bb2bb6dcecd",
-   "topic": "國際",
-   "title": "American investor and philanthropist Warren Buffett dies at the age of 96 .",
-   "text": "American investor and philanthropist Warren Buffett dies at the age of 96 . Warren Edward Buffett was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. Buffett was dubbed one of the greatest investors of all time. According to Forbes, Buffett's estimated net worth made him the richest person in the world for a year and the seventh-richest person in the world at the time of his death.",
-   "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
-   "source": "Wikipedia In the news",
-   "lic": "CC BY-SA 4.0",
+   "id": "92b5534ef01c",
+   "topic": "科技",
+   "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+   "text": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award",
+   "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
    "ok": true,
-   "date": "2026-12-09T11:16:37.571Z"
+   "date": "2026-12-09T21:58:09.000Z"
+  },
+  {
+   "id": "6e3051d6050f",
+   "topic": "科技",
+   "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+   "text": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
+   "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-09T20:41:16.000Z"
+  },
+  {
+   "id": "6a96c7cbb248",
+   "topic": "科技",
+   "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+   "text": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack consists of the core",
+   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-09T19:47:42.000Z"
+  },
+  {
+   "id": "472a7ef3b214",
+   "topic": "科技",
+   "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+   "text": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when the universe",
+   "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-09T19:46:11.000Z"
+  },
+  {
+   "id": "fdfd4874720e",
+   "topic": "科技",
+   "title": "Texas A&#038;M University Opens Space Institute Near NASA Johnson",
+   "text": "The future of space exploration is taking shape in Houston.&#160;&#160; The Texas A&#38;M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight.&#160; The institute is the first building at Exploration Park, a 240-acre development outside Johnson’s gates designed",
+   "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-09T19:26:45.000Z"
+  },
+  {
+   "id": "cd02d9a0d5dd",
+   "topic": "科技",
+   "title": "A Colorful View from the International Space Station",
+   "text": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space station let us see how our planet changes over time. In combination with NASA-developed technologies, these observations provide the foundation needed",
+   "url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-09T18:50:48.000Z"
+  },
+  {
+   "id": "27ea6dd945b7",
+   "topic": "科技",
+   "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+   "text": "NASA&#8217;s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday. The agency&#8217;s fourth economic impact report also shows that, with an investment of less than one-half of 1% of the federal budget,",
+   "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-09T18:14:54.000Z"
+  },
+  {
+   "id": "958d6b8dd201",
+   "topic": "國際",
+   "title": "Our shores, our stories: Caribbean people’s right to land, sea, knowledge and their own futures",
+   "text": "“What is being taken away when people are denied access is not merely a recreational facility. It is part of the world we have made together.”",
+   "url": "https://globalvoices.org/2026/12/09/our-shores-our-stories-caribbean-peoples-right-to-land-sea-knowledge-and-their-own-futures/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-09T14:25:47.000Z"
   },
   {
    "id": "468260a55f9b",
@@ -66,94 +154,6 @@
    "lic": "CC BY",
    "ok": true,
    "date": "2026-12-09T06:11:18.000Z"
-  },
-  {
-   "id": "dec938f2e22d",
-   "topic": "科技",
-   "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
-   "text": "APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-09T05:05:00.000Z"
-  },
-  {
-   "id": "594b60ff63c2",
-   "topic": "科技",
-   "title": "Hunting for Hidden Fires in the Amazon",
-   "text": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
-   "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-09T05:01:00.000Z"
-  },
-  {
-   "id": "809c20e3f6ea",
-   "topic": "科技",
-   "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
-   "text": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was investigating Arathusa as a part of its exploration of the wider “Lac de Charmes” region. Using its Remote Micro-Imager,",
-   "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-09T02:03:37.000Z"
-  },
-  {
-   "id": "4d1623d07404",
-   "topic": "科技",
-   "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
-   "text": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito signed the agreement during Italian Space Day",
-   "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-08T22:09:10.000Z"
-  },
-  {
-   "id": "370416f07cf0",
-   "topic": "科技",
-   "title": "December 2026 Satellite Puzzler",
-   "text": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
-   "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-08T22:08:54.000Z"
-  },
-  {
-   "id": "b3544c88f6f3",
-   "topic": "科技",
-   "title": "NASA Selects First Vendors for Space Weather Constellation",
-   "text": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission operators better protect our society from its harmful",
-   "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-08T21:00:31.000Z"
-  },
-  {
-   "id": "9e5253bccfa8",
-   "topic": "科技",
-   "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
-   "text": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks is visible at lower left. The panorama is composed of",
-   "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-08T18:04:11.000Z"
-  },
-  {
-   "id": "6df8c2adbdca",
-   "topic": "科技",
-   "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
-   "text": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos. “The IMAP mission is giving",
-   "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-08T18:00:51.000Z"
   },
   {
    "id": "152b48e245de",
@@ -220,17 +220,6 @@
    "lic": "CC BY",
    "ok": true,
    "date": "2026-12-06T08:42:41.000Z"
-  },
-  {
-   "id": "8b7994883f3e",
-   "topic": "國際",
-   "title": "Serbia has changed; now democracy must take root",
-   "text": "“We need an independent judiciary, effective oversight bodies, genuinely free media, a parliament that holds the government accountable, and electoral institutions that guarantee fair competition.”",
-   "url": "https://globalvoices.org/2026/12/05/serbia-has-changed-now-democracy-must-take-root/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-12-05T08:16:47.000Z"
   },
   {
    "id": "a1bde53921bd",
@@ -356,74 +345,74 @@
  ],
  "links": [
   {
-   "title": "Anneal – Formal verification for Rust programs in Lean 4",
-   "url": "https://github.com/google/anneal",
-   "hn": "https://news.ycombinator.com/item?id=50818064",
-   "score": 373,
-   "comments": 114
+   "title": "The internet needs new locks. Don't let NSA pick them",
+   "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+   "hn": "https://news.ycombinator.com/item?id=50826306",
+   "score": 801,
+   "comments": 297
   },
   {
-   "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-   "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-   "hn": "https://news.ycombinator.com/item?id=50818663",
-   "score": 149,
-   "comments": 71
+   "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+   "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+   "hn": "https://news.ycombinator.com/item?id=50831882",
+   "score": 53,
+   "comments": 8
   },
   {
-   "title": "Nano Banana 3",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-   "hn": "https://news.ycombinator.com/item?id=50810966",
-   "score": 1099,
-   "comments": 513
+   "title": "Always the one reaching out? Good. Stay that way.",
+   "url": "https://soonly.com/always-the-one-reaching-out/",
+   "hn": "https://news.ycombinator.com/item?id=50832504",
+   "score": 14,
+   "comments": 0
   },
   {
-   "title": "The 10 Levels of Shader Math",
-   "url": "https://fragcoord.xyz/t/tf1bv2g5",
-   "hn": "https://news.ycombinator.com/item?id=50780575",
-   "score": 88,
-   "comments": 12
+   "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+   "hn": "https://news.ycombinator.com/item?id=50831338",
+   "score": 81,
+   "comments": 39
   },
   {
-   "title": "The Intel 8087 chip: logarithm algorithms",
-   "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-   "hn": "https://news.ycombinator.com/item?id=50819142",
-   "score": 70,
-   "comments": 13
+   "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+   "url": "https://olo-desktop.com/",
+   "hn": "https://news.ycombinator.com/item?id=50829167",
+   "score": 249,
+   "comments": 142
   },
   {
-   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-   "hn": "https://news.ycombinator.com/item?id=50809071",
-   "score": 898,
-   "comments": 585
+   "title": "After Oakland installed classroom air purifiers, kids missed less school",
+   "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+   "hn": "https://news.ycombinator.com/item?id=50828982",
+   "score": 414,
+   "comments": 222
   },
   {
-   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-   "hn": "https://news.ycombinator.com/item?id=50813672",
-   "score": 362,
-   "comments": 145
+   "title": "Theta – A foundation model trained on neural network weights directly",
+   "url": "https://weightspacelabs.ai/theta/",
+   "hn": "https://news.ycombinator.com/item?id=50823377",
+   "score": 496,
+   "comments": 167
   },
   {
-   "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-   "url": "https://twitter.com/paulmillr/status/2129049156719427881",
-   "hn": "https://news.ycombinator.com/item?id=50771154",
-   "score": 152,
-   "comments": 29
+   "title": ".NET Framework flaw lets unauthenticated attackers run code",
+   "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+   "hn": "https://news.ycombinator.com/item?id=50828804",
+   "score": 110,
+   "comments": 45
   },
   {
-   "title": "Confessions of a Good Samaritan Coder",
-   "url": "https://www.dgt.is/blog/2026-12-06-good-samaritan-coder/",
-   "hn": "https://news.ycombinator.com/item?id=50784426",
-   "score": 8,
-   "comments": 3
+   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+   "url": "https://github.com/facebookresearch/universal-brain",
+   "hn": "https://news.ycombinator.com/item?id=50832741",
+   "score": 5,
+   "comments": 0
   },
   {
-   "title": "Vega",
-   "url": "https://www.nianticspatial.com/blog/vega",
-   "hn": "https://news.ycombinator.com/item?id=50813095",
-   "score": 427,
-   "comments": 97
+   "title": "Anthropic announces Explore, a Claude artifacts app store",
+   "url": "https://claude.com/resources/articles/explore-artifacts",
+   "hn": "https://news.ycombinator.com/item?id=50829443",
+   "score": 66,
+   "comments": 40
   }
  ]
 }
