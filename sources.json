@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:59:04.795Z",
+ "updated": "2026-12-17T22:02:37.292Z",
  "items": [
   {
    "id": "cae0e9da5547",
@@ -10,7 +10,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-17T12:59:04.413Z"
+   "date": "2026-12-17T22:02:37.002Z"
   },
   {
    "id": "d23b3ab1b76f",
@@ -21,7 +21,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-17T12:59:04.413Z"
+   "date": "2026-12-17T22:02:37.002Z"
   },
   {
    "id": "29c4fc8979b9",
@@ -32,7 +32,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-17T12:59:04.413Z"
+   "date": "2026-12-17T22:02:37.002Z"
   },
   {
    "id": "8de7da9699e8",
@@ -43,18 +43,29 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-17T12:59:04.413Z"
+   "date": "2026-12-17T22:02:37.002Z"
   },
   {
-   "id": "25bf3541112c",
-   "topic": "國際",
-   "title": "At the crossroads of climate and politics: The Caribbean in 2026",
-   "text": "The Caribbean continues — like other small nations — to bear the brunt of both the climate crisis and wider political actions.",
-   "url": "https://globalvoices.org/2026/12/17/at-the-crossroads-of-climate-and-politics-the-caribbean-in-2026/",
-   "source": "Global Voices",
-   "lic": "CC BY",
+   "id": "c2ad49231e8f",
+   "topic": "科技",
+   "title": "Northern Coalsack Nebula",
+   "text": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation&#160;Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the right of",
+   "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
    "ok": true,
-   "date": "2026-12-17T06:36:42.000Z"
+   "date": "2026-12-17T17:13:58.000Z"
+  },
+  {
+   "id": "6647ef55655b",
+   "topic": "科技",
+   "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+   "text": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars.",
+   "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-17T16:52:46.000Z"
   },
   {
    "id": "a424d72a9e68",
@@ -101,17 +112,6 @@
    "date": "2026-12-16T21:08:26.000Z"
   },
   {
-   "id": "d676de39dff4",
-   "topic": "國際",
-   "title": "Hong Kong press freedom index hits record low among public, journalist group finds",
-   "text": "Journalists also reported higher degrees of self-censorship and difficulty in obtaining information.",
-   "url": "https://globalvoices.org/2026/12/16/hong-kong-press-freedom-index-hits-record-low-among-public-journalist-group-finds/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-12-16T20:11:50.000Z"
-  },
-  {
    "id": "70e35e507419",
    "topic": "科技",
    "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
@@ -132,94 +132,6 @@
    "lic": "NASA（多數內容無版權）",
    "ok": true,
    "date": "2026-12-16T16:45:01.000Z"
-  },
-  {
-   "id": "de49e2f61cc0",
-   "topic": "科技",
-   "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
-   "text": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec.",
-   "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-16T16:00:54.000Z"
-  },
-  {
-   "id": "8b93f40c120b",
-   "topic": "科技",
-   "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
-   "text": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build and maintain complex systems, component tubing, and metal piping",
-   "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-16T13:16:11.000Z"
-  },
-  {
-   "id": "667c75a1078b",
-   "topic": "國際",
-   "title": "Q&#038;A: Meet Juliana Kageni, Yaakunte Language Activist",
-   "text": "Juliana Kageni Loshiro, popularly known as the Bee Whisperer, is working to revitalise Yaakunte, the endangered language of Kenya's Yaaku community. Inspired by the knowledge passed down by her grandfather.",
-   "url": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-12-16T06:29:37.000Z"
-  },
-  {
-   "id": "a14a7a242d66",
-   "topic": "國際",
-   "title": "Building resilient digital communities: Angela Minayo on the fight for online freedom in Kenya",
-   "text": "From legal battles against restrictive cybercrime laws to disputes over content moderation, Kenya’s online activists are finding new ways to hold authorities accountable and protect digital participation.",
-   "url": "https://globalvoices.org/2026/12/15/building-resilient-digital-communities-angela-minayo-on-the-fight-for-online-freedom-in-kenya/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-12-15T20:48:47.000Z"
-  },
-  {
-   "id": "ee42300a1455",
-   "topic": "國際",
-   "title": "How Filipino internet users pushed back against the Discord platform ban",
-   "text": "\"This reactive approach must stop before it normalizes increasingly draconian restrictions on digital platforms.\"",
-   "url": "https://globalvoices.org/2026/12/15/how-filipino-internet-users-pushed-back-against-the-discord-platform-ban/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-12-15T08:27:37.000Z"
-  },
-  {
-   "id": "53d71b706ac8",
-   "topic": "國際",
-   "title": "How corporate control of seeds threatens farmers’ autonomy in Bolivia",
-   "text": "Highlighting the difficulties rural and Indigenous communities face in preserving their crops, researcher Georgina Catacora Vargas challenges the power of the seed industry and the promises of industrial agriculture.",
-   "url": "https://globalvoices.org/2026/12/14/how-corporate-control-of-seeds-threatens-farmers-autonomy-in-bolivia/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-12-14T06:00:48.000Z"
-  },
-  {
-   "id": "73a86f6ed871",
-   "topic": "國際",
-   "title": "How remembering Hong Kong’s deadly Tai Po fire became a ‘national security matter’",
-   "text": "From arrests to media censorship, HKFP looks back at moments that the narrative around Wang Fuk Court fire was contested and controlled by Hong Kong authorities over the past year.",
-   "url": "https://globalvoices.org/2026/12/13/how-remembering-hong-kongs-deadly-tai-po-fire-became-a-national-security-matter/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-12-13T00:00:00.000Z"
-  },
-  {
-   "id": "b900783c8232",
-   "topic": "國際",
-   "title": "Q&#038;A: Meet Kambai Akau, Tyap Language Activist",
-   "text": "Kambai A̱ka̱u is a minoritized language activist dedicated to the preservation, promotion, and intergenerational transmission of Tyap and other Nenzit (Platoid) languages in Nigeria’s Middle Belt.",
-   "url": "https://globalvoices.org/2026/12/12/qa-meet-kambai-akau-tyap-language-activist/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-12-12T01:37:10.000Z"
   },
   {
    "id": "a1bde53921bd",
@@ -345,74 +257,74 @@
  ],
  "links": [
   {
-   "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-   "url": "https://news.ycombinator.com/item?id=50927980",
-   "hn": "https://news.ycombinator.com/item?id=50927980",
-   "score": 1854,
-   "comments": 719
+   "title": "Mistral 5 Nano and Flash",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "hn": "https://news.ycombinator.com/item?id=50940325",
+   "score": 630,
+   "comments": 188
   },
   {
-   "title": "The end of Anna's Archive",
-   "url": "https://annas-archive.gl/",
-   "hn": "https://news.ycombinator.com/item?id=50924202",
-   "score": 3432,
-   "comments": 837
+   "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
+   "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+   "hn": "https://news.ycombinator.com/item?id=50942394",
+   "score": 112,
+   "comments": 22
   },
   {
-   "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-   "url": "https://news.ycombinator.com/item?id=50933107",
-   "hn": "https://news.ycombinator.com/item?id=50933107",
-   "score": 249,
-   "comments": 104
+   "title": "Bill C-22's passage is a generational mistake",
+   "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+   "hn": "https://news.ycombinator.com/item?id=50936183",
+   "score": 1085,
+   "comments": 292
   },
   {
-   "title": "Own Your Phone",
-   "url": "https://www.ownyourphone.org/",
-   "hn": "https://news.ycombinator.com/item?id=50925154",
-   "score": 1386,
-   "comments": 378
+   "title": "Google Search now forcing login after 30 results",
+   "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+   "hn": "https://news.ycombinator.com/item?id=50928360",
+   "score": 193,
+   "comments": 121
   },
   {
-   "title": "2027 is prime year",
-   "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
-   "hn": "https://news.ycombinator.com/item?id=50877720",
-   "score": 166,
-   "comments": 38
+   "title": "Goodbye Electron: Native desktop and web on Rune",
+   "url": "https://opencode.ai/changelog/v2.6.0",
+   "hn": "https://news.ycombinator.com/item?id=50936753",
+   "score": 715,
+   "comments": 401
   },
   {
-   "title": "Windscribe Is Leaving Canada",
-   "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-   "hn": "https://news.ycombinator.com/item?id=50926931",
-   "score": 547,
-   "comments": 116
+   "title": "AI companies said the quiet part out loud",
+   "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+   "hn": "https://news.ycombinator.com/item?id=50943084",
+   "score": 35,
+   "comments": 23
   },
   {
-   "title": "Linux privilege escalation on every kernel from v4.20",
-   "url": "https://seclists.org/oss-sec/2026/q4/1214",
-   "hn": "https://news.ycombinator.com/item?id=50928210",
-   "score": 493,
-   "comments": 193
+   "title": "Claude Conjectures",
+   "url": "https://www.anthropic.com/conjectures",
+   "hn": "https://news.ycombinator.com/item?id=50938868",
+   "score": 385,
+   "comments": 222
   },
   {
-   "title": "Typography of Neon Genesis Evangelion (2019)",
-   "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
-   "hn": "https://news.ycombinator.com/item?id=50866380",
-   "score": 118,
-   "comments": 18
+   "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+   "url": "https://www.workatastartup.com/jobs/131519",
+   "hn": "https://news.ycombinator.com/item?id=50942629",
+   "score": 1,
+   "comments": 0
   },
   {
-   "title": "FreeBSD 15.2",
-   "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
-   "hn": "https://news.ycombinator.com/item?id=50900902",
-   "score": 151,
-   "comments": 43
+   "title": "1Password autofill leaked name, email and partial card numbers",
+   "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+   "hn": "https://news.ycombinator.com/item?id=50939439",
+   "score": 195,
+   "comments": 100
   },
   {
-   "title": "Do you notice any change in the quality of software around you?",
-   "url": "https://news.ycombinator.com/item?id=50934336",
-   "hn": "https://news.ycombinator.com/item?id=50934336",
-   "score": 18,
-   "comments": 25
+   "title": "Sergey Brin's remaking of Google",
+   "url": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0",
+   "hn": "https://news.ycombinator.com/item?id=50933214",
+   "score": 103,
+   "comments": 51
   }
  ]
 }
