@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:01:46.303Z",
+ "updated": "2026-12-17T05:48:56.256Z",
  "items": [
   {
    "id": "cae0e9da5547",
@@ -10,7 +10,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-16T21:01:45.990Z"
+   "date": "2026-12-17T05:48:55.921Z"
   },
   {
    "id": "29c4fc8979b9",
@@ -21,7 +21,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-16T21:01:45.990Z"
+   "date": "2026-12-17T05:48:55.921Z"
   },
   {
    "id": "8de7da9699e8",
@@ -32,7 +32,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-16T21:01:45.990Z"
+   "date": "2026-12-17T05:48:55.921Z"
   },
   {
    "id": "a0e3acf200ed",
@@ -43,7 +43,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-16T21:01:45.990Z"
+   "date": "2026-12-17T05:48:55.921Z"
   },
   {
    "id": "8ee9c6e6abd5",
@@ -54,7 +54,29 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-16T21:01:45.990Z"
+   "date": "2026-12-17T05:48:55.921Z"
+  },
+  {
+   "id": "a0926a337270",
+   "topic": "科技",
+   "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+   "text": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. About one",
+   "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-16T23:03:19.000Z"
+  },
+  {
+   "id": "3eea6106caa9",
+   "topic": "科技",
+   "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+   "text": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries from dark energy to distant worlds. Checked out and ready: Roman has",
+   "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-16T21:08:26.000Z"
   },
   {
    "id": "d676de39dff4",
@@ -143,28 +165,6 @@
    "lic": "NASA（多數內容無版權）",
    "ok": true,
    "date": "2026-12-16T05:05:00.000Z"
-  },
-  {
-   "id": "b380fd94a446",
-   "topic": "科技",
-   "title": "Aqua Satellite Eyes Punjab Fires",
-   "text": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
-   "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-16T05:01:00.000Z"
-  },
-  {
-   "id": "54cc80fcf1b6",
-   "topic": "科技",
-   "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
-   "text": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration.&#160;&#160; The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who",
-   "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-16T00:30:35.000Z"
   },
   {
    "id": "a14a7a242d66",
@@ -356,74 +356,74 @@
  ],
  "links": [
   {
-   "title": "The End of Anna's Archive",
+   "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+   "url": "https://news.ycombinator.com/item?id=50927980",
+   "hn": "https://news.ycombinator.com/item?id=50927980",
+   "score": 951,
+   "comments": 387
+  },
+  {
+   "title": "The end of Anna's Archive",
    "url": "https://annas-archive.gl/",
    "hn": "https://news.ycombinator.com/item?id=50924202",
-   "score": 1060,
-   "comments": 249
+   "score": 2733,
+   "comments": 672
   },
   {
-   "title": "Own Your Phone Initiative",
+   "title": "Own Your Phone",
    "url": "https://www.ownyourphone.org/",
    "hn": "https://news.ycombinator.com/item?id=50925154",
-   "score": 109,
-   "comments": 22
+   "score": 913,
+   "comments": 264
   },
   {
-   "title": "Gemini Live 1 and Gemini Live Duplex 1",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "hn": "https://news.ycombinator.com/item?id=50925298",
-   "score": 68,
-   "comments": 12
+   "title": "Linux privilege escalation on every kernel from v4.20",
+   "url": "https://seclists.org/oss-sec/2026/q4/1214",
+   "hn": "https://news.ycombinator.com/item?id=50928210",
+   "score": 259,
+   "comments": 89
+  },
+  {
+   "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+   "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+   "hn": "https://news.ycombinator.com/item?id=50930674",
+   "score": 52,
+   "comments": 29
+  },
+  {
+   "title": "Windscribe Is Leaving Canada",
+   "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+   "hn": "https://news.ycombinator.com/item?id=50926931",
+   "score": 250,
+   "comments": 28
+  },
+  {
+   "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+   "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+   "hn": "https://news.ycombinator.com/item?id=50928992",
+   "score": 110,
+   "comments": 13
   },
   {
    "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
    "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
    "hn": "https://news.ycombinator.com/item?id=50924548",
-   "score": 119,
-   "comments": 29
+   "score": 394,
+   "comments": 114
   },
   {
-   "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-   "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-   "hn": "https://news.ycombinator.com/item?id=50923985",
-   "score": 103,
-   "comments": 25
+   "title": "Pixel Art for an Incompetent Artist",
+   "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
+   "hn": "https://news.ycombinator.com/item?id=50890124",
+   "score": 62,
+   "comments": 28
   },
   {
-   "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-   "hn": "https://news.ycombinator.com/item?id=50924467",
-   "score": 65,
-   "comments": 16
-  },
-  {
-   "title": "AI undermines decades of research on effective problem solving",
-   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-   "hn": "https://news.ycombinator.com/item?id=50921804",
-   "score": 222,
-   "comments": 95
-  },
-  {
-   "title": "Micron and Apple expand partnership with American-made memory",
-   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-   "hn": "https://news.ycombinator.com/item?id=50920167",
-   "score": 344,
-   "comments": 140
-  },
-  {
-   "title": "Opensky – Open-source alternative to OpenAI Skydive",
-   "url": "https://github.com/saadkamal/opensky",
-   "hn": "https://news.ycombinator.com/item?id=50920909",
-   "score": 318,
-   "comments": 92
-  },
-  {
-   "title": "Xorg-Server 26.1.0",
-   "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
-   "hn": "https://news.ycombinator.com/item?id=50925118",
-   "score": 31,
-   "comments": 2
+   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "url": "https://wisdomtable.ai/",
+   "hn": "https://news.ycombinator.com/item?id=50927560",
+   "score": 216,
+   "comments": 45
   }
  ]
 }
