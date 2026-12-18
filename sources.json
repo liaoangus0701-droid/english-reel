@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:18:35.323Z",
+ "updated": "2026-12-18T12:41:33.440Z",
  "items": [
   {
    "id": "cae0e9da5547",
@@ -10,7 +10,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-18T05:18:34.868Z"
+   "date": "2026-12-18T12:41:33.117Z"
   },
   {
    "id": "d23b3ab1b76f",
@@ -21,18 +21,18 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-18T05:18:34.868Z"
+   "date": "2026-12-18T12:41:33.117Z"
   },
   {
    "id": "29c4fc8979b9",
    "topic": "國際",
    "title": "Explosions at an explosives manufacturing plant in Barič , Serbia, kill at least 14 people and injure more than 1,700 ot",
-   "text": "Explosions at an explosives manufacturing plant in Barič , Serbia, kill at least 14 people and injure more than 1,700 others. On 12 December 2026, major explosions occurred at the Prva Iskra explosives manufacturing plant in Barič, part of suburban Belgrade, Serbia. The plant mainly recycled high explosive material removed from old munitions. The explosions destroyed the plant and caused significant damage to residential buildings in the area. At least 14 people were killed, and at least 1,772 people were treated for injuries associated with the explosions. The cause is not yet known, and whether it was caused intentionally or by accident is being investigated. Barič is a settlement in the municipality of Obrenovac in Belgrade, Serbia. It lies on the Sava and had 6,610 inhabitants at the 2022 census. The Prva Iskra explosives factory was founded in Barič in 1938, and a colony for its workers was built after World War II. On 12 December 2026, a series of explosions at the factory killed at least 14 people. The authorities ordered the evacuation of the settlement.",
+   "text": "Explosions at an explosives manufacturing plant in Barič , Serbia, kill at least 14 people and injure more than 1,700 others. On 12 December 2026, major explosions occurred at the Prva Iskra explosives manufacturing plant in Barič, part of suburban Belgrade, Serbia. The plant mainly recycled high explosive material removed from old munitions. The explosions destroyed the plant and caused significant damage to residential buildings in the area. 14 people were killed, and 1,772 people were treated for injuries associated with the explosions. The cause is not yet known, and whether it was caused intentionally or by accident is being investigated. Barič is a settlement in the municipality of Obrenovac in Belgrade, Serbia. It lies on the Sava and had 6,610 inhabitants at the 2022 census. The Prva Iskra explosives factory was founded in Barič in 1938, and a colony for its workers was built after World War II. On 12 December 2026, a series of explosions at the factory killed at least 14 people. The authorities ordered the evacuation of the settlement.",
    "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions",
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-18T05:18:34.868Z"
+   "date": "2026-12-18T12:41:33.117Z"
   },
   {
    "id": "8de7da9699e8",
@@ -43,7 +43,51 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-18T05:18:34.868Z"
+   "date": "2026-12-18T12:41:33.117Z"
+  },
+  {
+   "id": "7ac3820801da",
+   "topic": "科技",
+   "title": "Perseverance Update: The Martian Graffiti Artist",
+   "text": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect rock core samples for potential future return to Earth. The rocks of the crater interior",
+   "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-18T06:12:30.000Z"
+  },
+  {
+   "id": "4923cc6fa925",
+   "topic": "國際",
+   "title": "Digital repression in Latin America: ‘You don’t need to arrest everyone to make a whole community afraid to speak’",
+   "text": "How do authoritarian governments manufacture online support and silence dissent? Mariví Marín explores digital propaganda, cross-border coordination and the fight to protect online communities in Latin America.",
+   "url": "https://globalvoices.org/2026/12/18/digital-repression-in-latin-america-you-dont-need-to-arrest-everyone-to-make-a-whole-community-afraid-to-speak/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-18T06:00:54.000Z"
+  },
+  {
+   "id": "3c8f20c79299",
+   "topic": "科技",
+   "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+   "text": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Candidate GRB Lens",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-18T05:05:00.000Z"
+  },
+  {
+   "id": "16e190267dbc",
+   "topic": "科技",
+   "title": "A Gold View of the Blue Planet",
+   "text": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-18T05:01:00.000Z"
   },
   {
    "id": "196fbe7aa7a3",
@@ -123,39 +167,6 @@
    "date": "2026-12-17T05:05:00.000Z"
   },
   {
-   "id": "f6bcb487265c",
-   "topic": "科技",
-   "title": "Terra’s Parting Shot",
-   "text": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
-   "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-17T05:00:00.000Z"
-  },
-  {
-   "id": "a0926a337270",
-   "topic": "科技",
-   "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-   "text": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. About one",
-   "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-16T23:03:19.000Z"
-  },
-  {
-   "id": "3eea6106caa9",
-   "topic": "科技",
-   "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-   "text": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries from dark energy to distant worlds. Checked out and ready: Roman has",
-   "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-16T21:08:26.000Z"
-  },
-  {
    "id": "d676de39dff4",
    "topic": "國際",
    "title": "Hong Kong press freedom index hits record low among public, journalist group finds",
@@ -209,17 +220,6 @@
    "lic": "CC BY",
    "ok": true,
    "date": "2026-12-14T06:00:48.000Z"
-  },
-  {
-   "id": "73a86f6ed871",
-   "topic": "國際",
-   "title": "How remembering Hong Kong’s deadly Tai Po fire became a ‘national security matter’",
-   "text": "From arrests to media censorship, HKFP looks back at moments that the narrative around Wang Fuk Court fire was contested and controlled by Hong Kong authorities over the past year.",
-   "url": "https://globalvoices.org/2026/12/13/how-remembering-hong-kongs-deadly-tai-po-fire-became-a-national-security-matter/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-12-13T00:00:00.000Z"
   },
   {
    "id": "a1bde53921bd",
@@ -330,89 +330,78 @@
    "lic": "CC BY-SA 4.0",
    "ok": true,
    "date": null
-  },
-  {
-   "id": "7f90501eeffb",
-   "topic": "科技人物",
-   "title": "Satya Nadella - profile",
-   "text": "Satya Narayana Nadella (born 19 August 1967) is an Indian-American business executive. He is the chairman and chief executive officer (CEO) of Microsoft, succeeding Steve Ballmer in 2014 as CEO and John W. Thompson in 2021 as chairman. Before becoming CEO, he was the executive vice president of Microsoft's cloud and enterprise group, responsible for building and running the company's computing platforms.",
-   "url": "https://en.wikipedia.org/wiki/Satya_Nadella",
-   "source": "Wikipedia",
-   "lic": "CC BY-SA 4.0",
-   "ok": true,
-   "date": null
   }
  ],
  "links": [
   {
+   "title": "IP address retention by ISPs approved in Germany",
+   "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+   "hn": "https://news.ycombinator.com/item?id=50950000",
+   "score": 136,
+   "comments": 79
+  },
+  {
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "hn": "https://news.ycombinator.com/item?id=50948647",
+   "score": 149,
+   "comments": 51
+  },
+  {
+   "title": "The Hacker News community in your city",
+   "url": "https://meet.hn",
+   "hn": "https://news.ycombinator.com/item?id=50947153",
+   "score": 516,
+   "comments": 183
+  },
+  {
+   "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+   "url": "https://github.com/jonathanmuller/NoModem",
+   "hn": "https://news.ycombinator.com/item?id=50947421",
+   "score": 339,
+   "comments": 89
+  },
+  {
    "title": "Mistral 5 Nano and Flash",
    "url": "https://mistral.ai/news/mistral-5/",
    "hn": "https://news.ycombinator.com/item?id=50940325",
-   "score": 1136,
-   "comments": 312
+   "score": 1455,
+   "comments": 356
   },
   {
    "title": "Bill C-22's passage is a generational mistake",
    "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
    "hn": "https://news.ycombinator.com/item?id=50936183",
-   "score": 1382,
-   "comments": 384
+   "score": 1538,
+   "comments": 425
+  },
+  {
+   "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+   "url": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
+   "hn": "https://news.ycombinator.com/item?id=50950255",
+   "score": 1,
+   "comments": 0
+  },
+  {
+   "title": "Show HN: Everything Is Shit Now",
+   "url": "https://enshittification.peng.ly/",
+   "hn": "https://news.ycombinator.com/item?id=50950460",
+   "score": 8,
+   "comments": 2
+  },
+  {
+   "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+   "url": "https://github.com/web-casa/divemakeup",
+   "hn": "https://news.ycombinator.com/item?id=50947359",
+   "score": 157,
+   "comments": 75
   },
   {
    "title": "Gmail \"Send as\" for third-party accounts is staying",
    "url": "https://support.google.com/mail/answer/17101213?hl=en",
    "hn": "https://news.ycombinator.com/item?id=50931799",
-   "score": 166,
-   "comments": 77
-  },
-  {
-   "title": "Keycloak authentication bypass/account takeover vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-   "hn": "https://news.ycombinator.com/item?id=50942394",
-   "score": 320,
-   "comments": 95
-  },
-  {
-   "title": "Goodbye Electron: Native desktop and web on Rune",
-   "url": "https://opencode.ai/changelog/v2.6.0",
-   "hn": "https://news.ycombinator.com/item?id=50936753",
-   "score": 869,
-   "comments": 501
-  },
-  {
-   "title": "Internet Friends",
-   "url": "https://xkcd.com/3338/",
-   "hn": "https://news.ycombinator.com/item?id=50924121",
-   "score": 2300,
-   "comments": 459
-  },
-  {
-   "title": "Mathocalypse Tracker",
-   "url": "https://defensesindepth.bio/mathocalypse-tracker/",
-   "hn": "https://news.ycombinator.com/item?id=50945279",
-   "score": 103,
-   "comments": 83
-  },
-  {
-   "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-   "url": "https://arxiv.org/abs/2612.26424",
-   "hn": "https://news.ycombinator.com/item?id=50946331",
-   "score": 30,
-   "comments": 4
-  },
-  {
-   "title": "1Password autofill leaked name, email and partial card numbers",
-   "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-   "hn": "https://news.ycombinator.com/item?id=50939439",
-   "score": 394,
-   "comments": 190
-  },
-  {
-   "title": "Magnolia, a free post-quantum CA operated in Europe",
-   "url": "https://blog.magnolia-ca.eu/hello/",
-   "hn": "https://news.ycombinator.com/item?id=50942178",
-   "score": 223,
-   "comments": 33
+   "score": 354,
+   "comments": 146
   }
  ]
 }
