@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:02:37.292Z",
+ "updated": "2026-12-18T05:18:35.323Z",
  "items": [
   {
    "id": "cae0e9da5547",
@@ -10,7 +10,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-17T22:02:37.002Z"
+   "date": "2026-12-18T05:18:34.868Z"
   },
   {
    "id": "d23b3ab1b76f",
@@ -21,7 +21,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-17T22:02:37.002Z"
+   "date": "2026-12-18T05:18:34.868Z"
   },
   {
    "id": "29c4fc8979b9",
@@ -32,18 +32,51 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-17T22:02:37.002Z"
+   "date": "2026-12-18T05:18:34.868Z"
   },
   {
    "id": "8de7da9699e8",
    "topic": "國際",
    "title": "The National Assembly of South Korea votes to impeach Chief Justice of the Supreme Court Cho Hee-dae for his conduct dur",
-   "text": "The National Assembly of South Korea votes to impeach Chief Justice of the Supreme Court Cho Hee-dae for his conduct during the 2024 South Korean martial law crisis . Cho Hee-dae is a South Korean judge who has served as the 17th Chief Justice of the Supreme Court of Korea since his appointment by President Yoon Suk Yeol in December 2023. He was responsible for reading the controversial verdict that overturned the acquittal of Lee Jae-myung regarding his violation of the Public Official Election Act on 1 May 2025. The National Assembly of the Republic of Korea is the unicameral national legislature of South Korea. Elections to the National Assembly are held every four years. The latest legislative elections were held on 10 April 2024. The 22nd National Assembly began its four-year term on 30 May 2024. Its first plenary session was held on 5 June 2024. The current Speaker was elected 5 June 2026. Unlike many parliamentary systems, the Assembly may not be dissolved at an earlier date. The National Assembly has 300 seats, with 254 constituency seats and 46 proportional representation seats; PR seats are assigned an additional member system de jure but parallel voting de facto because the usage of decoy lists by the Democratic and People Power Parties is prevalent.",
+   "text": "The National Assembly of South Korea votes to impeach Chief Justice of the Supreme Court Cho Hee-dae for his conduct during the 2024 martial law crisis . Cho Hee-dae is a South Korean judge who has served as the 17th Chief Justice of the Supreme Court of Korea since his appointment by President Yoon Suk Yeol in December 2023. He was responsible for reading the controversial verdict that overturned the acquittal of Lee Jae-myung regarding his violation of the Public Official Election Act on 1 May 2025. The National Assembly of the Republic of Korea is the unicameral national legislature of South Korea. Elections to the National Assembly are held every four years. The latest legislative elections were held on 10 April 2024. The 22nd National Assembly began its four-year term on 30 May 2024. Its first plenary session was held on 5 June 2024. The current Speaker was elected 5 June 2026. Unlike many parliamentary systems, the Assembly may not be dissolved at an earlier date. The National Assembly has 300 seats, with 254 constituency seats and 46 proportional representation seats; PR seats are assigned an additional member system de jure but parallel voting de facto because the usage of decoy lists by the Democratic and People Power Parties is prevalent.",
    "url": "https://en.wikipedia.org/wiki/Cho_Hee-dae",
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-17T22:02:37.002Z"
+   "date": "2026-12-18T05:18:34.868Z"
+  },
+  {
+   "id": "196fbe7aa7a3",
+   "topic": "科技",
+   "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+   "text": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost,",
+   "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-17T23:11:51.000Z"
+  },
+  {
+   "id": "a24f077cf66c",
+   "topic": "科技",
+   "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+   "text": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been much more",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-17T22:05:52.000Z"
+  },
+  {
+   "id": "3b008ec6e7d0",
+   "topic": "國際",
+   "title": "The critical work of maintaining our justice systems",
+   "text": "To work toward a just world, we need to recognize justice as a critical element in our societies. We hope this spotlight helps that to happen.",
+   "url": "https://globalvoices.org/2026/12/17/the-critical-work-of-maintaining-our-justice-systems/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-17T18:40:00.000Z"
   },
   {
    "id": "c2ad49231e8f",
@@ -66,6 +99,17 @@
    "lic": "NASA（多數內容無版權）",
    "ok": true,
    "date": "2026-12-17T16:52:46.000Z"
+  },
+  {
+   "id": "25bf3541112c",
+   "topic": "國際",
+   "title": "At the crossroads of climate and politics: The Caribbean in 2026",
+   "text": "The Caribbean continues — like other small nations — to bear the brunt of both the climate crisis and wider political actions.",
+   "url": "https://globalvoices.org/2026/12/17/at-the-crossroads-of-climate-and-politics-the-caribbean-in-2026/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-17T06:36:42.000Z"
   },
   {
    "id": "a424d72a9e68",
@@ -112,26 +156,70 @@
    "date": "2026-12-16T21:08:26.000Z"
   },
   {
-   "id": "70e35e507419",
-   "topic": "科技",
-   "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-   "text": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems. To learn more about",
-   "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
+   "id": "d676de39dff4",
+   "topic": "國際",
+   "title": "Hong Kong press freedom index hits record low among public, journalist group finds",
+   "text": "Journalists also reported higher degrees of self-censorship and difficulty in obtaining information.",
+   "url": "https://globalvoices.org/2026/12/16/hong-kong-press-freedom-index-hits-record-low-among-public-journalist-group-finds/",
+   "source": "Global Voices",
+   "lic": "CC BY",
    "ok": true,
-   "date": "2026-12-16T18:53:01.000Z"
+   "date": "2026-12-16T20:11:50.000Z"
   },
   {
-   "id": "1d892bd33be8",
-   "topic": "科技",
-   "title": "OSIRIS-APEX Sees Earth from a Distance",
-   "text": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025,&#160;as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck in the foreground while providing a view",
-   "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
+   "id": "667c75a1078b",
+   "topic": "國際",
+   "title": "Q&#038;A: Meet Juliana Kageni, Yaakunte Language Activist",
+   "text": "Juliana Kageni Loshiro, popularly known as the Bee Whisperer, is working to revitalise Yaakunte, the endangered language of Kenya's Yaaku community. Inspired by the knowledge passed down by her grandfather.",
+   "url": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist/",
+   "source": "Global Voices",
+   "lic": "CC BY",
    "ok": true,
-   "date": "2026-12-16T16:45:01.000Z"
+   "date": "2026-12-16T06:29:37.000Z"
+  },
+  {
+   "id": "a14a7a242d66",
+   "topic": "國際",
+   "title": "Building resilient digital communities: Angela Minayo on the fight for online freedom in Kenya",
+   "text": "From legal battles against restrictive cybercrime laws to disputes over content moderation, Kenya’s online activists are finding new ways to hold authorities accountable and protect digital participation.",
+   "url": "https://globalvoices.org/2026/12/15/building-resilient-digital-communities-angela-minayo-on-the-fight-for-online-freedom-in-kenya/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-15T20:48:47.000Z"
+  },
+  {
+   "id": "ee42300a1455",
+   "topic": "國際",
+   "title": "How Filipino internet users pushed back against the Discord platform ban",
+   "text": "\"This reactive approach must stop before it normalizes increasingly draconian restrictions on digital platforms.\"",
+   "url": "https://globalvoices.org/2026/12/15/how-filipino-internet-users-pushed-back-against-the-discord-platform-ban/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-15T08:27:37.000Z"
+  },
+  {
+   "id": "53d71b706ac8",
+   "topic": "國際",
+   "title": "How corporate control of seeds threatens farmers’ autonomy in Bolivia",
+   "text": "Highlighting the difficulties rural and Indigenous communities face in preserving their crops, researcher Georgina Catacora Vargas challenges the power of the seed industry and the promises of industrial agriculture.",
+   "url": "https://globalvoices.org/2026/12/14/how-corporate-control-of-seeds-threatens-farmers-autonomy-in-bolivia/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-14T06:00:48.000Z"
+  },
+  {
+   "id": "73a86f6ed871",
+   "topic": "國際",
+   "title": "How remembering Hong Kong’s deadly Tai Po fire became a ‘national security matter’",
+   "text": "From arrests to media censorship, HKFP looks back at moments that the narrative around Wang Fuk Court fire was contested and controlled by Hong Kong authorities over the past year.",
+   "url": "https://globalvoices.org/2026/12/13/how-remembering-hong-kongs-deadly-tai-po-fire-became-a-national-security-matter/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-13T00:00:00.000Z"
   },
   {
    "id": "a1bde53921bd",
@@ -260,71 +348,71 @@
    "title": "Mistral 5 Nano and Flash",
    "url": "https://mistral.ai/news/mistral-5/",
    "hn": "https://news.ycombinator.com/item?id=50940325",
-   "score": 630,
-   "comments": 188
-  },
-  {
-   "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
-   "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-   "hn": "https://news.ycombinator.com/item?id=50942394",
-   "score": 112,
-   "comments": 22
+   "score": 1136,
+   "comments": 312
   },
   {
    "title": "Bill C-22's passage is a generational mistake",
    "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
    "hn": "https://news.ycombinator.com/item?id=50936183",
-   "score": 1085,
-   "comments": 292
+   "score": 1382,
+   "comments": 384
   },
   {
-   "title": "Google Search now forcing login after 30 results",
-   "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-   "hn": "https://news.ycombinator.com/item?id=50928360",
-   "score": 193,
-   "comments": 121
+   "title": "Gmail \"Send as\" for third-party accounts is staying",
+   "url": "https://support.google.com/mail/answer/17101213?hl=en",
+   "hn": "https://news.ycombinator.com/item?id=50931799",
+   "score": 166,
+   "comments": 77
+  },
+  {
+   "title": "Keycloak authentication bypass/account takeover vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+   "hn": "https://news.ycombinator.com/item?id=50942394",
+   "score": 320,
+   "comments": 95
   },
   {
    "title": "Goodbye Electron: Native desktop and web on Rune",
    "url": "https://opencode.ai/changelog/v2.6.0",
    "hn": "https://news.ycombinator.com/item?id=50936753",
-   "score": 715,
-   "comments": 401
+   "score": 869,
+   "comments": 501
   },
   {
-   "title": "AI companies said the quiet part out loud",
-   "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-   "hn": "https://news.ycombinator.com/item?id=50943084",
-   "score": 35,
-   "comments": 23
+   "title": "Internet Friends",
+   "url": "https://xkcd.com/3338/",
+   "hn": "https://news.ycombinator.com/item?id=50924121",
+   "score": 2300,
+   "comments": 459
   },
   {
-   "title": "Claude Conjectures",
-   "url": "https://www.anthropic.com/conjectures",
-   "hn": "https://news.ycombinator.com/item?id=50938868",
-   "score": 385,
-   "comments": 222
+   "title": "Mathocalypse Tracker",
+   "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+   "hn": "https://news.ycombinator.com/item?id=50945279",
+   "score": 103,
+   "comments": 83
   },
   {
-   "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-   "url": "https://www.workatastartup.com/jobs/131519",
-   "hn": "https://news.ycombinator.com/item?id=50942629",
-   "score": 1,
-   "comments": 0
+   "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+   "url": "https://arxiv.org/abs/2612.26424",
+   "hn": "https://news.ycombinator.com/item?id=50946331",
+   "score": 30,
+   "comments": 4
   },
   {
    "title": "1Password autofill leaked name, email and partial card numbers",
    "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
    "hn": "https://news.ycombinator.com/item?id=50939439",
-   "score": 195,
-   "comments": 100
+   "score": 394,
+   "comments": 190
   },
   {
-   "title": "Sergey Brin's remaking of Google",
-   "url": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0",
-   "hn": "https://news.ycombinator.com/item?id=50933214",
-   "score": 103,
-   "comments": 51
+   "title": "Magnolia, a free post-quantum CA operated in Europe",
+   "url": "https://blog.magnolia-ca.eu/hello/",
+   "hn": "https://news.ycombinator.com/item?id=50942178",
+   "score": 223,
+   "comments": 33
   }
  ]
 }
