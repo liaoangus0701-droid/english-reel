@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:19:20.566Z",
+ "updated": "2026-12-20T21:34:32.360Z",
  "items": [
   {
    "id": "cae0e9da5547",
@@ -10,7 +10,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-20T17:19:20.277Z"
+   "date": "2026-12-20T21:34:32.124Z"
   },
   {
    "id": "d23b3ab1b76f",
@@ -21,18 +21,18 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-20T17:19:20.277Z"
+   "date": "2026-12-20T21:34:32.124Z"
   },
   {
    "id": "29c4fc8979b9",
    "topic": "國際",
    "title": "Explosions at an explosives manufacturing plant in Barič , Serbia, kill at least 14 people and injure more than 1,700 ot",
-   "text": "Explosions at an explosives manufacturing plant in Barič , Serbia, kill at least 14 people and injure more than 1,700 others. On 12 December 2026, major explosions occurred at the Prva Iskra explosives manufacturing plant in Barič, part of suburban Belgrade, Serbia. The plant mainly recycled high explosive material removed from old munitions. The explosions destroyed the plant and caused significant damage to nearby residential buildings. At least 16 people were killed, and 1,772 people were treated for injuries associated with the explosions. The cause is not yet known, however American intelligence reportedly suspects the GRU, Russia's military intelligence agency, to be behind the explosion and possibly sabotage attack. Barič is a settlement in the municipality of Obrenovac in Belgrade, Serbia. It lies on the Sava and had 6,610 inhabitants at the 2022 census. The Prva Iskra explosives factory was founded in Barič in 1938, and a colony for its workers was built after World War II. On 12 December 2026, a series of explosions at the factory killed at least 14 people. The authorities ordered the evacuation of the settlement.",
+   "text": "Explosions at an explosives manufacturing plant in Barič , Serbia, kill at least 14 people and injure more than 1,700 others. On 12 December 2026, major explosions occurred at the Prva Iskra explosives manufacturing plant in Barič, part of suburban Belgrade, Serbia. The plant mainly recycled high explosive material removed from old munitions. The explosions destroyed the plant and caused significant damage to nearby residential buildings. At least 16 people were killed, and 1,772 people were treated for injuries associated with the explosions. The cause is not yet known; however, American intelligence reportedly suspects the GRU—Russia's military intelligence agency—to be behind the explosions. Barič is a settlement in the municipality of Obrenovac in Belgrade, Serbia. It lies on the Sava and had 6,610 inhabitants at the 2022 census. The Prva Iskra explosives factory was founded in Barič in 1938, and a colony for its workers was built after World War II. On 12 December 2026, a series of explosions at the factory killed at least 14 people. The authorities ordered the evacuation of the settlement.",
    "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions",
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-20T17:19:20.277Z"
+   "date": "2026-12-20T21:34:32.124Z"
   },
   {
    "id": "8de7da9699e8",
@@ -43,7 +43,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-20T17:19:20.277Z"
+   "date": "2026-12-20T21:34:32.124Z"
   },
   {
    "id": "eea94a2c58bf",
@@ -345,74 +345,74 @@
  ],
  "links": [
   {
-   "title": "It's already too late",
-   "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-   "hn": "https://news.ycombinator.com/item?id=50978627",
-   "score": 121,
-   "comments": 47
+   "title": "3FS: High Performance Distributed Filesystem",
+   "url": "https://github.com/deepseek-ai/3fs",
+   "hn": "https://news.ycombinator.com/item?id=50979897",
+   "score": 184,
+   "comments": 41
   },
   {
-   "title": "Block Anthropic traffic from your websites",
-   "url": "https://github.com/LEXUGE/robotic",
-   "hn": "https://news.ycombinator.com/item?id=50976255",
-   "score": 979,
-   "comments": 411
+   "title": "Mistral 5 Architecture Notes",
+   "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+   "hn": "https://news.ycombinator.com/item?id=50952276",
+   "score": 235,
+   "comments": 26
+  },
+  {
+   "title": "Ask HN: What are your predictions for 2027?",
+   "url": "https://news.ycombinator.com/item?id=50977627",
+   "hn": "https://news.ycombinator.com/item?id=50977627",
+   "score": 224,
+   "comments": 513
+  },
+  {
+   "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "hn": "https://news.ycombinator.com/item?id=50980867",
+   "score": 76,
+   "comments": 20
+  },
+  {
+   "title": "A 17 year old macOS bug",
+   "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+   "hn": "https://news.ycombinator.com/item?id=50979750",
+   "score": 90,
+   "comments": 12
+  },
+  {
+   "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+   "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+   "hn": "https://news.ycombinator.com/item?id=50935846",
+   "score": 45,
+   "comments": 5
+  },
+  {
+   "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+   "url": "https://luxir.org/",
+   "hn": "https://news.ycombinator.com/item?id=50979538",
+   "score": 64,
+   "comments": 10
   },
   {
    "title": "Show HN: A web browser for going down rabbit holes",
    "url": "https://news.ycombinator.com/item?id=50975131",
    "hn": "https://news.ycombinator.com/item?id=50975131",
-   "score": 258,
-   "comments": 130
+   "score": 374,
+   "comments": 165
+  },
+  {
+   "title": "Lode Runner 2099 (now with online vs/coop play)",
+   "url": "https://loderunner2099.techpique.com",
+   "hn": "https://news.ycombinator.com/item?id=50979374",
+   "score": 37,
+   "comments": 11
   },
   {
    "title": "TypeScript's new Content Mapper API is a big deal",
    "url": "https://colinhacks.com/essays/typescript-content-mappers",
    "hn": "https://news.ycombinator.com/item?id=50974454",
-   "score": 403,
-   "comments": 106
-  },
-  {
-   "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-   "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-   "hn": "https://news.ycombinator.com/item?id=50977830",
-   "score": 20,
-   "comments": 1
-  },
-  {
-   "title": "Rome: Rise and Fall – A new C64 strategy game",
-   "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
-   "hn": "https://news.ycombinator.com/item?id=50937697",
-   "score": 101,
-   "comments": 20
-  },
-  {
-   "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
-   "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
-   "hn": "https://news.ycombinator.com/item?id=50965179",
-   "score": 64,
-   "comments": 8
-  },
-  {
-   "title": "We Still Need to Memorise",
-   "url": "https://www.dcaulfield.com/memorisation-chatgpt",
-   "hn": "https://news.ycombinator.com/item?id=50945257",
-   "score": 194,
-   "comments": 78
-  },
-  {
-   "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-   "url": "https://mightycamera.com/pro",
-   "hn": "https://news.ycombinator.com/item?id=50939404",
-   "score": 130,
-   "comments": 39
-  },
-  {
-   "title": "40C3 – Schedule Calendar",
-   "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-   "hn": "https://news.ycombinator.com/item?id=50975293",
-   "score": 133,
-   "comments": 14
+   "score": 496,
+   "comments": 123
   }
  ]
 }
