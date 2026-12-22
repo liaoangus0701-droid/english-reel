@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:57:24.679Z",
+ "updated": "2026-12-22T23:03:22.614Z",
  "items": [
   {
    "id": "84ab577aeccd",
@@ -10,7 +10,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-22T13:57:24.412Z"
+   "date": "2026-12-22T23:03:22.278Z"
   },
   {
    "id": "cae0e9da5547",
@@ -21,7 +21,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-22T13:57:24.412Z"
+   "date": "2026-12-22T23:03:22.278Z"
   },
   {
    "id": "d23b3ab1b76f",
@@ -32,7 +32,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-22T13:57:24.412Z"
+   "date": "2026-12-22T23:03:22.278Z"
   },
   {
    "id": "29c4fc8979b9",
@@ -43,7 +43,51 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-22T13:57:24.412Z"
+   "date": "2026-12-22T23:03:22.278Z"
+  },
+  {
+   "id": "892ee1f74838",
+   "topic": "科技",
+   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+   "text": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile",
+   "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-22T22:28:49.000Z"
+  },
+  {
+   "id": "7f39814c48d0",
+   "topic": "科技",
+   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+   "text": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first spacewalk is scheduled to begin at 7 a.m. EST on Thursday, Dec. 24, with coverage",
+   "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-22T21:57:06.000Z"
+  },
+  {
+   "id": "672bfcba4e54",
+   "topic": "科技",
+   "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+   "text": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space",
+   "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-22T20:29:55.000Z"
+  },
+  {
+   "id": "a63d4eb14520",
+   "topic": "科技",
+   "title": "Space Out in the Large Magellanic Cloud",
+   "text": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers.",
+   "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-22T15:57:10.000Z"
   },
   {
    "id": "be8e7f578ea3",
@@ -99,50 +143,6 @@
    "lic": "NASA（多數內容無版權）",
    "ok": true,
    "date": "2026-12-21T21:27:20.000Z"
-  },
-  {
-   "id": "717fa5069c5d",
-   "topic": "科技",
-   "title": "NASA Looks Ahead to Moon Base Mission Control",
-   "text": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
-   "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-21T21:05:16.000Z"
-  },
-  {
-   "id": "3139b81164b9",
-   "topic": "科技",
-   "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-   "text": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
-   "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-21T20:28:21.000Z"
-  },
-  {
-   "id": "7ecca652a1ae",
-   "topic": "科技",
-   "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
-   "text": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of all.",
-   "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-21T20:25:40.000Z"
-  },
-  {
-   "id": "9c60b82d8920",
-   "topic": "科技",
-   "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-   "text": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s",
-   "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-21T19:56:24.000Z"
   },
   {
    "id": "a416820ededa",
@@ -356,74 +356,74 @@
  ],
  "links": [
   {
-   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-   "hn": "https://news.ycombinator.com/item?id=51002442",
-   "score": 1044,
-   "comments": 279
+   "title": "Starship Caught",
+   "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+   "hn": "https://news.ycombinator.com/item?id=51012156",
+   "score": 731,
+   "comments": 400
   },
   {
-   "title": "Bosch launches official heat pump APIs for local and remote access",
-   "url": "https://developer.bosch-homecomfortgroup.com/",
-   "hn": "https://news.ycombinator.com/item?id=51005157",
-   "score": 100,
+   "title": "OpenRouter Introduces \"Verified ZDR\"",
+   "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+   "hn": "https://news.ycombinator.com/item?id=51012951",
+   "score": 245,
+   "comments": 83
+  },
+  {
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "hn": "https://news.ycombinator.com/item?id=51008586",
+   "score": 1175,
+   "comments": 238
+  },
+  {
+   "title": "Tell HN: Upvote interesting stories on /newest",
+   "url": "https://news.ycombinator.com/item?id=51008888",
+   "hn": "https://news.ycombinator.com/item?id=51008888",
+   "score": 281,
+   "comments": 35
+  },
+  {
+   "title": "New York governor vetoes threat to the open web",
+   "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+   "hn": "https://news.ycombinator.com/item?id=50998293",
+   "score": 198,
+   "comments": 38
+  },
+  {
+   "title": "I do not consent to be governed by AI corporations",
+   "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+   "hn": "https://news.ycombinator.com/item?id=51011848",
+   "score": 186,
+   "comments": 41
+  },
+  {
+   "title": "Google got Gemini back to the frontier",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "hn": "https://news.ycombinator.com/item?id=51012173",
+   "score": 148,
    "comments": 48
   },
   {
-   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-   "url": "https://news.ycombinator.com/item?id=51004044",
-   "hn": "https://news.ycombinator.com/item?id=51004044",
-   "score": 649,
-   "comments": 277
+   "title": "Linux on Apple Silicon M1-M6",
+   "url": "https://aurorasilicon.org/",
+   "hn": "https://news.ycombinator.com/item?id=51006486",
+   "score": 690,
+   "comments": 584
   },
   {
-   "title": "\"I can't give you that tokenizer\"",
-   "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-   "hn": "https://news.ycombinator.com/item?id=50999227",
-   "score": 2409,
-   "comments": 678
+   "title": "Blood – Programming Language",
+   "url": "https://github.com/anomalyco/blood",
+   "hn": "https://news.ycombinator.com/item?id=51013015",
+   "score": 219,
+   "comments": 99
   },
   {
-   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-   "hn": "https://news.ycombinator.com/item?id=51000839",
-   "score": 877,
-   "comments": 440
-  },
-  {
-   "title": "I'm canceling my Anthropic Max subscription",
-   "url": "https://news.ycombinator.com/item?id=51002983",
-   "hn": "https://news.ycombinator.com/item?id=51002983",
-   "score": 726,
-   "comments": 183
-  },
-  {
-   "title": "Ask HN: Where did you move to from Claude Code",
-   "url": "https://news.ycombinator.com/item?id=51002896",
-   "hn": "https://news.ycombinator.com/item?id=51002896",
-   "score": 652,
-   "comments": 302
-  },
-  {
-   "title": "Kimi K3.2 Flash",
-   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-   "hn": "https://news.ycombinator.com/item?id=51000756",
-   "score": 742,
-   "comments": 145
-  },
-  {
-   "title": "Opus 5.6 and Sonnet 5.6",
-   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-   "hn": "https://news.ycombinator.com/item?id=50995718",
-   "score": 1228,
-   "comments": 1310
-  },
-  {
-   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-   "hn": "https://news.ycombinator.com/item?id=50999634",
-   "score": 570,
-   "comments": 88
+   "title": "Anthropic's Crypto-Notes",
+   "url": "https://github.com/anthropics/crypto-notes",
+   "hn": "https://news.ycombinator.com/item?id=51012335",
+   "score": 114,
+   "comments": 44
   }
  ]
 }
