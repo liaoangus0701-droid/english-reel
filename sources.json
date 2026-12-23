@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-22T23:03:22.614Z",
+ "updated": "2026-12-23T05:57:58.132Z",
  "items": [
+  {
+   "id": "c78943951615",
+   "topic": "國際",
+   "title": "American actor and filmmaker Clint Eastwood dies at the age of 96 .",
+   "text": "American actor and filmmaker Clint Eastwood dies at the age of 96 . Clinton Eastwood Jr. was an American actor, filmmaker, and musician. After achieving success in the CBS western television series Rawhide, Eastwood rose to international fame with his role as the \"Man with No Name\" in Sergio Leone's Dollars Trilogy of spaghetti Westerns during the mid-1960s and as antihero cop Harry Callahan in the five Dirty Harry films throughout the 1970s and 1980s. These roles, among others, made Eastwood an enduring cultural icon of masculinity. Elected in 1986, Eastwood served for two years as the mayor of Carmel-by-the-Sea, California.",
+   "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+   "source": "Wikipedia In the news",
+   "lic": "CC BY-SA 4.0",
+   "ok": true,
+   "date": "2026-12-23T05:57:57.777Z"
+  },
   {
    "id": "84ab577aeccd",
    "topic": "國際",
@@ -10,7 +21,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-22T23:03:22.278Z"
+   "date": "2026-12-23T05:57:57.777Z"
   },
   {
    "id": "cae0e9da5547",
@@ -21,7 +32,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-22T23:03:22.278Z"
+   "date": "2026-12-23T05:57:57.777Z"
   },
   {
    "id": "d23b3ab1b76f",
@@ -32,18 +43,18 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-22T23:03:22.278Z"
+   "date": "2026-12-23T05:57:57.777Z"
   },
   {
-   "id": "29c4fc8979b9",
-   "topic": "國際",
-   "title": "Explosions at an explosives manufacturing plant in Barič , Serbia, kill at least 16 people and injure more than 1,700 ot",
-   "text": "Explosions at an explosives manufacturing plant in Barič , Serbia, kill at least 16 people and injure more than 1,700 others. On 12 December 2026, major explosions occurred at the Prva Iskra explosives manufacturing plant in Barič, part of suburban Belgrade, Serbia. The plant mainly recycled high explosive material removed from old munitions. The explosions destroyed the plant and caused significant damage to nearby residential buildings. 20 people were killed, and 1,772 people were treated for injuries associated with the explosions. Barič is a settlement in the municipality of Obrenovac in Belgrade, Serbia. It lies on the Sava and had 6,610 inhabitants at the 2022 census. The Prva Iskra explosives factory was founded in Barič in 1938, and a colony for its workers was built after World War II. On 12 December 2026, a series of explosions at the factory killed at least 17 people. The authorities ordered the evacuation of the settlement.",
-   "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions",
-   "source": "Wikipedia In the news",
-   "lic": "CC BY-SA 4.0",
+   "id": "8270e0a4d36f",
+   "topic": "科技",
+   "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+   "text": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
    "ok": true,
-   "date": "2026-12-22T23:03:22.278Z"
+   "date": "2026-12-23T05:05:00.000Z"
   },
   {
    "id": "892ee1f74838",
@@ -60,7 +71,7 @@
    "id": "7f39814c48d0",
    "topic": "科技",
    "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-   "text": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first spacewalk is scheduled to begin at 7 a.m. EST on Thursday, Dec. 24, with coverage",
+   "text": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown",
    "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
    "source": "NASA News Releases",
    "lic": "NASA（多數內容無版權）",
@@ -132,17 +143,6 @@
    "lic": "NASA（多數內容無版權）",
    "ok": true,
    "date": "2026-12-21T22:06:50.000Z"
-  },
-  {
-   "id": "902666763456",
-   "topic": "科技",
-   "title": "NASA &#8216;Moon Joy&#8217; Exhibit Shares Artemis II with Orlando Travelers",
-   "text": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut",
-   "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-21T21:27:20.000Z"
   },
   {
    "id": "a416820ededa",
@@ -302,7 +302,7 @@
    "id": "f5b3ff01ae76",
    "topic": "科技人物",
    "title": "Jensen Huang - profile",
-   "text": "Jen-Hsun \"Jensen\" Huang (born February 17, 1963) is a Taiwanese and American electrical engineer and business executive who is the co-founder, president, and chief executive officer (CEO) of Nvidia, one of the world's most valuable companies. As of 8 December 2026, Forbes estimates his net worth at US$113.8 billion, making him the 17th-wealthiest person in the world. Born in Taipei, Huang spent his childhood in Taiwan and Thailand before immigrating to the United States. After earning a master's degree from Stanford University, he launched Nvidia alongside Chris Malachowsky and Curtis Priem in 1993 after conceiving the idea at a Denny's restaurant in San Jose, California. Huang led the company out of near-bankruptcy during the 1990s and oversaw its expansion from graphics processing unit (GPU) development into high-performance computing and artificial intelligence (AI). Huang led Nvidia to explosive growth during the AI boom; in 2025, it became the first company to surpass US$5 trillion in market capitalization. He briefly resigned from the company in November 2026 after his extramarital affairs became public, one of which caused U.S. national security concerns over Chinese espionage, but was reinstated 11 days later. In 2021 and 2024, Time magazine included Huang in its list of the most influential people, and later named him one of the \"Architects of AI\", and also its 2025 Person of the Year. In 2025, he was awarded the Queen Elizabeth Prize for Engineering, and in 2026 the",
+   "text": "Jensen Huang Jen-hsun (born February 17, 1963) is a Taiwanese and American electrical engineer and business executive who is the co-founder, president, and chief executive officer (CEO) of Nvidia, one of the world's most valuable companies. As of 8 December 2026, Forbes estimates his net worth at US$113.8 billion, making him the 17th-wealthiest person in the world. Born in Taipei, Huang spent his childhood in Taiwan and Thailand before immigrating to the United States. After earning a master's degree from Stanford University, he launched Nvidia alongside Chris Malachowsky and Curtis Priem in 1993 after conceiving the idea at a Denny's restaurant in San Jose, California. Huang led the company out of near-bankruptcy during the 1990s and oversaw its expansion from graphics processing unit (GPU) development into high-performance computing and artificial intelligence (AI). Huang led Nvidia to explosive growth during the AI boom; in 2025, it became the first company to surpass US$5 trillion in market capitalization. He briefly resigned from the company in November 2026 after his extramarital affairs became public, one of which caused U.S. national security concerns over Chinese espionage, but was reinstated 11 days later. In 2021 and 2024, Time magazine included Huang in its list of the most influential people, and later named him one of the \"Architects of AI\", and also its 2025 Person of the Year. In 2025, he was awarded the Queen Elizabeth Prize for Engineering, and in 2026 the I",
    "url": "https://en.wikipedia.org/wiki/Jensen_Huang",
    "source": "Wikipedia",
    "lic": "CC BY-SA 4.0",
@@ -359,71 +359,71 @@
    "title": "Starship Caught",
    "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
    "hn": "https://news.ycombinator.com/item?id=51012156",
-   "score": 731,
-   "comments": 400
+   "score": 1302,
+   "comments": 698
   },
   {
-   "title": "OpenRouter Introduces \"Verified ZDR\"",
-   "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-   "hn": "https://news.ycombinator.com/item?id=51012951",
-   "score": 245,
-   "comments": 83
-  },
-  {
-   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-   "url": "https://mistral.ai/news/mistral-discovery/",
-   "hn": "https://news.ycombinator.com/item?id=51008586",
-   "score": 1175,
-   "comments": 238
+   "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+   "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+   "hn": "https://news.ycombinator.com/item?id=51018472",
+   "score": 36,
+   "comments": 1
   },
   {
    "title": "Tell HN: Upvote interesting stories on /newest",
    "url": "https://news.ycombinator.com/item?id=51008888",
    "hn": "https://news.ycombinator.com/item?id=51008888",
-   "score": 281,
-   "comments": 35
+   "score": 677,
+   "comments": 78
+  },
+  {
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "hn": "https://news.ycombinator.com/item?id=51008586",
+   "score": 1416,
+   "comments": 275
+  },
+  {
+   "title": "OpenRouter Introduces \"Verified ZDR\"",
+   "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+   "hn": "https://news.ycombinator.com/item?id=51012951",
+   "score": 422,
+   "comments": 190
+  },
+  {
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+   "url": "https://news.ycombinator.com/item?id=51016411",
+   "hn": "https://news.ycombinator.com/item?id=51016411",
+   "score": 333,
+   "comments": 31
+  },
+  {
+   "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+   "url": "https://mistral.ai/pricing/",
+   "hn": "https://news.ycombinator.com/item?id=51014479",
+   "score": 232,
+   "comments": 52
   },
   {
    "title": "New York governor vetoes threat to the open web",
    "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
    "hn": "https://news.ycombinator.com/item?id=50998293",
-   "score": 198,
-   "comments": 38
-  },
-  {
-   "title": "I do not consent to be governed by AI corporations",
-   "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-   "hn": "https://news.ycombinator.com/item?id=51011848",
-   "score": 186,
-   "comments": 41
-  },
-  {
-   "title": "Google got Gemini back to the frontier",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-   "hn": "https://news.ycombinator.com/item?id=51012173",
-   "score": 148,
-   "comments": 48
-  },
-  {
-   "title": "Linux on Apple Silicon M1-M6",
-   "url": "https://aurorasilicon.org/",
-   "hn": "https://news.ycombinator.com/item?id=51006486",
-   "score": 690,
-   "comments": 584
-  },
-  {
-   "title": "Blood – Programming Language",
-   "url": "https://github.com/anomalyco/blood",
-   "hn": "https://news.ycombinator.com/item?id=51013015",
-   "score": 219,
+   "score": 388,
    "comments": 99
   },
   {
-   "title": "Anthropic's Crypto-Notes",
-   "url": "https://github.com/anthropics/crypto-notes",
-   "hn": "https://news.ycombinator.com/item?id=51012335",
-   "score": 114,
-   "comments": 44
+   "title": "We're probably looking at the end of running \"stable versions\"",
+   "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
+   "hn": "https://news.ycombinator.com/item?id=50984879",
+   "score": 34,
+   "comments": 7
+  },
+  {
+   "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+   "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+   "hn": "https://news.ycombinator.com/item?id=51018481",
+   "score": 22,
+   "comments": 4
   }
  ]
 }
