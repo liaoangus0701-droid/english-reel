@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:59:59.431Z",
+ "updated": "2026-12-24T13:49:40.537Z",
  "items": [
   {
    "id": "c78943951615",
@@ -10,18 +10,18 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-24T05:59:59.145Z"
+   "date": "2026-12-24T13:49:40.290Z"
   },
   {
    "id": "84ab577aeccd",
    "topic": "國際",
    "title": "A coal mine explosion in West Bengal , India, leaves at least 50 people dead.",
-   "text": "A coal mine explosion in West Bengal , India, leaves at least 50 people dead. At around 19:30 IST on 13 December 2026, an explosion occurred at the Chinakuri Number 3 Colliery in Kulti, owned by Eastern Coalfields Limited near Asansol in West Bengal, India. The explosion killed at least 50 workers and left at least 21 others missing. West Bengal, also known as Paschimbanga, is a state in the eastern part of India. It is situated along the Bay of Bengal. In 2011, its population was around 91 million in an area of 88,752 km2 (34,267 sq mi), while the population estimate as of 2026 is 100.6 million. West Bengal is the fourth-most populous and thirteenth-largest state by area in India, as well as the eighth-most populous country subdivision of the world. As a part of the Bengal region of the Indian subcontinent, it borders Bangladesh in the east, and Nepal and Bhutan in the north. It also borders the Indian states of Jharkhand, Odisha, Bihar, Sikkim and Assam. The state capital is Kolkata, the third-largest metropolis, and seventh largest city by population in India. West Bengal includes the Darjeeling Himalayan hill region, the Ganges delta, the Rarh region, the coastal Sundarbans and the Bay of Bengal. The state's main ethnic group are the Bengalis.",
+   "text": "A coal mine explosion in West Bengal , India, leaves at least 50 people dead. At around 19:30 IST on 13 December 2026, an explosion occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India. The mine was owned by Eastern Coalfields Limited (ECL), a subsidiary of state-owned Coal India Ltd., and operated by a private company, Innovative Mining Projects Private Limited (IMPPL). The explosion killed at least 50 workers and left at least 21 others missing. A methane gas leak is suspected to have caused the explosion. Officials of the mine operator were arrested, and two staff members of Eastern Coalfields Limited have been suspended. West Bengal, also known as Paschimbanga, is a state in the eastern part of India. It is situated along the Bay of Bengal. In 2011, its population was around 91 million in an area of 88,752 km2 (34,267 sq mi), while the population estimate as of 2026 is 100.6 million. West Bengal is the fourth-most populous and thirteenth-largest state by area in India, as well as the eighth-most populous country subdivision of the world. As a part of the Bengal region of the Indian subcontinent, it borders Bangladesh in the east, and Nepal and Bhutan in the north. It also borders the Indian states of Jharkhand, Odisha, Bihar, Sikkim and Assam. The state capital is Kolkata, the third-largest metropolis, and seventh largest city by population in India. West Bengal includes the Darjeeling Himalayan hill region, the Ganges delta, the Rarh r",
    "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster",
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-24T05:59:59.145Z"
+   "date": "2026-12-24T13:49:40.290Z"
   },
   {
    "id": "cae0e9da5547",
@@ -32,7 +32,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-24T05:59:59.145Z"
+   "date": "2026-12-24T13:49:40.290Z"
   },
   {
    "id": "d23b3ab1b76f",
@@ -43,7 +43,18 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-24T05:59:59.145Z"
+   "date": "2026-12-24T13:49:40.290Z"
+  },
+  {
+   "id": "678f81bc44e4",
+   "topic": "科技",
+   "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+   "text": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-24T10:00:00.000Z"
   },
   {
    "id": "6d938dfcbf34",
@@ -143,17 +154,6 @@
    "lic": "NASA（多數內容無版權）",
    "ok": true,
    "date": "2026-12-22T22:28:49.000Z"
-  },
-  {
-   "id": "7f39814c48d0",
-   "topic": "科技",
-   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-   "text": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown",
-   "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-22T21:57:06.000Z"
   },
   {
    "id": "be8e7f578ea3",
@@ -356,74 +356,74 @@
  ],
  "links": [
   {
-   "title": "A sonnet for another machine",
-   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-   "hn": "https://news.ycombinator.com/item?id=51032133",
-   "score": 286,
-   "comments": 281
+   "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+   "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+   "hn": "https://news.ycombinator.com/item?id=51036197",
+   "score": 425,
+   "comments": 175
   },
   {
-   "title": "We are entering the software singularity",
-   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-   "hn": "https://news.ycombinator.com/item?id=50999769",
-   "score": 572,
-   "comments": 847
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "hn": "https://news.ycombinator.com/item?id=51036170",
+   "score": 303,
+   "comments": 193
+  },
+  {
+   "title": "Meta Glasses Banned in the Netherlands",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+   "hn": "https://news.ycombinator.com/item?id=51036267",
+   "score": 271,
+   "comments": 44
+  },
+  {
+   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+   "url": "https://www.fermionresearch.com/research/neutrino-2/",
+   "hn": "https://news.ycombinator.com/item?id=51033885",
+   "score": 485,
+   "comments": 225
+  },
+  {
+   "title": "Samsung moves SmartThings API access behind paywall",
+   "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+   "hn": "https://news.ycombinator.com/item?id=51034783",
+   "score": 128,
+   "comments": 42
+  },
+  {
+   "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+   "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+   "hn": "https://news.ycombinator.com/item?id=51035653",
+   "score": 75,
+   "comments": 38
   },
   {
    "title": "Shellvetica",
    "url": "https://eieio.games/shellvetica/",
    "hn": "https://news.ycombinator.com/item?id=51025885",
-   "score": 1007,
-   "comments": 140
+   "score": 1193,
+   "comments": 157
   },
   {
-   "title": "The PalmPilot was a software wonderland–no app store required",
-   "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
-   "hn": "https://news.ycombinator.com/item?id=51010247",
-   "score": 80,
-   "comments": 45
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+   "hn": "https://news.ycombinator.com/item?id=51036098",
+   "score": 161,
+   "comments": 77
   },
   {
-   "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-   "url": "https://devin.ai/blog/neon-vs-opus",
-   "hn": "https://news.ycombinator.com/item?id=51030851",
-   "score": 222,
-   "comments": 75
+   "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+   "url": "https://mackgrenfell.com/berlin-wall",
+   "hn": "https://news.ycombinator.com/item?id=51035998",
+   "score": 66,
+   "comments": 38
   },
   {
-   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-   "hn": "https://news.ycombinator.com/item?id=51030873",
-   "score": 357,
-   "comments": 194
-  },
-  {
-   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-   "hn": "https://news.ycombinator.com/item?id=51026332",
-   "score": 394,
-   "comments": 183
-  },
-  {
-   "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-   "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-   "hn": "https://news.ycombinator.com/item?id=51029028",
-   "score": 171,
-   "comments": 97
-  },
-  {
-   "title": "ChromaType: Syntax Highlighting Baked into the Font",
-   "url": "https://paulirish.github.io/chromatype/",
-   "hn": "https://news.ycombinator.com/item?id=51016384",
-   "score": 15,
-   "comments": 2
-  },
-  {
-   "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-   "url": "https://news.ycombinator.com/item?id=51031812",
-   "hn": "https://news.ycombinator.com/item?id=51031812",
-   "score": 90,
-   "comments": 30
+   "title": "Sale of Meta glasses banned in the Netherlands",
+   "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+   "hn": "https://news.ycombinator.com/item?id=51036136",
+   "score": 51,
+   "comments": 8
   }
  ]
 }
