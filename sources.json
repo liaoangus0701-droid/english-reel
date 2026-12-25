@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:57:08.442Z",
+ "updated": "2026-12-25T13:43:06.061Z",
  "items": [
   {
    "id": "c78943951615",
@@ -10,7 +10,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-25T05:57:08.186Z"
+   "date": "2026-12-25T13:43:05.803Z"
   },
   {
    "id": "84ab577aeccd",
@@ -21,7 +21,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-25T05:57:08.186Z"
+   "date": "2026-12-25T13:43:05.803Z"
   },
   {
    "id": "cae0e9da5547",
@@ -32,7 +32,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-25T05:57:08.186Z"
+   "date": "2026-12-25T13:43:05.803Z"
   },
   {
    "id": "d23b3ab1b76f",
@@ -43,7 +43,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-25T05:57:08.186Z"
+   "date": "2026-12-25T13:43:05.803Z"
   },
   {
    "id": "29c4fc8979b9",
@@ -54,7 +54,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-25T05:57:08.186Z"
+   "date": "2026-12-25T13:43:05.803Z"
   },
   {
    "id": "c10c02235771",
@@ -66,6 +66,17 @@
    "lic": "NASA（多數內容無版權）",
    "ok": true,
    "date": "2026-12-25T05:05:00.000Z"
+  },
+  {
+   "id": "7359246019a6",
+   "topic": "國際",
+   "title": "Tirudui ped: A bamboo voice that carries a community in India",
+   "text": "The Tirudui ped is a small bamboo wind instrument of the Sora people in southern Odisha. It calls farmers to the fields besides playing music, as documented by Wikimedia Commons.",
+   "url": "https://globalvoices.org/2026/12/25/tirudui-ped-a-bamboo-voice-that-carries-a-community/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-25T00:00:00.000Z"
   },
   {
    "id": "678f81bc44e4",
@@ -90,6 +101,17 @@
    "date": "2026-12-24T05:05:00.000Z"
   },
   {
+   "id": "526f8b0f6215",
+   "topic": "國際",
+   "title": "Shared island, complex history: How Haiti and the Dominican Republic coexist",
+   "text": "Although the relationship between the two countries remains complicated, the day-to-day relationship between ordinary Dominican and Haitian people is built on tolerance, acceptance, cohabitation, and even personal bonds.",
+   "url": "https://globalvoices.org/2026/12/24/shared-island-complex-history-how-haiti-and-the-dominican-republic-coexist/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-24T00:00:00.000Z"
+  },
+  {
    "id": "904a9c6ad9d2",
    "topic": "科技",
    "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
@@ -99,6 +121,17 @@
    "lic": "NASA（多數內容無版權）",
    "ok": true,
    "date": "2026-12-23T22:42:08.000Z"
+  },
+  {
+   "id": "b38d25701bec",
+   "topic": "國際",
+   "title": "Brazil bids farewell to the leader who showed Indigenous peoples&#8217; struggle to the world",
+   "text": "Raoni was on the front line of the Indigenous struggle for over 70 years, debating with Brazilian and foreign presidents, touring with Sting, and engaging with other Indigenous peoples",
+   "url": "https://globalvoices.org/2026/12/23/brazil-bids-farewell-to-the-leader-who-showed-indigenous-peoples-struggle-to-the-world/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-23T20:51:26.000Z"
   },
   {
    "id": "3697408abb7c",
@@ -134,6 +167,17 @@
    "date": "2026-12-23T15:53:02.000Z"
   },
   {
+   "id": "3a6a09ec26f1",
+   "topic": "國際",
+   "title": "From Lagos to Abuja, Wikipedia volunteers are making Nigeria visible online",
+   "text": "When Nigerians do not upload their own pictures or content, someone else may end up telling the story, or nobody will. The internet does not wait.",
+   "url": "https://globalvoices.org/2026/12/23/from-lagos-to-abuja-wikipedia-volunteers-are-making-nigeria-visible-online/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-23T08:06:07.000Z"
+  },
+  {
    "id": "8270e0a4d36f",
    "topic": "科技",
    "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
@@ -143,6 +187,50 @@
    "lic": "NASA（多數內容無版權）",
    "ok": true,
    "date": "2026-12-23T05:05:00.000Z"
+  },
+  {
+   "id": "be8e7f578ea3",
+   "topic": "國際",
+   "title": "A human resource specialist in China admits men are prioritized in hiring decisions",
+   "text": "China wants families to have more children. A conversation with a human resources employee showed me why that push can make employers less willing to hire women.",
+   "url": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-22T08:19:18.000Z"
+  },
+  {
+   "id": "a416820ededa",
+   "topic": "國際",
+   "title": "Ultra-processed food industry turns to the courts to delay public health policies in Brazil",
+   "text": "A transnational project identified 239 legal challenges in six countries. In Brazil, a regulation for health warnings on food advertising has been blocked for 16 years.",
+   "url": "https://globalvoices.org/2026/12/21/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-in-brazil/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-21T08:45:32.000Z"
+  },
+  {
+   "id": "8659a81a810e",
+   "topic": "國際",
+   "title": "Ecuador led Latin America on food labels; now it's time for the next step",
+   "text": "In an interview with Global Voices, PAHO adviser Fabio da Silva Gomes explains why food warnings need to evolve, and how political and economic decisions shape what we eat.",
+   "url": "https://globalvoices.org/2026/12/20/ecuador-led-latin-america-on-food-labels-now-its-time-for-the-next-step/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-20T04:45:53.000Z"
+  },
+  {
+   "id": "a29ce7b73066",
+   "topic": "國際",
+   "title": "A community project trains women to become grassroots paralegals in Brazil",
+   "text": "Inspired by community paralegal projects in other Latin American countries, Brazilians created a program to train women on legal empowerment and how to ensure access to justice",
+   "url": "https://globalvoices.org/2026/12/19/a-project-that-turns-women-into-grassroots-paralegals-in-brazil/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-19T20:12:25.000Z"
   },
   {
    "id": "49192e3bcbb2",
@@ -279,74 +367,74 @@
  ],
  "links": [
   {
+   "title": "Ruby 4.1.0 Released",
+   "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+   "hn": "https://news.ycombinator.com/item?id=51049178",
+   "score": 26,
+   "comments": 4
+  },
+  {
    "title": "Open-source AI backers are organizing for a Washington fight",
    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
    "hn": "https://news.ycombinator.com/item?id=51027595",
-   "score": 1317,
-   "comments": 453
+   "score": 1722,
+   "comments": 613
   },
   {
-   "title": "What's New in Ruby 4.1",
-   "url": "https://nithinbekal.com/posts/ruby-4-1/",
-   "hn": "https://news.ycombinator.com/item?id=51045612",
-   "score": 79,
-   "comments": 13
+   "title": "Opus disagreed with my decisions changed my project and lied about it",
+   "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+   "hn": "https://news.ycombinator.com/item?id=51048937",
+   "score": 112,
+   "comments": 31
+  },
+  {
+   "title": "KFC Japan breach exposes up to 17.45M app accounts",
+   "url": "https://japan.kfc.co.jp/news_release/8208",
+   "hn": "https://news.ycombinator.com/item?id=51048325",
+   "score": 29,
+   "comments": 7
+  },
+  {
+   "title": "Show HN: Open-source Pixel Art games harness",
+   "url": "https://pixelart.studio/",
+   "hn": "https://news.ycombinator.com/item?id=51048456",
+   "score": 30,
+   "comments": 16
+  },
+  {
+   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+   "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+   "hn": "https://news.ycombinator.com/item?id=51046440",
+   "score": 962,
+   "comments": 308
   },
   {
    "title": "Getting Started with Open Models",
    "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
    "hn": "https://news.ycombinator.com/item?id=50991550",
-   "score": 893,
-   "comments": 127
+   "score": 1222,
+   "comments": 163
   },
   {
    "title": "Backdoor in upstream anacron since Dec 2025",
    "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
    "hn": "https://news.ycombinator.com/item?id=51041924",
-   "score": 440,
-   "comments": 117
+   "score": 616,
+   "comments": 229
   },
   {
-   "title": "Zerotier Data Security Incident",
-   "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-   "hn": "https://news.ycombinator.com/item?id=51045551",
-   "score": 60,
-   "comments": 26
+   "title": "What's New in Ruby 4.1",
+   "url": "https://nithinbekal.com/posts/ruby-4-1/",
+   "hn": "https://news.ycombinator.com/item?id=51045612",
+   "score": 214,
+   "comments": 79
   },
   {
    "title": "A full 0-click AirDrop chain from a TLS bug",
    "url": "https://calif.io/research/airdrop",
    "hn": "https://news.ycombinator.com/item?id=51043148",
-   "score": 232,
-   "comments": 69
-  },
-  {
-   "title": "Tell HN: Merry Christmas",
-   "url": "https://news.ycombinator.com/item?id=51039205",
-   "hn": "https://news.ycombinator.com/item?id=51039205",
-   "score": 1137,
-   "comments": 360
-  },
-  {
-   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-   "hn": "https://news.ycombinator.com/item?id=51039008",
-   "score": 466,
-   "comments": 214
-  },
-  {
-   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-   "hn": "https://news.ycombinator.com/item?id=51036098",
-   "score": 751,
-   "comments": 1056
-  },
-  {
-   "title": "The hard problem of consciousness doesn't correlate with anything",
-   "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-   "hn": "https://news.ycombinator.com/item?id=51030842",
-   "score": 232,
-   "comments": 401
+   "score": 371,
+   "comments": 107
   }
  ]
 }
