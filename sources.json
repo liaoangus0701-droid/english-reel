@@ -1,17 +1,6 @@
 {
- "updated": "2026-12-29T07:01:51.196Z",
+ "updated": "2026-12-29T19:55:59.593Z",
  "items": [
-  {
-   "id": "72499df69fe0",
-   "topic": "國際",
-   "title": "The United States launches airstrikes against targets in Havana , Cuba.",
-   "text": "The United States launches airstrikes against targets in Havana , Cuba. On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed a year-long fuel blockade of Cuba that caused a widespread economic and humanitarian crisis on the island. It is the most direct military action by the US against Cuba since the Bay of Pigs Invasion in 1961 and received widespread international concern and condemnation, including from allies of the United States. Legal experts interviewed by the Associated Press described the attacks as having \"almost certainly violated international law\". Havana is the capital and largest city of Cuba. The center of La Habana Province, Havana is the country's main port and commercial center. It is the most populous city, the largest by area, and the second-largest metropolitan area in the Caribbean region. The population in 2021 was 2,142,939 inhabitants, and its area is 728.26 km2 (281.18 sq mi) for the capital city and 8,475.57 km2 for the metropolitan zone. Its official population dropped to 1,749,964 inhabitants by the end of 2024.",
-   "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
-   "source": "Wikipedia In the news",
-   "lic": "CC BY-SA 4.0",
-   "ok": true,
-   "date": "2026-12-29T07:01:50.847Z"
-  },
   {
    "id": "176a317877b4",
    "topic": "國際",
@@ -21,7 +10,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-29T07:01:50.847Z"
+   "date": "2026-12-29T19:55:59.337Z"
   },
   {
    "id": "c78943951615",
@@ -32,7 +21,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-29T07:01:50.847Z"
+   "date": "2026-12-29T19:55:59.337Z"
   },
   {
    "id": "c3fd44ebd588",
@@ -43,7 +32,29 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-29T07:01:50.847Z"
+   "date": "2026-12-29T19:55:59.337Z"
+  },
+  {
+   "id": "72499df69fe0",
+   "topic": "國際",
+   "title": "The United States launches airstrikes against targets in Havana , Cuba.",
+   "text": "The United States launches airstrikes against targets in Havana , Cuba. On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed a year-long fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island. It is the most direct military action by the US against Cuba since the Bay of Pigs Invasion in 1961 and received widespread international concern and condemnation, including from allies of the United States. Legal experts interviewed by the Associated Press described the attacks as having \"almost certainly violated international law\". Havana is the capital and largest city of Cuba. The center of La Habana Province, Havana is the country's main port and commercial center. It is the most populous city, the largest by area, and the third-largest metropolitan area in the Caribbean region. The population in 2021 was 2,142,939 inhabitants, and its area is 728.26 km2 (281.18 sq mi) for the capital city and 8,475.57 km2 for the metropolitan zone. Its official population dropped to 1,749,964 inhabitants by the end of 2024.",
+   "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
+   "source": "Wikipedia In the news",
+   "lic": "CC BY-SA 4.0",
+   "ok": true,
+   "date": "2026-12-29T19:55:59.336Z"
+  },
+  {
+   "id": "7f944f5ff2eb",
+   "topic": "科技",
+   "title": "Dramatic, Colorful Scene in Orion A",
+   "text": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA&#8217;s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out",
+   "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
+   "ok": true,
+   "date": "2026-12-29T15:23:02.000Z"
   },
   {
    "id": "3035d8a74405",
@@ -101,17 +112,6 @@
    "date": "2026-12-28T15:13:01.000Z"
   },
   {
-   "id": "4fe5047dc234",
-   "topic": "國際",
-   "title": "The urgent need for legal reform, equal protection, and justice for marital rape survivors in Nepal",
-   "text": "The article argues that Nepal should lift the lower sentencing caps on marital rape and give married survivors the same legal protection as other rape survivors.",
-   "url": "https://globalvoices.org/2026/12/28/the-urgent-need-for-legal-reform-equal-protection-and-justice-for-marital-rape-survivors-in-nepal/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-12-28T08:21:20.000Z"
-  },
-  {
    "id": "1445880b7ef2",
    "topic": "科技",
    "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
@@ -132,94 +132,6 @@
    "lic": "NASA（多數內容無版權）",
    "ok": true,
    "date": "2026-12-28T05:01:00.000Z"
-  },
-  {
-   "id": "04015f7a819f",
-   "topic": "國際",
-   "title": "AI race and a new alternative for democracy: A Serbian story",
-   "text": "From archiving 3,519 Belgrade protest testimonies to tracking propaganda and building election tools, Serbian citizens used accessible AI alongside street protests to challenge power and demand accountability.",
-   "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-12-27T07:21:26.000Z"
-  },
-  {
-   "id": "961650fe6aaa",
-   "topic": "科技",
-   "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-   "text": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
-   "ok": true,
-   "date": "2026-12-27T05:05:00.000Z"
-  },
-  {
-   "id": "05c62a9d27b7",
-   "topic": "國際",
-   "title": "Q&#038;A: Meet Onyekachi Ogbu, Igbo language activist",
-   "text": "Through online language classes, digital content, translation and AI-related projects, Onyekachi is promoting Igbo literacy while highlighting the technological barriers that make it difficult for African languages to thrive online.",
-   "url": "https://globalvoices.org/2026/12/26/qa-meet-onyekachi-ogbu-igbo-language-activist/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-12-26T08:23:49.000Z"
-  },
-  {
-   "id": "7359246019a6",
-   "topic": "國際",
-   "title": "Tirudui ped: A bamboo voice that carries a community in India",
-   "text": "The Tirudui ped is a small bamboo wind instrument of the Sora people in southern Odisha. It calls farmers to the fields besides playing music, as documented by Wikimedia Commons.",
-   "url": "https://globalvoices.org/2026/12/25/tirudui-ped-a-bamboo-voice-that-carries-a-community/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-12-25T00:00:00.000Z"
-  },
-  {
-   "id": "526f8b0f6215",
-   "topic": "國際",
-   "title": "Shared island, complex history: How Haiti and the Dominican Republic coexist",
-   "text": "Although the relationship between the two countries remains complicated, the day-to-day relationship between ordinary Dominican and Haitian people is built on tolerance, acceptance, cohabitation, and even personal bonds.",
-   "url": "https://globalvoices.org/2026/12/24/shared-island-complex-history-how-haiti-and-the-dominican-republic-coexist/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-12-24T00:00:00.000Z"
-  },
-  {
-   "id": "b38d25701bec",
-   "topic": "國際",
-   "title": "Brazil bids farewell to the leader who showed Indigenous peoples&#8217; struggle to the world",
-   "text": "Raoni was on the front line of the Indigenous struggle for over 70 years, debating with Brazilian and foreign presidents, touring with Sting, and engaging with other Indigenous peoples",
-   "url": "https://globalvoices.org/2026/12/23/brazil-bids-farewell-to-the-leader-who-showed-indigenous-peoples-struggle-to-the-world/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-12-23T20:51:26.000Z"
-  },
-  {
-   "id": "3a6a09ec26f1",
-   "topic": "國際",
-   "title": "From Lagos to Abuja, Wikipedia volunteers are making Nigeria visible online",
-   "text": "When Nigerians do not upload their own pictures or content, someone else may end up telling the story, or nobody will. The internet does not wait.",
-   "url": "https://globalvoices.org/2026/12/23/from-lagos-to-abuja-wikipedia-volunteers-are-making-nigeria-visible-online/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-12-23T08:06:07.000Z"
-  },
-  {
-   "id": "be8e7f578ea3",
-   "topic": "國際",
-   "title": "A human resource specialist in China admits men are prioritized in hiring decisions",
-   "text": "China wants families to have more children. A conversation with a human resources employee showed me why that push can make employers less willing to hire women.",
-   "url": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-12-22T08:19:18.000Z"
   },
   {
    "id": "49192e3bcbb2",
@@ -356,74 +268,74 @@
  ],
  "links": [
   {
-   "title": "Removing a fraud prevention test from Claude",
-   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-   "hn": "https://news.ycombinator.com/item?id=51097445",
-   "score": 389,
-   "comments": 265
+   "title": "Unauthorized exfiltration from a testing environment",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "hn": "https://news.ycombinator.com/item?id=51104011",
+   "score": 1173,
+   "comments": 611
   },
   {
-   "title": "AI Is Making Everything Sound the Same",
-   "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
-   "hn": "https://news.ycombinator.com/item?id=51099528",
-   "score": 40,
-   "comments": 15
+   "title": "Europe's Electricity, Live",
+   "url": "https://380kv.eu/",
+   "hn": "https://news.ycombinator.com/item?id=51106419",
+   "score": 303,
+   "comments": 106
   },
   {
-   "title": "rm -rf /usr (2011)",
-   "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
-   "hn": "https://news.ycombinator.com/item?id=51099356",
-   "score": 43,
-   "comments": 6
+   "title": "SBCL 2.7.0 Released",
+   "url": "https://sbcl.org/news.html#2.7.0",
+   "hn": "https://news.ycombinator.com/item?id=51108402",
+   "score": 36,
+   "comments": 5
   },
   {
-   "title": "Claymation with Three.js",
-   "url": "https://github.com/fournarin/claymation",
-   "hn": "https://news.ycombinator.com/item?id=51090336",
-   "score": 776,
-   "comments": 133
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "url": "https://github.com/simeronAI/marlin",
+   "hn": "https://news.ycombinator.com/item?id=51105330",
+   "score": 306,
+   "comments": 78
   },
   {
-   "title": "OpenRouter for Uncensored Models",
-   "url": "https://openuncensored.com",
-   "hn": "https://news.ycombinator.com/item?id=51097527",
-   "score": 127,
-   "comments": 62
+   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+   "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+   "hn": "https://news.ycombinator.com/item?id=51102198",
+   "score": 612,
+   "comments": 346
   },
   {
-   "title": "Humane",
-   "url": "https://www.yanirnulman.com/humane",
-   "hn": "https://news.ycombinator.com/item?id=51097400",
-   "score": 156,
-   "comments": 65
+   "title": "Building language models from scratch [video]",
+   "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+   "hn": "https://news.ycombinator.com/item?id=51106023",
+   "score": 146,
+   "comments": 14
   },
   {
-   "title": "The Mind of a DeepSeek Engineer",
-   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-   "hn": "https://news.ycombinator.com/item?id=51093131",
-   "score": 478,
-   "comments": 246
+   "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+   "url": "https://github.com/kpdyer/dualcoll",
+   "hn": "https://news.ycombinator.com/item?id=51107070",
+   "score": 62,
+   "comments": 10
   },
   {
-   "title": "What will enter the public domain in 2027?",
-   "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-   "hn": "https://news.ycombinator.com/item?id=51092981",
-   "score": 400,
-   "comments": 121
+   "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+   "url": "https://osano.ai/words/anthropic-is-evil",
+   "hn": "https://news.ycombinator.com/item?id=51107845",
+   "score": 202,
+   "comments": 92
   },
   {
-   "title": "NetBSD: The operating system that refuses to retire",
-   "url": "https://yespress.io/netbsd",
-   "hn": "https://news.ycombinator.com/item?id=51071582",
-   "score": 51,
-   "comments": 17
+   "title": "The great de-skilling of tech workers",
+   "url": "https://johncodes.com/archive/2026/12-29-im-angry/",
+   "hn": "https://news.ycombinator.com/item?id=51107861",
+   "score": 66,
+   "comments": 53
   },
   {
-   "title": "Major breach of Ansible's official registry",
-   "url": "https://lava.security/blog/ansible-galaxy-compromise",
-   "hn": "https://news.ycombinator.com/item?id=51090466",
-   "score": 531,
-   "comments": 137
+   "title": "Discovery of radio emission from the exoplanet β Pictoris b",
+   "url": "https://arxiv.org/abs/2609.16720",
+   "hn": "https://news.ycombinator.com/item?id=51108037",
+   "score": 18,
+   "comments": 5
   }
  ]
 }
