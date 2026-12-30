@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:19:43.975Z",
+ "updated": "2026-12-30T19:29:06.835Z",
  "items": [
   {
    "id": "72499df69fe0",
@@ -10,7 +10,18 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-30T06:19:43.691Z"
+   "date": "2026-12-30T19:29:06.534Z"
+  },
+  {
+   "id": "e09cd63960c6",
+   "topic": "國際",
+   "title": "Flooding in Kinshasa , Democratic Republic of the Congo, kills 115 people and leaves 12 others missing.",
+   "text": "Flooding in Kinshasa , Democratic Republic of the Congo, kills 115 people and leaves 12 others missing. From 21 to 24 December 2026, torrential rains caused devastating flooding in Kinshasa, the capital of the Democratic Republic of the Congo. The floods killed 115 people and left 12 others missing. Infrastructure, including several plants providing drinking water to the city's population, was damaged, while traffic was disrupted along major roadways during the event. Following the floods, politicians and urban planning experts called on the government to adopt urban planning regulations in order to prevent future disasters. Kinshasa, formerly named Léopoldville from 1881 to 1966, is the capital and largest city of the Democratic Republic of the Congo. Kinshasa is one of the world's fastest-growing megacities, with an estimated population of 18.5 million in 2026. It is the most densely populated city in the DRC, the third-most populous city and third-largest metropolitan area in Africa, the world's seventh-most populous city proper, and the fourth-most populous capital city in the world. It is the leading economic, political, and cultural center of the DRC, housing several industries including manufacturing, telecommunications, banking, and entertainment. The city also hosts some of the DRC's significant institutional buildings, such as the People's Palace, Palace of the Nation, Constitutional Court, Court of Cassation, Council of State, African Union City, Marble Palace, Gov",
+   "url": "https://en.wikipedia.org/wiki/2026_Kinshasa_floods",
+   "source": "Wikipedia In the news",
+   "lic": "CC BY-SA 4.0",
+   "ok": true,
+   "date": "2026-12-30T19:29:06.534Z"
   },
   {
    "id": "176a317877b4",
@@ -21,7 +32,7 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-30T06:19:43.691Z"
+   "date": "2026-12-30T19:29:06.534Z"
   },
   {
    "id": "c78943951615",
@@ -32,18 +43,29 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2026-12-30T06:19:43.691Z"
+   "date": "2026-12-30T19:29:06.534Z"
   },
   {
-   "id": "c3fd44ebd588",
-   "topic": "國際",
-   "title": "Following the formation of Israel's 38th government , far-right protests backed by Benjamin Netanyahu erupt in oppositio",
-   "text": "Following the formation of Israel's 38th government , far-right protests backed by Benjamin Netanyahu erupt in opposition to newly elected prime minister Gadi Eisenkot . Far-right protests and riots have taken place in Israel against the thirty-eighth government of Israel, a minority government which was formed on 10 December 2026 by Prime Minister Gadi Eisenkot after an inconclusive election. The 2026 Israeli government formation took place following the 27 October 2026 legislative election, in which no political bloc won an outright majority in the 120-seat Knesset. On 10 December 2026, Yashar leader Gadi Eisenkot became the prime minister and established the 38th government of Israel by assembling a minority coalition comprising Yashar, Yisrael Beiteinu, The Democrats, Yesh Atid, and United Torah Judaism.",
-   "url": "https://en.wikipedia.org/wiki/Protests_against_the_Eisenkot_government",
-   "source": "Wikipedia In the news",
-   "lic": "CC BY-SA 4.0",
+   "id": "a1e43c342345",
+   "topic": "科技",
+   "title": "Snowy Chicago",
+   "text": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station activity on the International Space Station blog.",
+   "url": "https://www.nasa.gov/image-article/snowy-chicago/",
+   "source": "NASA News Releases",
+   "lic": "NASA（多數內容無版權）",
    "ok": true,
-   "date": "2026-12-30T06:19:43.691Z"
+   "date": "2026-12-30T16:33:12.000Z"
+  },
+  {
+   "id": "6f4307c9ee43",
+   "topic": "國際",
+   "title": "Piecing Taiwan into the world, one puzzle at a time",
+   "text": "Beyond politics and headlines, psychologist Hsiao-Wen Lo is introducing Taiwan to the world through jigsaw puzzles — sparking conversation, community, and agency.",
+   "url": "https://globalvoices.org/2026/12/30/piecing-taiwan-into-the-world-one-puzzle-at-a-time/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-30T08:27:05.000Z"
   },
   {
    "id": "434efb255fd6",
@@ -79,6 +101,17 @@
    "date": "2026-12-29T21:05:59.000Z"
   },
   {
+   "id": "29bfb2b5d545",
+   "topic": "國際",
+   "title": "How romance author Kit Rocha turned a fandom into a force for change",
+   "text": "“When I’m trying to assess how effective my activism is, I ask myself a simple question: What action can someone take after reading this post, and will those actions make things better or worse?”",
+   "url": "https://globalvoices.org/2026/12/29/how-romance-author-kit-rocha-turned-a-fandom-into-a-force-for-change/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-29T20:21:35.000Z"
+  },
+  {
    "id": "7f944f5ff2eb",
    "topic": "科技",
    "title": "Dramatic, Colorful Scene in Orion A",
@@ -88,6 +121,17 @@
    "lic": "NASA（多數內容無版權）",
    "ok": true,
    "date": "2026-12-29T15:23:02.000Z"
+  },
+  {
+   "id": "351b27bc6ac4",
+   "topic": "國際",
+   "title": "In Nigeria’s repressed civic space, online organizing offers both refuge and risk ahead of elections",
+   "text": "“When laws are framed in such a broad way that individuals cannot determine where protected expression ends and cybercrime begins, they may choose to remain silent.”",
+   "url": "https://globalvoices.org/2026/12/29/in-nigerias-repressed-civic-space-online-organizing-offers-both-refuge-and-risk-ahead-of-elections/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-29T08:46:36.000Z"
   },
   {
    "id": "3035d8a74405",
@@ -123,15 +167,59 @@
    "date": "2026-12-28T20:58:44.000Z"
   },
   {
-   "id": "1f716324e265",
-   "topic": "科技",
-   "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-   "text": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
-   "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
-   "source": "NASA News Releases",
-   "lic": "NASA（多數內容無版權）",
+   "id": "4fe5047dc234",
+   "topic": "國際",
+   "title": "The urgent need for legal reform, equal protection, and justice for marital rape survivors in Nepal",
+   "text": "The article argues that Nepal should lift the lower sentencing caps on marital rape and give married survivors the same legal protection as other rape survivors.",
+   "url": "https://globalvoices.org/2026/12/28/the-urgent-need-for-legal-reform-equal-protection-and-justice-for-marital-rape-survivors-in-nepal/",
+   "source": "Global Voices",
+   "lic": "CC BY",
    "ok": true,
-   "date": "2026-12-28T15:25:51.000Z"
+   "date": "2026-12-28T08:21:20.000Z"
+  },
+  {
+   "id": "04015f7a819f",
+   "topic": "國際",
+   "title": "AI race and a new alternative for democracy: A Serbian story",
+   "text": "From archiving 3,519 Belgrade protest testimonies to tracking propaganda and building election tools, Serbian citizens used accessible AI alongside street protests to challenge power and demand accountability.",
+   "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-27T07:21:26.000Z"
+  },
+  {
+   "id": "05c62a9d27b7",
+   "topic": "國際",
+   "title": "Q&#038;A: Meet Onyekachi Ogbu, Igbo language activist",
+   "text": "Through online language classes, digital content, translation and AI-related projects, Onyekachi is promoting Igbo literacy while highlighting the technological barriers that make it difficult for African languages to thrive online.",
+   "url": "https://globalvoices.org/2026/12/26/qa-meet-onyekachi-ogbu-igbo-language-activist/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-26T08:23:49.000Z"
+  },
+  {
+   "id": "7359246019a6",
+   "topic": "國際",
+   "title": "Tirudui ped: A bamboo voice that carries a community in India",
+   "text": "The Tirudui ped is a small bamboo wind instrument of the Sora people in southern Odisha. It calls farmers to the fields besides playing music, as documented by Wikimedia Commons.",
+   "url": "https://globalvoices.org/2026/12/25/tirudui-ped-a-bamboo-voice-that-carries-a-community/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-25T00:00:00.000Z"
+  },
+  {
+   "id": "526f8b0f6215",
+   "topic": "國際",
+   "title": "Shared island, complex history: How Haiti and the Dominican Republic coexist",
+   "text": "Although the relationship between the two countries remains complicated, the day-to-day relationship between ordinary Dominican and Haitian people is built on tolerance, acceptance, cohabitation, and even personal bonds.",
+   "url": "https://globalvoices.org/2026/12/24/shared-island-complex-history-how-haiti-and-the-dominican-republic-coexist/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2026-12-24T00:00:00.000Z"
   },
   {
    "id": "49192e3bcbb2",
@@ -268,74 +356,74 @@
  ],
  "links": [
   {
-   "title": "A 26-year-old glibc bug that gives you root without a password",
-   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-   "hn": "https://news.ycombinator.com/item?id=51109070",
-   "score": 960,
-   "comments": 394
+   "title": "Ladybird is now available for Windows",
+   "url": "https://ladybird.org/posts/windows-alpha/",
+   "hn": "https://news.ycombinator.com/item?id=51120999",
+   "score": 488,
+   "comments": 200
   },
   {
-   "title": "Ask HN: Best short but information dense books?",
-   "url": "https://news.ycombinator.com/item?id=51109767",
-   "hn": "https://news.ycombinator.com/item?id=51109767",
-   "score": 461,
-   "comments": 337
+   "title": "How LLMs work, an intuitive and visual guide",
+   "url": "https://www.jonathanlhuang.com/llms/",
+   "hn": "https://news.ycombinator.com/item?id=51120884",
+   "score": 318,
+   "comments": 50
   },
   {
-   "title": "France's National Assembly website defaced",
-   "url": "https://www.assemblee-nationale.fr/",
-   "hn": "https://news.ycombinator.com/item?id=51114179",
-   "score": 64,
-   "comments": 13
+   "title": "Embracing USB-C",
+   "url": "https://chuck.is/usb-c/",
+   "hn": "https://news.ycombinator.com/item?id=51121362",
+   "score": 151,
+   "comments": 70
   },
   {
-   "title": "Happy 17th Birthday to Krebsonsecurity.com",
-   "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-   "hn": "https://news.ycombinator.com/item?id=51111927",
-   "score": 224,
-   "comments": 19
+   "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+   "url": "https://news.ycombinator.com/item?id=51090202",
+   "hn": "https://news.ycombinator.com/item?id=51090202",
+   "score": 957,
+   "comments": 660
   },
   {
-   "title": "Europe's Electricity, Live",
-   "url": "https://380kv.eu/",
-   "hn": "https://news.ycombinator.com/item?id=51106419",
-   "score": 652,
-   "comments": 274
+   "title": "Shrooms.md – recreational drugs for your agent",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "hn": "https://news.ycombinator.com/item?id=51120843",
+   "score": 145,
+   "comments": 46
   },
   {
-   "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-   "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-   "hn": "https://news.ycombinator.com/item?id=51106581",
-   "score": 257,
-   "comments": 30
+   "title": "SpaceX covertly used Anthropic AI to train Grok",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "hn": "https://news.ycombinator.com/item?id=51121955",
+   "score": 98,
+   "comments": 44
   },
   {
-   "title": "The next wave of software innovation will come from removing layers",
-   "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-   "hn": "https://news.ycombinator.com/item?id=51105149",
-   "score": 209,
-   "comments": 103
+   "title": "Software Isn't Having a Comeback. Cybersecurity Is",
+   "url": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/",
+   "hn": "https://news.ycombinator.com/item?id=51121682",
+   "score": 60,
+   "comments": 44
   },
   {
-   "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-   "hn": "https://news.ycombinator.com/item?id=51109304",
-   "score": 209,
-   "comments": 33
+   "title": "Show HN: Websites that closed for the holidays for security reasons",
+   "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+   "hn": "https://news.ycombinator.com/item?id=51117176",
+   "score": 325,
+   "comments": 194
   },
   {
-   "title": "Why is everyone making the same game?",
-   "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-   "hn": "https://news.ycombinator.com/item?id=51110905",
-   "score": 452,
-   "comments": 315
-  },
-  {
-   "title": "A £6 radar motion sensor that detects people through a closed door",
-   "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
-   "hn": "https://news.ycombinator.com/item?id=51098506",
+   "title": "ARMing Java: digging into an obscure hardware JVM",
+   "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+   "hn": "https://news.ycombinator.com/item?id=51076195",
    "score": 125,
-   "comments": 23
+   "comments": 38
+  },
+  {
+   "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+   "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+   "hn": "https://news.ycombinator.com/item?id=51118740",
+   "score": 144,
+   "comments": 39
   }
  ]
 }
