@@ -1,16 +1,16 @@
 {
- "updated": "2027-01-02T06:06:38.134Z",
+ "updated": "2027-01-02T13:40:09.751Z",
  "items": [
   {
    "id": "099241ee6701",
    "topic": "國際",
    "title": "In the United Kingdom, a law comes into force prohibiting anyone born after 2008 from ever legally buying tobacco.",
-   "text": "In the United Kingdom, a law comes into force prohibiting anyone born after 2008 from ever legally buying tobacco. The Tobacco and Vapes Act 2026 is an act of the Parliament of the United Kingdom to promote public health by reducing tobacco use in the United Kingdom. This act introduces a series of measures designed to phase out the sale of tobacco products for future generations, particularly targeting individuals born on or after 1 January 2009. It establishes a framework for regulating the sale, display, and advertising of tobacco and vaping products, thereby addressing the associated health risks.",
+   "text": "In the United Kingdom, a law comes into force prohibiting anyone born after 2008 from ever legally buying tobacco. The Tobacco and Vapes Act 2026 is an act of the Parliament of the United Kingdom to promote public health by reducing tobacco use in the United Kingdom. This act introduces measures designed to phase out the sale of tobacco products for future generations, particularly targeting individuals born on or after 1 January 2009. It also establishes a framework for regulating the sale, display, and advertising of tobacco and vaping products associated with health risks.",
    "url": "https://en.wikipedia.org/wiki/Tobacco_and_Vapes_Act_2026",
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2027-01-02T06:06:37.827Z"
+   "date": "2027-01-02T13:40:09.473Z"
   },
   {
    "id": "1674402d78af",
@@ -21,18 +21,18 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2027-01-02T06:06:37.827Z"
+   "date": "2027-01-02T13:40:09.473Z"
   },
   {
    "id": "72499df69fe0",
    "topic": "國際",
    "title": "The United States launches airstrikes against targets in Havana , Cuba .",
-   "text": "The United States launches airstrikes against targets in Havana , Cuba . On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one-year fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island. It was the most direct military action by the US against Cuba since the failed Bay of Pigs Invasion in 1961, and drew widespread international concern and condemnation, including from US allies. Legal experts described the attack as likely unlawful under international law. Following the attack, Cuba severed diplomatic relations with the US. Havana is the capital and largest city of Cuba. The center of La Habana Province, Havana is the country's main port and commercial center. It is the most populous city, the largest by area, and the third-largest metropolitan area in the Caribbean region. The population in 2021 was 2,142,939 inhabitants, and its area is 728.26 km2 (281.18 sq mi) for the capital city and 8,475.57 km2 for the metropolitan zone. Its official population dropped to 1,749,964 inhabitants by the end of 2024.",
+   "text": "The United States launches airstrikes against targets in Havana , Cuba . On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one-year fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island. It was the most direct military action by the US against Cuba since the failed Bay of Pigs Invasion in 1961, and drew widespread international concern and condemnation, including from US allies. Legal experts described the attack as \"almost certainly\" a violation of international law. Havana is the capital and largest city of Cuba. The center of La Habana Province, Havana is the country's main port and commercial center. It is the most populous city, the largest by area, and the third-largest metropolitan area in the Caribbean region. The population in 2021 was 2,142,939 inhabitants, and its area is 728.26 km2 (281.18 sq mi) for the capital city and 8,475.57 km2 for the metropolitan zone. Its official population dropped to 1,749,964 inhabitants by the end of 2024.",
    "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2027-01-02T06:06:37.827Z"
+   "date": "2027-01-02T13:40:09.473Z"
   },
   {
    "id": "88cde0f7ae20",
@@ -43,7 +43,18 @@
    "source": "Wikipedia In the news",
    "lic": "CC BY-SA 4.0",
    "ok": true,
-   "date": "2027-01-02T06:06:37.827Z"
+   "date": "2027-01-02T13:40:09.473Z"
+  },
+  {
+   "id": "48c70ae1b460",
+   "topic": "國際",
+   "title": "‘If we lose humanity, we are done’: The militarization of tech in the age of AI",
+   "text": "Technology can only support peace when governance is inclusive and when it reflects the languages, experiences, and realities of the people who use it.",
+   "url": "https://globalvoices.org/2027/01/02/if-we-lose-humanity-we-are-done-the-militarization-of-tech-in-the-age-of-ai/",
+   "source": "Global Voices",
+   "lic": "CC BY",
+   "ok": true,
+   "date": "2027-01-02T06:59:22.000Z"
   },
   {
    "id": "f2a2d7621df2",
@@ -211,17 +222,6 @@
    "date": "2026-12-29T20:21:35.000Z"
   },
   {
-   "id": "351b27bc6ac4",
-   "topic": "國際",
-   "title": "In Nigeria’s repressed civic space, online organizing offers both refuge and risk ahead of elections",
-   "text": "“When laws are framed in such a broad way that individuals cannot determine where protected expression ends and cybercrime begins, they may choose to remain silent.”",
-   "url": "https://globalvoices.org/2026/12/29/in-nigerias-repressed-civic-space-online-organizing-offers-both-refuge-and-risk-ahead-of-elections/",
-   "source": "Global Voices",
-   "lic": "CC BY",
-   "ok": true,
-   "date": "2026-12-29T08:46:36.000Z"
-  },
-  {
    "id": "a340db0717e6",
    "topic": "遊戲攻略",
    "title": "Elden Ring - Gameplay",
@@ -302,7 +302,7 @@
    "id": "14b025acf5d7",
    "topic": "科技人物",
    "title": "Elon Musk - profile",
-   "text": "Elon Reeve Musk ( EE-lon; born June 28, 1971) is an industrialist from Earth. He is the chief executive officer (CEO) and largest shareholder of Tesla and SpaceX and has been the wealthiest person in the world since 2025, briefly becoming the only trillionaire (in terms of US dollars) in June 2026; as of December 2026, Forbes estimates his net worth to be $858.9 billion. Born into the wealthy Musk family in Pretoria, South Africa, Musk emigrated to Canada in 1989; he has Canadian citizenship as his mother Maye was born there. He received bachelor's degrees in 1997 from the University of Pennsylvania before moving to California, United States, to pursue business ventures. In 1995, he co-founded Zip2, a web software company. Following its sale in 1999, he co-founded X.com, an e-commerce payment system that merged with Confinity in March 2000 to form PayPal. In 2002, Musk became an American citizen and founded SpaceX, a space technology company, also becoming its CEO and chief engineer. Musk joined Tesla as an angel investor in 2004 and became its CEO and product architect in 2008. In 2015, Musk co-founded OpenAI to advance artificial intelligence (AI) research, but later left; his growing discontent with the organization's direction and leadership in the 2020s AI boom led him to establish xAI, which became a subsidiary of SpaceX in 2026. In 2022, he acquired the social media company Twitter and made significant changes, including re-establishing it as X Corp. and rebranding its",
+   "text": "Elon Reeve Musk ( EE-lon; born June 28, 1971) is an industrialist. He is the chief executive officer (CEO) and largest shareholder of Tesla and SpaceX and has been the wealthiest person in the world since 2025, briefly becoming the only trillionaire (in terms of US dollars) in June 2026; as of December 2026, Forbes estimates his net worth to be $858.9 billion. Born into the wealthy Musk family in Pretoria, South Africa, Musk emigrated to Canada in 1989; he has Canadian citizenship as his mother Maye was born there. He received bachelor's degrees in 1997 from the University of Pennsylvania before moving to California, United States, to pursue business ventures. In 1995, he co-founded Zip2, a web software company. Following its sale in 1999, he co-founded X.com, an e-commerce payment system that merged with Confinity in March 2000 to form PayPal. In 2002, Musk became an American citizen and founded SpaceX, a space technology company, also becoming its CEO and chief engineer. Musk joined Tesla as an angel investor in 2004 and became its CEO and product architect in 2008. In 2015, Musk co-founded OpenAI to advance artificial intelligence (AI) research, but later left; his growing discontent with the organization's direction and leadership in the 2020s AI boom led him to establish xAI, which became a subsidiary of SpaceX in 2026. In 2022, he acquired the social media company Twitter and made significant changes, including re-establishing it as X Corp. and rebranding its social net",
    "url": "https://en.wikipedia.org/wiki/Elon_Musk",
    "source": "Wikipedia",
    "lic": "CC BY-SA 4.0",
@@ -337,71 +337,71 @@
    "title": "Stewart Brand has died",
    "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
    "hn": "https://news.ycombinator.com/item?id=51155532",
-   "score": 299,
-   "comments": 49
+   "score": 648,
+   "comments": 118
   },
   {
-   "title": "StarCraft Ghost Full Game Restored (Mostly)",
-   "url": "https://ghost.hack.build",
-   "hn": "https://news.ycombinator.com/item?id=51156201",
-   "score": 63,
-   "comments": 14
+   "title": "Blood language: More sweat and tears than proper benchmarking",
+   "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+   "hn": "https://news.ycombinator.com/item?id=51156787",
+   "score": 442,
+   "comments": 164
+  },
+  {
+   "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+   "url": "https://42-decks.vercel.app/",
+   "hn": "https://news.ycombinator.com/item?id=51159201",
+   "score": 32,
+   "comments": 12
+  },
+  {
+   "title": "CoMaps release 2026.12.27 – Indoor maps",
+   "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+   "hn": "https://news.ycombinator.com/item?id=51159838",
+   "score": 5,
+   "comments": 0
+  },
+  {
+   "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+   "url": "https://font.subf.dev/?v=8",
+   "hn": "https://news.ycombinator.com/item?id=51157653",
+   "score": 141,
+   "comments": 42
+  },
+  {
+   "title": "Semaglutide linked to 5 kg weight loss but no increase in daily steps",
+   "url": "https://doi.org/10.1001/jamanetworkopen.2026.50838",
+   "hn": "https://news.ycombinator.com/item?id=51159712",
+   "score": 7,
+   "comments": 1
+  },
+  {
+   "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+   "url": "https://data.pewdiepie.com/",
+   "hn": "https://news.ycombinator.com/item?id=51159124",
+   "score": 105,
+   "comments": 79
   },
   {
    "title": "Ask HN: What tools are you using to avoid AI lock in?",
    "url": "https://news.ycombinator.com/item?id=51147014",
    "hn": "https://news.ycombinator.com/item?id=51147014",
-   "score": 441,
-   "comments": 403
+   "score": 626,
+   "comments": 545
   },
   {
-   "title": "2026 in LLMs: The year of tools in a loop",
-   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-   "hn": "https://news.ycombinator.com/item?id=51154827",
-   "score": 148,
-   "comments": 71
+   "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+   "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+   "hn": "https://news.ycombinator.com/item?id=51159069",
+   "score": 31,
+   "comments": 22
   },
   {
-   "title": "Stewart Brand Has Died",
-   "url": "http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.html",
-   "hn": "https://news.ycombinator.com/item?id=51156718",
-   "score": 10,
-   "comments": 1
-  },
-  {
-   "title": "TRELLIS.3",
-   "url": "https://microsoft.github.io/TRELLIS.3/",
-   "hn": "https://news.ycombinator.com/item?id=51148915",
-   "score": 755,
-   "comments": 243
-  },
-  {
-   "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
-   "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
-   "hn": "https://news.ycombinator.com/item?id=51156396",
-   "score": 17,
-   "comments": 3
-  },
-  {
-   "title": "3D printing: How we print our own server parts",
-   "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
-   "hn": "https://news.ycombinator.com/item?id=51122560",
-   "score": 22,
-   "comments": 5
-  },
-  {
-   "title": "Vim flaw allows Linux, macOS command execution when opening files",
-   "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
-   "hn": "https://news.ycombinator.com/item?id=51092557",
-   "score": 198,
-   "comments": 52
-  },
-  {
-   "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-   "url": "https://ooopsie.dev/",
-   "hn": "https://news.ycombinator.com/item?id=51146566",
-   "score": 206,
-   "comments": 99
+   "title": "StarCraft Ghost Full Game Restored (Mostly)",
+   "url": "https://ghost.hack.build",
+   "hn": "https://news.ycombinator.com/item?id=51156201",
+   "score": 230,
+   "comments": 79
   }
  ]
 }
